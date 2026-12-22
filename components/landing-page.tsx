@@ -14,6 +14,8 @@ import {
   ShieldCheck,
 } from "lucide-react";
 
+import Image from "next/image";
+
 const workflow = [
   {
     number: "01",
@@ -187,14 +189,33 @@ export default function LandingPage() {
             aria-hidden="true"
             className="absolute -right-16 -top-16 h-44 w-44 rounded-full bg-[#dcece0] blur-3xl"
           />
-          <CapturePlaceholder
-            label="Editor view · future capture"
-            caption="Temporary placeholder · replace with a real Cortex screenshot"
-            className="min-h-[340px] sm:min-h-[430px]"
-          />
+          <figure className="overflow-hidden rounded-[1.4rem] border border-[#cad6cb] bg-[#0b1e20] p-1.5 shadow-[0_24px_70px_rgba(18,53,34,0.16)]">
+            <div className="relative aspect-[16/9] overflow-hidden rounded-[1rem] bg-[#071719]">
+              <Image
+                src="/images/cortex-editor-workspace.jpg"
+                alt="Dark Cortex editor workspace with a file explorer, central green mark and preview panel."
+                fill
+                priority
+                sizes="(min-width: 1024px) 48vw, 100vw"
+                className="object-cover object-center"
+              />
+            </div>
+            <figcaption className="flex flex-wrap items-center justify-between gap-x-4 gap-y-2 px-3 pb-2.5 pt-3">
+              <span className="font-mono text-[10px] font-semibold uppercase tracking-[0.16em] text-[#c2ddc9]">
+                Editor workspace
+              </span>
+              <span className="flex items-center gap-2 font-mono text-[9px] uppercase tracking-[0.12em] text-[#a9bdb0] sm:text-[10px]">
+                <span
+                  aria-hidden="true"
+                  className="h-1.5 w-1.5 rounded-full bg-[#4bae72]"
+                />
+                Authentic editor screenshot
+              </span>
+            </figcaption>
+          </figure>
           <div className="mt-3 flex items-center justify-between px-1 font-mono text-[9px] uppercase tracking-[0.12em] text-[#758278] sm:text-[10px]">
             <span>Media area 01 / 02</span>
-            <span>Authentic product imagery only</span>
+            <span>Second authentic capture pending</span>
           </div>
         </div>
       </section>
