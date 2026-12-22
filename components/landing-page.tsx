@@ -7,7 +7,6 @@ import {
   Eye,
   FileCheck2,
   FolderGit2,
-  ImagePlus,
   KeyRound,
   LockKeyhole,
   ScanSearch,
@@ -77,54 +76,42 @@ const principles = [
   },
 ];
 
-function CapturePlaceholder({
+function ProductScreenshot({
+  src,
+  alt,
   label,
   caption,
-  className = "",
+  priority = false,
 }: {
+  src: string;
+  alt: string;
   label: string;
   caption: string;
-  className?: string;
+  priority?: boolean;
 }) {
   return (
-    <figure
-      className={`relative isolate flex min-h-[270px] flex-col justify-between overflow-hidden rounded-[1.4rem] border border-[#cad6cb] bg-[#f4f7f1] p-5 sm:min-h-[340px] sm:p-7 ${className}`}
-      aria-label={`${label}: temporary placeholder for an authentic Cortex editor screenshot`}
-    >
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute inset-0 -z-10 opacity-70"
-        style={{
-          backgroundImage:
-            "radial-gradient(circle at 80% 15%, rgba(32, 139, 90, .13), transparent 35%), linear-gradient(135deg, transparent 48%, rgba(32, 139, 90, .06) 48.2%, transparent 48.7%), linear-gradient(45deg, transparent 63%, rgba(32, 139, 90, .06) 63.2%, transparent 63.7%)",
-          backgroundSize: "auto, 46px 46px, 62px 62px",
-        }}
-      />
-      <div className="flex items-center justify-between gap-3">
-        <span className="font-mono text-[10px] font-semibold uppercase tracking-[0.19em] text-[#496352] sm:text-xs">
+    <figure className="overflow-hidden rounded-[1.4rem] border border-[#cad6cb] bg-[#0b1e20] p-1.5 shadow-[0_24px_70px_rgba(18,53,34,0.16)]">
+      <div className="relative aspect-[16/9] overflow-hidden rounded-[1rem] bg-[#071719]">
+        <Image
+          src={src}
+          alt={alt}
+          fill
+          priority={priority}
+          sizes="(min-width: 1024px) 48vw, 100vw"
+          className="object-cover object-center"
+        />
+      </div>
+      <figcaption className="flex flex-wrap items-center justify-between gap-x-4 gap-y-2 px-3 pb-2.5 pt-3">
+        <span className="font-mono text-[10px] font-semibold uppercase tracking-[0.16em] text-[#c2ddc9]">
           {label}
         </span>
-        <span className="bg-white/70 rounded-full border border-[#b6c9bb] px-3 py-1 font-mono text-[9px] uppercase tracking-[0.12em] text-[#496352] sm:text-[10px]">
-          Screenshot slot
+        <span className="flex items-center gap-2 font-mono text-[9px] uppercase tracking-[0.12em] text-[#a9bdb0] sm:text-[10px]">
+          <span
+            aria-hidden="true"
+            className="h-1.5 w-1.5 rounded-full bg-[#4bae72]"
+          />
+          {caption}
         </span>
-      </div>
-      <div className="mx-auto flex max-w-xs flex-col items-center py-8 text-center">
-        <div className="bg-white/80 mb-4 grid h-14 w-14 place-items-center rounded-2xl border border-[#c4d5c8] text-[#14784c] shadow-sm">
-          <ImagePlus aria-hidden="true" className="h-6 w-6" strokeWidth={1.5} />
-        </div>
-        <p className="text-base font-semibold tracking-tight text-[#183325] sm:text-lg">
-          Authentic editor imagery goes here
-        </p>
-        <p className="mt-2 max-w-[28ch] text-sm leading-6 text-[#64736a]">
-          Reserved for a real Cortex screenshot supplied by the team.
-        </p>
-      </div>
-      <figcaption className="flex items-center gap-2 border-t border-[#d7e0d8] pt-3 font-mono text-[9px] uppercase tracking-[0.13em] text-[#68786e] sm:text-[10px]">
-        <span
-          aria-hidden="true"
-          className="h-1.5 w-1.5 rounded-full bg-[#218b5b]"
-        />
-        {caption}
       </figcaption>
     </figure>
   );
@@ -189,33 +176,16 @@ export default function LandingPage() {
             aria-hidden="true"
             className="absolute -right-16 -top-16 h-44 w-44 rounded-full bg-[#dcece0] blur-3xl"
           />
-          <figure className="overflow-hidden rounded-[1.4rem] border border-[#cad6cb] bg-[#0b1e20] p-1.5 shadow-[0_24px_70px_rgba(18,53,34,0.16)]">
-            <div className="relative aspect-[16/9] overflow-hidden rounded-[1rem] bg-[#071719]">
-              <Image
-                src="/images/cortex-editor-workspace.jpg"
-                alt="Dark Cortex editor workspace with a file explorer, central green mark and preview panel."
-                fill
-                priority
-                sizes="(min-width: 1024px) 48vw, 100vw"
-                className="object-cover object-center"
-              />
-            </div>
-            <figcaption className="flex flex-wrap items-center justify-between gap-x-4 gap-y-2 px-3 pb-2.5 pt-3">
-              <span className="font-mono text-[10px] font-semibold uppercase tracking-[0.16em] text-[#c2ddc9]">
-                Editor workspace
-              </span>
-              <span className="flex items-center gap-2 font-mono text-[9px] uppercase tracking-[0.12em] text-[#a9bdb0] sm:text-[10px]">
-                <span
-                  aria-hidden="true"
-                  className="h-1.5 w-1.5 rounded-full bg-[#4bae72]"
-                />
-                Authentic editor screenshot
-              </span>
-            </figcaption>
-          </figure>
+          <ProductScreenshot
+            src="/images/cortex-editor-workspace.jpg"
+            alt="Dark Cortex editor workspace with a file explorer, central green mark and preview panel."
+            label="Editor workspace"
+            caption="Authentic editor screenshot"
+            priority
+          />
           <div className="mt-3 flex items-center justify-between px-1 font-mono text-[9px] uppercase tracking-[0.12em] text-[#758278] sm:text-[10px]">
             <span>Media area 01 / 02</span>
-            <span>Second authentic capture pending</span>
+            <span>Second screenshot shown below</span>
           </div>
         </div>
       </section>
@@ -346,10 +316,11 @@ export default function LandingPage() {
               </article>
             ))}
             <div className="pt-3">
-              <CapturePlaceholder
-                label="Review surface · future capture"
-                caption="Second temporary slot · replace with an authentic product image"
-                className="min-h-[260px] sm:min-h-[300px]"
+              <ProductScreenshot
+                src="/images/cortex-ai-creator-beta.jpg"
+                alt="Cortex AI Creator Beta over a dark editor, showing inventory controls and creator guidance."
+                label="Cortex AI Creator · Beta"
+                caption="Authentic creator screenshot"
               />
             </div>
           </div>
