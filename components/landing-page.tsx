@@ -82,16 +82,23 @@ function ProductScreenshot({
   label,
   caption,
   priority = false,
+  aspect = "wide",
 }: {
   src: string;
   alt: string;
   label: string;
   caption: string;
   priority?: boolean;
+  aspect?: "wide" | "detail";
 }) {
+  const aspectClassName =
+    aspect === "detail" ? "aspect-[7/5]" : "aspect-[16/9]";
+
   return (
     <figure className="overflow-hidden rounded-[1.4rem] border border-[#cad6cb] bg-[#0b1e20] p-1.5 shadow-[0_24px_70px_rgba(18,53,34,0.16)]">
-      <div className="relative aspect-[16/9] overflow-hidden rounded-[1rem] bg-[#071719]">
+      <div
+        className={`relative ${aspectClassName} overflow-hidden rounded-[1rem] bg-[#071719]`}
+      >
         <Image
           src={src}
           alt={alt}
@@ -184,8 +191,8 @@ export default function LandingPage() {
             priority
           />
           <div className="mt-3 flex items-center justify-between px-1 font-mono text-[9px] uppercase tracking-[0.12em] text-[#758278] sm:text-[10px]">
-            <span>Media area 01 / 02</span>
-            <span>Second screenshot shown below</span>
+            <span>Product screenshot 01 / 03</span>
+            <span>Creator and code views below</span>
           </div>
         </div>
       </section>
@@ -315,12 +322,19 @@ export default function LandingPage() {
                 </div>
               </article>
             ))}
-            <div className="pt-3">
+            <div className="grid gap-3 pt-3 sm:grid-cols-2">
               <ProductScreenshot
                 src="/images/cortex-ai-creator-beta.jpg"
                 alt="Cortex AI Creator Beta over a dark editor, showing inventory controls and creator guidance."
                 label="Cortex AI Creator · Beta"
                 caption="Authentic creator screenshot"
+              />
+              <ProductScreenshot
+                src="/images/cortex-code-context.jpg"
+                alt="Close-up of syntax-highlighted code in the Cortex editor with a visible text cursor."
+                label="Code context"
+                caption="Syntax-highlighted editor detail"
+                aspect="detail"
               />
             </div>
           </div>
