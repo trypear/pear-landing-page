@@ -23,9 +23,9 @@ interface OSType {
 }
 
 const defaultMetadata = {
-  title: "PearAI - The AI Code Editor For Your Next Project",
+  title: "Cortex - The AI Code Editor For Your Next Project",
   description:
-    "PearAI is an open source AI code editor with powerful features like AI chat, PearAI Creator, and AI debugging to help you make what excites.",
+    "Cortex is an open source AI code editor with powerful features like AI chat, Cortex Creator, and AI debugging to help you make what excites.",
 };
 
 export const normalizeDate = (dateString: string) => {
@@ -36,7 +36,7 @@ export const normalizeDate = (dateString: string) => {
 const allowedProtocols: AllowedProtocol[] = [
   "http:",
   "https:",
-  "pearai:",
+  "cortex:",
   "vscode:",
   "code-oss:",
   "vscode-insiders:",
@@ -59,14 +59,14 @@ export const constructMetadata = ({
   ogImage = "/images/og-image.png",
 }: MetadataProps) => {
   return {
-    metadataBase: new URL("https://trypear.ai/"),
-    title: title ? `${title} - PearAI` : defaultMetadata.title,
+    metadataBase: new URL("https://cortex.dev/"),
+    title: title ? `${title} - Cortex` : defaultMetadata.title,
     description,
     keywords: [
       "code editor",
       "ai code editor",
       "ai",
-      "pearai",
+      "cortex",
       "open source code editor",
     ],
     alternates: {
@@ -74,12 +74,8 @@ export const constructMetadata = ({
     },
     authors: [
       {
-        name: "Nang",
-        url: "https://github.com/nang-dev",
-      },
-      {
-        name: "Duke Pan",
-        url: "https://github.com/Fryingpannn",
+        name: "Frankenstein-Labs",
+        url: "https://github.com/Frankenstein-Labs",
       },
     ],
     openGraph: {
@@ -109,7 +105,7 @@ export const constructMetadata = ({
     //   title,
     //   description,
     //   creator: "@trypearai",
-    //   site: "trypear.ai",
+    //   site: "cortex.dev",
     //   card: "summary_large_image",
     // },
   };

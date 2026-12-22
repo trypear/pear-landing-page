@@ -6,20 +6,20 @@ export default function HackathonPage() {
     <div className="light relative flex h-screen w-screen justify-center overflow-hidden bg-black pt-12">
       <img
         src="/images/pearai-hackathon-mobile.png"
-        alt="PearAI Hackathon"
+        alt="Cortex Hackathon"
         className="absolute h-full w-full object-cover opacity-90 md:hidden" // Show on mobile, hide on larger screens
       />
       <img
         src="/images/pearai-hackathon.png"
-        alt="PearAI Hackathon"
+        alt="Cortex Hackathon"
         className="absolute hidden h-full w-full object-cover opacity-90 md:block" // Hide on mobile, show on larger screens
       />
       <div className="flex flex-col items-center">
         <p className="h1 relative mt-32 hidden w-full text-center font-bold text-white-50 md:block">
-          Introducing the PearAI Hackathon
+          Introducing the Cortex Hackathon
         </p>
         <p className="h1 relative mt-32 w-full text-center text-6xl font-bold text-white-50 md:hidden">
-          PearAI Hackathon
+          Cortex Hackathon
         </p>
         <p className="relative mt-6 text-xl font-semibold text-gray-500 md:text-2xl">
           Coming soon. Over $10k in cash prizes.

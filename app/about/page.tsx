@@ -4,7 +4,7 @@ import { Metadata } from "next/types";
 
 export const metadata: Metadata = constructMetadata({
   title: "About",
-  description: "About PearAI",
+  description: "About Cortex",
   canonical: "/about",
 });
 

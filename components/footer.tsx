@@ -1,6 +1,6 @@
 import { footerSections, socialMediaLinks } from "@/utils/constants";
 import Link from "next/link";
-import PearWhiteLogo from "./ui/PearWhiteLogo.svg";
+import CortexLogo from "./ui/CortexLogo";
 import { Button } from "./ui/button";
 
 export default function Footer() {
@@ -11,12 +11,12 @@ export default function Footer() {
           {/* Logo and tagline */}
           <div className="col-span-full xl:col-span-2">
             <Link className="inline-block dark:invert" href="/">
-              <PearWhiteLogo />
+              <CortexLogo className="text-white h-9 w-9" />
             </Link>
             <p className="mb-2 text-[#808080]">Make What Excites.</p>
             <p className="mb-4 text-[#808080] sm:mb-2">
               * For more information about how integrations are built into
-              PearAI, see{" "}
+              Cortex, see{" "}
               <span className="cursor-pointer text-white-50 underline hover:text-white-50/80">
                 here.
               </span>
@@ -68,7 +68,7 @@ export default function Footer() {
 
           {/* Copyright */}
           <span className="text-base text-[#808080]">
-            &copy; {new Date().getFullYear()} PearAI - All rights reserved.
+            &copy; {new Date().getFullYear()} Cortex - All rights reserved.
           </span>
         </div>
       </div>

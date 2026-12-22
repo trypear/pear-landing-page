@@ -5,7 +5,7 @@ import { Metadata } from "next/types";
 
 export const metadata: Metadata = constructMetadata({
   title: "App Privacy Policy",
-  description: "The privacy policy for the main app of PearAI.",
+  description: "The privacy policy for the main app of Cortex.",
   canonical: "/privacy-app",
 });
 

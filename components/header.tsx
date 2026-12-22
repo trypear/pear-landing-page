@@ -1,6 +1,6 @@
 import { ReactNode, forwardRef, ComponentPropsWithoutRef } from "react";
 import Link from "next/link";
-import PearDark from "./ui/PearDark.svg";
+import CortexLogo from "./ui/CortexLogo";
 import {
   NavigationMenu,
   NavigationMenuContent,
@@ -98,10 +98,10 @@ export default async function Header() {
           <Link
             href="/"
             className="flex flex-shrink-0 items-center"
-            aria-label="PearAI Home"
+            aria-label="Cortex Home"
           >
-            <PearDark />
-            <div className="ml-1 mt-[2px] text-xl font-semibold">PearAI</div>
+            <CortexLogo className="h-7 w-7" />
+            <div className="ml-1 mt-[2px] text-xl font-semibold">Cortex</div>
           </Link>
           <nav className="ml-4 hidden md:block" aria-label="Main menu">
             <NavigationMenu>
@@ -109,17 +109,17 @@ export default async function Header() {
                 <DropdownNavItem trigger="Resources">
                   <ul className="grid w-[400px] gap-3 bg-background p-4 md:w-[500px] md:grid-cols-2 lg:w-[600px]">
                     <ListItem href="/about" title="About">
-                      Learn more about PearAI
+                      Learn more about Cortex
                     </ListItem>
                     <ListItem href="/blog" title="Blog">
-                      Read insights on PearAI&apos;s development by our
+                      Read insights on Cortex&apos;s development by our
                       contributors
                     </ListItem>
                     <ListItem href="/faq" title="FAQ">
-                      Frequently asked questions about PearAI
+                      Frequently asked questions about Cortex
                     </ListItem>
                     <ListItem href="/changelog" title="Changelog">
-                      See what&apos;s new in PearAI
+                      See what&apos;s new in Cortex
                     </ListItem>
                     <ListItem href="/beta" title="Beta">
                       Download the latest beta version
@@ -132,20 +132,20 @@ export default async function Header() {
                       href="/programs/oss-contributor-benefit"
                       title="OSS Contributor Program"
                     >
-                      Contribute to PearAI and get rewards!
+                      Contribute to Cortex and get rewards!
                     </ListItem>
                     <ListItem
                       href="/programs/beta-tester"
                       title="Beta Tester Program"
                     >
-                      Join PearAI Beta Tester Program for free PearAI
+                      Join Cortex Beta Tester Program for free Cortex
                       subscription and more!
                     </ListItem>
                   </ul>
                 </DropdownNavItem>
                 <NavItem href="/pricing">Pricing</NavItem>
                 <NavItem
-                  href="https://github.com/trypear/pearai-master"
+                  href="https://github.com/Frankenstein-Labs/cortex-code"
                   target="_blank"
                 >
                   GitHub

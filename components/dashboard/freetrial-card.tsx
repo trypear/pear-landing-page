@@ -18,7 +18,7 @@ type FreeTrialCardProps = {
   loading: boolean;
 };
 
-const DEFAULT_OPEN_APP_CALLBACK = "pearai://pearai.pearai/auth";
+const DEFAULT_OPEN_APP_CALLBACK = "pearai://cortex.dev/auth";
 const DEFAULT_FREE_TRIAL_MAX_QUOTA = 50; // Sync with "FREE_TRIAL_MAX_QUOTA" env var from server
 
 export default function FreeTrialCard({
@@ -43,7 +43,7 @@ export default function FreeTrialCard({
         <CardContent>
           <div className="mb-4">
             <div className="flex justify-between">
-              <p className="font-medium">PearAI Credits</p>
+              <p className="font-medium">Cortex Credits</p>
               <p className="text-sm text-muted-foreground">
                 {loading ? (
                   "-"
@@ -51,7 +51,7 @@ export default function FreeTrialCard({
                   <strong>
                     {usage?.percent_credit_used != null
                       ? `${Math.min(usage.percent_credit_used, 100)}%`
-                      : "Usage info not found. Contact PearAI support"}
+                      : "Usage info not found. Contact Cortex support"}
                   </strong>
                 )}
               </p>
@@ -64,7 +64,7 @@ export default function FreeTrialCard({
             <div className="flex justify-between">
               <p className="text-sm text-muted-foreground">
                 {loading ? "-" : Math.min(usage?.percent_credit_used ?? 0, 100)}
-                % of free trial PearAI Credits used
+                % of free trial Cortex Credits used
               </p>
             </div>
           </div>
@@ -109,7 +109,7 @@ export default function FreeTrialCard({
                   href={DEFAULT_OPEN_APP_CALLBACK + "?" + openAppQueryParams}
                   target="_parent"
                 >
-                  Open PearAI
+                  Open Cortex
                 </Link>
               </Button>
             </div>
@@ -120,7 +120,7 @@ export default function FreeTrialCard({
           <div className="mt-4 flex items-start text-xs text-muted-foreground">
             <InfoIcon className="mr-1 mt-0.5 h-3 w-3 flex-shrink-0" />
             <div>
-              Make sure PearAI is
+              Make sure Cortex is
               <Link href="/pricing" className="mx-1">
                 <span className="text-primary-800 hover:underline">
                   installed.

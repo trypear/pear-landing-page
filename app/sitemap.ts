@@ -1,6 +1,6 @@
 import { MetadataRoute } from "next/types";
 
-const BASE_URL = "https://trypear.ai";
+const BASE_URL = "https://cortex.dev";
 
 const pages: Array<{
   route: string;

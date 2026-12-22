@@ -12,7 +12,7 @@ export default function CTA() {
         </p>
 
         <p className="mt-1 text-2xl font-medium text-black/50 lg:mt-4 lg:text-[32px] lg:font-semibold">
-          Try PearAI for free.
+          Try Cortex for free.
         </p>
 
         <div className="mt-6 flex flex-col p-4 lg:mt-10">
@@ -21,7 +21,7 @@ export default function CTA() {
           </Button>
 
           <a
-            href="https://trypear.ai/docs/contributors"
+            href="https://cortex.dev/docs/contributors"
             className="mt-1 text-black underline decoration-black/50 underline-offset-1 hover:decoration-black/20"
           >
             Interested in contributing?

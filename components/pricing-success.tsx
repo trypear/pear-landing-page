@@ -20,7 +20,7 @@ export default function PricingSuccess() {
           {/* Page header */}
           <div className="mx-auto max-w-3xl text-center text-2xl md:text-3xl lg:text-4xl">
             <h1 className="h1 leading-tight">
-              Thank you for subscribing to PearAI!
+              Thank you for subscribing to Cortex!
             </h1>
           </div>
 
@@ -35,8 +35,8 @@ export default function PricingSuccess() {
                 aria-hidden="true"
               ></div>
               <div className="text-center text-gray-700">
-                We hope you enjoy using Pear. Feel free to send any suggestions
-                our way at{" "}
+                We hope you enjoy using Cortex. Feel free to send any
+                suggestions our way at{" "}
                 <Link
                   href={`mailto:${CONTACT_EMAIL}`}
                   className="font-medium text-gray-900 underline"

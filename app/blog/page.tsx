@@ -8,7 +8,7 @@ import Footer from "@/components/footer";
 export const metadata: Metadata = constructMetadata({
   title: "Blog",
   description:
-    "Discover insightful articles and the latest updates on PearAI. Stay informed, inspired, and ahead with expert tips, trends, and guides.",
+    "Discover insightful articles and the latest updates on Cortex. Stay informed, inspired, and ahead with expert tips, trends, and guides.",
   canonical: "/blog",
 });
 

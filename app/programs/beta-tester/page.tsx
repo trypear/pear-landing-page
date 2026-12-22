@@ -19,7 +19,7 @@ const faqData: FAQItem[] = [
     question: "What's In It For You?",
     answer: (
       <ul className="list-disc space-y-1 pl-4 text-left">
-        <li>Free base PearAI subscription for the entire month</li>
+        <li>Free base Cortex subscription for the entire month</li>
         <li>Exclusive early access to experimental features and updates</li>
         <li>
           Direct influence on product development—your feedback shapes what we
@@ -28,7 +28,7 @@ const faqData: FAQItem[] = [
         <li>
           Be part of the inner circle that&apos;s helping create the next
           generation of AI tools. You&apos;ll get a special Discord role as well
-          on the PearAI server.
+          on the Cortex server.
         </li>
       </ul>
     ),
@@ -95,14 +95,14 @@ const BetaTester: React.FC = () => {
         <section className="mx-auto mb-[68px] mt-[122px] flex max-w-[1049px] flex-col">
           <div className="mb-16 flex flex-col gap-5">
             <h2 className="text-[44px] font-semibold text-black">
-              Join the PearAI Beta Tester Program!
+              Join the Cortex Beta Tester Program!
             </h2>
             <p className="text-xl text-[#666666]">
-              At PearAI, our mission is to allow anyone to turn their ideas into
+              At Cortex, our mission is to allow anyone to turn their ideas into
               creation. We&apos;re constantly adding new features and updates to
               get closer to our goal. To make sure public releases are bug-free,
-              we regularly release early versions of PearAI with experimental
-              features to those in the PearAI Beta Tester Program!
+              we regularly release early versions of Cortex with experimental
+              features to those in the Cortex Beta Tester Program!
             </p>
           </div>
 

@@ -69,8 +69,8 @@ export function SubscriberFeedbackForm() {
   return (
     <div className="my-8">
       <div className="mb-6 text-center text-gray-700">
-        You can start using PearAI immediately! But if you have a second,
-        we&apos;d love to learn more about how you plan to use PearAI! It&apos;d
+        You can start using Cortex immediately! But if you have a second,
+        we&apos;d love to learn more about how you plan to use Cortex! It&apos;d
         be very helpful - but totally optional!
       </div>
 
@@ -81,7 +81,7 @@ export function SubscriberFeedbackForm() {
             name="projectDescription"
             render={({ field }) => (
               <FormItem>
-                <FormLabel>What are you building with PearAI?</FormLabel>
+                <FormLabel>What are you building with Cortex?</FormLabel>
                 <FormControl>
                   <Textarea
                     placeholder="I'm working on..."
@@ -100,11 +100,11 @@ export function SubscriberFeedbackForm() {
             render={({ field }) => (
               <FormItem>
                 <FormLabel>
-                  What made you choose PearAI over alternatives?
+                  What made you choose Cortex over alternatives?
                 </FormLabel>
                 <FormControl>
                   <Textarea
-                    placeholder="I chose PearAI because..."
+                    placeholder="I chose Cortex because..."
                     className="min-h-[100px]"
                     {...field}
                   />

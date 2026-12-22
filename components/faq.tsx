@@ -15,12 +15,12 @@ import CTA from "./cta";
 const faqData: FAQItem[] = [
   {
     id: "name",
-    question: "Why is it called PearAI?!",
-    answer: <p>Pair programming... Pear Programming... PearAI! 🍐💡</p>,
+    question: "Why is it called Cortex?!",
+    answer: <p>Pair programming... Cortex Programming... Cortex! 🍐💡</p>,
   },
   {
     id: "privacy",
-    question: "Does PearAI store my code?!",
+    question: "Does Cortex store my code?!",
     answer: (
       <p>
         No. All codebase indexing occurs and remains strictly local on your
@@ -40,7 +40,7 @@ const faqData: FAQItem[] = [
   },
   {
     id: "contribute",
-    question: "How can I contribute to PearAI?!",
+    question: "How can I contribute to Cortex?!",
     answer: (
       <p>
         See the contributor&apos;s section:{" "}
@@ -103,7 +103,7 @@ const FAQComponent: React.FC = () => {
                   Discord
                 </Link>{" "}
                 or through{" "}
-                <a href="mailto:pear@trypear.ai" className="underline">
+                <a href="mailto:hello@cortex.dev" className="underline">
                   email
                 </a>
                 .
@@ -111,9 +111,9 @@ const FAQComponent: React.FC = () => {
             </div>
 
             <div>
-              <h3 className="text-xl font-semibold text-black">Why PearAI?</h3>
+              <h3 className="text-xl font-semibold text-black">Why Cortex?</h3>
               <p className="text-xl text-[#666666]">
-                You just want to be able to make what you want, fast. PearAI
+                You just want to be able to make what you want, fast. Cortex
                 gets you that.
               </p>
             </div>

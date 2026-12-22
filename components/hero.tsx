@@ -49,19 +49,19 @@ export default function Hero() {
           >
             <img
               src="/images/HeroImageLarge.svg"
-              alt="PearAI Hero"
+              alt="Cortex Hero"
               width={1920}
               height={1080}
             />
             <img
               src="/images/HeroImageLarge.svg"
-              alt="PearAI Hero"
+              alt="Cortex Hero"
               width={1920}
               height={1080}
             />
             <img
               src="/images/HeroImageLarge.svg"
-              alt="PearAI Hero"
+              alt="Cortex Hero"
               width={1920}
               height={1080}
             />

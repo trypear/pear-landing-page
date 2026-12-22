@@ -15,7 +15,7 @@ const AboutComponent: React.FC = () => {
             </div>
             <h2 className="text-[44px] font-semibold text-black">About Us</h2>
             <p className="text-xl text-[#666666]">
-              Any idea you have, PearAI is here to help you build it. PearAI is
+              Any idea you have, Cortex is here to help you build it. Cortex is
               an AI code editor with a suite of the best AI tools to allow you
               to make what you want. Not just for prototyping, but for a long
               lifespan of added features and growth.
@@ -27,7 +27,7 @@ const AboutComponent: React.FC = () => {
 
           <div className="flex flex-col gap-10">
             <span className="text-[44px] font-semibold text-black">
-              Features - stay tuned for PearAI V2!
+              Features - stay tuned for Cortex V2!
             </span>
 
             <div className="items-center justify-center lg:flex-col">
@@ -38,7 +38,7 @@ const AboutComponent: React.FC = () => {
                     <div className="space-y-2">
                       <div className="flex items-end justify-between">
                         <span className="text-2xl font-medium">
-                          PearAI Creator
+                          Cortex Creator
                           <br />
                           (Coming Soon)
                         </span>
@@ -47,15 +47,15 @@ const AboutComponent: React.FC = () => {
                         </span>
                       </div>
                       <p className="text-base text-[#666666]">
-                        Create new projects from scratch! PearAI ensures your
+                        Create new projects from scratch! Cortex ensures your
                         project adheres to the latest technologies and best
                         practices.
                       </p>
                     </div>
                     <div className="flex items-center justify-center">
                       <img
-                        src="/images/PearAICreatorVector.svg"
-                        alt="PearAI Creator"
+                        src="/images/CortexCreatorVector.svg"
+                        alt="Cortex Creator"
                         className="h-auto w-full"
                         width={240}
                         height={240}
@@ -69,7 +69,7 @@ const AboutComponent: React.FC = () => {
                     <div className="space-y-2">
                       <div className="flex items-end justify-between">
                         <span className="text-2xl font-medium">
-                          PearAI Agent
+                          Cortex Agent
                         </span>
                         <span className="mb-1 text-sm font-normal text-[#b3b3b3]">
                           Powered by Roo Code / Cline
@@ -82,8 +82,8 @@ const AboutComponent: React.FC = () => {
                     </div>
                     <div className="flex items-center justify-center">
                       <img
-                        src="/images/PearAIAgentVector.svg"
-                        alt="PearAI Agent"
+                        src="/images/CortexAgentVector.svg"
+                        alt="Cortex Agent"
                         className="h-auto w-full"
                         width={240}
                         height={240}
@@ -100,7 +100,7 @@ const AboutComponent: React.FC = () => {
                     <div className="space-y-2">
                       <div className="flex items-end justify-between">
                         <span className="text-2xl font-medium">
-                          PearAI Router
+                          Cortex Router
                         </span>
                       </div>
                       <p className="text-base text-[#666666]">
@@ -109,8 +109,8 @@ const AboutComponent: React.FC = () => {
                     </div>
                     <div className="flex items-center justify-center">
                       <img
-                        src="/images/PearAIRouterVector.svg"
-                        alt="PearAI Creator"
+                        src="/images/CortexRouterVector.svg"
+                        alt="Cortex Creator"
                         className="h-auto w-full"
                         width={240}
                         height={240}
@@ -124,7 +124,7 @@ const AboutComponent: React.FC = () => {
                     <div className="space-y-2">
                       <div className="flex items-end justify-between">
                         <span className="text-2xl font-medium">
-                          PearAI Chat
+                          Cortex Chat
                         </span>
                         <span className="mb-1 text-sm font-normal text-[#b3b3b3]">
                           Powered by Continue
@@ -136,8 +136,8 @@ const AboutComponent: React.FC = () => {
                     </div>
                     <div className="flex items-center justify-center">
                       <img
-                        src="/images/PearAIChatVector.svg"
-                        alt="PearAI Agent"
+                        src="/images/CortexChatVector.svg"
+                        alt="Cortex Agent"
                         className="h-auto w-full"
                         width={240}
                         height={240}
@@ -154,24 +154,24 @@ const AboutComponent: React.FC = () => {
                     <div className="space-y-2">
                       <div className="flex items-end justify-between">
                         <span className="text-2xl font-medium">
-                          PearAI Login
+                          Cortex Login
                           <br />
                           (Coming Soon)
                         </span>
                         <span className="mb-1 text-sm font-normal text-[#b3b3b3]">
-                          Powered by PearAI
+                          Powered by Cortex
                         </span>
                       </div>
                       <p className="text-base text-[#666666]">
-                        Almost all projects require users to login. Let PearAI
+                        Almost all projects require users to login. Let Cortex
                         help you with this with best practices and the latest
                         tools.
                       </p>
                     </div>
                     <div className="flex items-center justify-center">
                       <img
-                        src="/images/PearAILoginVector.svg"
-                        alt="PearAI Creator"
+                        src="/images/CortexLoginVector.svg"
+                        alt="Cortex Creator"
                         className="h-auto w-full"
                         width={240}
                         height={240}
@@ -185,7 +185,7 @@ const AboutComponent: React.FC = () => {
                     <div className="space-y-2">
                       <div className="flex items-end justify-between">
                         <span className="text-2xl font-medium">
-                          PearAI Launch
+                          Cortex Launch
                           <br />
                           (Coming Soon)
                         </span>
@@ -200,8 +200,8 @@ const AboutComponent: React.FC = () => {
                     </div>
                     <div className="flex items-center justify-center">
                       <img
-                        src="/images/PearAILaunchVector.svg"
-                        alt="PearAI Agent"
+                        src="/images/CortexLaunchVector.svg"
+                        alt="Cortex Agent"
                         className="h-auto w-full"
                         width={240}
                         height={240}

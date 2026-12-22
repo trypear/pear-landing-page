@@ -5,7 +5,7 @@ import { createClient } from "@/utils/supabase/server";
 
 export const metadata: Metadata = constructMetadata({
   title: "Beta Download",
-  description: "Download the beta version of PearAI.",
+  description: "Download the beta version of Cortex.",
   canonical: "/beta",
 });
 

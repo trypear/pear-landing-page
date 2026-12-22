@@ -7,17 +7,17 @@ import CTA from "./cta";
 
 const testimonials = [
   {
-    text: "If you've ever copy-pasted code into ChatGPT or Claude, download PearAI right now. Just a week ago I told an engineer on the Meta DevX team to check out Pear and see how far behind Meta was. I worked in mostly Hack (PHP), Python, and Javascript at Meta. My current startup requires almost all Swift iOS. PearAI has brought me from complete noob to at least Senior Engineer productivity in Swift iOS in less than a month. Finally, because I use the various LLMs mostly for coding I've canceled my Copilot, Claude, and ChatGPT subscriptions since switching, saving $30+/month.",
+    text: "If you've ever copy-pasted code into ChatGPT or Claude, download Cortex right now. Just a week ago I told an engineer on the Meta DevX team to check out Cortex and see how far behind Meta was. I worked in mostly Hack (PHP), Python, and Javascript at Meta. My current startup requires almost all Swift iOS. Cortex has brought me from complete noob to at least Senior Engineer productivity in Swift iOS in less than a month. Finally, because I use the various LLMs mostly for coding I've canceled my Copilot, Claude, and ChatGPT subscriptions since switching, saving $30+/month.",
     author: "Connor Clancy",
     role: "Founder of Taste, prev 5 years @ Meta",
   },
   {
-    text: "PearAI has been a great help with my side projects and learning new programming languages. What sets it apart from standard AI chat tools is its ability to understand my codebase and file context, making the development process more streamlined. It's a useful tool for developers who want contextual AI assistance while coding. I wish my company adopted an AI code editor like this.",
+    text: "Cortex has been a great help with my side projects and learning new programming languages. What sets it apart from standard AI chat tools is its ability to understand my codebase and file context, making the development process more streamlined. It's a useful tool for developers who want contextual AI assistance while coding. I wish my company adopted an AI code editor like this.",
     author: "Jackson Z",
     role: "Big Tech Software Engineer, Prev. Tesla AI",
   },
   {
-    text: "PearAI has transformed my workflow completely - it's like having a senior developer by my side 24/7. Whether I'm implementing AWS file storage or making architectural decisions, the '@codebase' context feature ensures precise solutions. With an amazing community always there for support, I'm shipping projects faster and with better quality. Couldn't recommend it enough for developers looking to boost their productivity.",
+    text: "Cortex has transformed my workflow completely - it's like having a senior developer by my side 24/7. Whether I'm implementing AWS file storage or making architectural decisions, the '@codebase' context feature ensures precise solutions. With an amazing community always there for support, I'm shipping projects faster and with better quality. Couldn't recommend it enough for developers looking to boost their productivity.",
     author: "Ricardo Freitas",
     role: "Computer Science Student & Freelancer",
   },
@@ -67,10 +67,10 @@ export default function Showcase() {
         <div className="z-10 max-w-3xl lg:max-w-[1049px]">
           <div className="flex flex-col items-center justify-center gap-4 pb-5 lg:pb-8">
             <span className="text-4xl font-semibold lg:text-[44px]">
-              Makers Love PearAI.
+              Makers Love Cortex.
             </span>
             <span className="hidden text-xl text-[#666666] lg:block">
-              PearAI is made for makers of any technical level!
+              Cortex is made for makers of any technical level!
             </span>
           </div>
 

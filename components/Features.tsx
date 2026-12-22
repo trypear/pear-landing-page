@@ -5,7 +5,7 @@ export default function Features() {
 
       <div className="flex items-center justify-center lg:pb-8">
         <span className="max-w-md text-center text-4xl font-medium lg:max-w-2xl lg:text-[44px] lg:font-semibold">
-          PearAI Makes You An Expert
+          Cortex Makes You An Expert
         </span>
       </div>
 
@@ -16,13 +16,13 @@ export default function Features() {
           <div className="grid items-start lg:grid-cols-2">
             <div className="space-y-2">
               <span className="text-2xl font-medium leading-tight">
-                PearAI Router
+                Cortex Router
               </span>
               <p className="text-base text-[#666666]">
                 The best AI model for coding changes by the week, only known to
-                insiders managing multiple subscriptions. PearAI Router
+                insiders managing multiple subscriptions. Cortex Router
                 automatically connects you to the highest-performing AI models
-                for coding across all tools. Simply select &apos;PearAI
+                for coding across all tools. Simply select &apos;Cortex
                 Model&apos; to get the best on market with a single
                 subscription.
               </p>
@@ -30,7 +30,7 @@ export default function Features() {
 
             <div className="space-y-3 pt-7 lg:pl-10 lg:pt-0">
               <div className="flex items-center gap-2 rounded-xl border-2 border-[#A1DB4B] bg-[#B3F353] px-4 py-5 opacity-80">
-                <span className="font-medium">PearAI Model</span>
+                <span className="font-medium">Cortex Model</span>
                 <span className="font-mono font-medium text-[#666666]">
                   94.10
                 </span>
@@ -73,7 +73,7 @@ export default function Features() {
               <div className="space-y-1 lg:space-y-2 lg:px-7">
                 <div className="flex flex-col justify-between gap-1 lg:flex-row lg:items-end lg:gap-0">
                   <span className="text-2xl font-medium">
-                    PearAI Creator <br />{" "}
+                    Cortex Creator <br />{" "}
                   </span>
                   <span className="flex text-base font-normal lg:hidden">
                     (Coming Soon)
@@ -86,14 +86,14 @@ export default function Features() {
                   (Coming Soon)
                 </span>
                 <p className="text-base text-[#666666]">
-                  Create new projects from scratch! PearAI ensures your project
+                  Create new projects from scratch! Cortex ensures your project
                   adheres to the latest technologies and best practices.
                 </p>
               </div>
               <div className="relative flex items-center justify-center">
                 <img
-                  src="/images/PearAICreatorVector.svg"
-                  alt="PearAI Creator"
+                  src="/images/CortexCreatorVector.svg"
+                  alt="Cortex Creator"
                   className="h-full w-full"
                   width={240}
                   height={240}
@@ -109,7 +109,7 @@ export default function Features() {
             <div className="flex h-full flex-col justify-between">
               <div className="space-y-1 lg:space-y-2">
                 <div className="flex flex-col justify-between gap-1 lg:flex-row lg:items-end lg:gap-0">
-                  <span className="text-2xl font-medium">PearAI Agent</span>
+                  <span className="text-2xl font-medium">Cortex Agent</span>
                   <span className="mb-1 text-[#b3b3b3]">
                     Powered by Roo Code / Cline*
                   </span>
@@ -121,8 +121,8 @@ export default function Features() {
               </div>
               <div className="flex items-center justify-center">
                 <img
-                  src="/images/PearAIAgentVector.svg"
-                  alt="PearAI Agent"
+                  src="/images/CortexAgentVector.svg"
+                  alt="Cortex Agent"
                   className="h-auto w-full lg:pb-7"
                   width={240}
                   height={240}
@@ -140,24 +140,24 @@ export default function Features() {
             <div className="flex h-full flex-col justify-between">
               <div className="space-y-1 lg:space-y-2">
                 <div className="flex flex-col justify-between gap-1 lg:flex-row lg:items-end lg:gap-0">
-                  <span className="text-2xl font-medium">PearAI Login</span>
+                  <span className="text-2xl font-medium">Cortex Login</span>
                   <span className="flex text-base font-normal lg:hidden">
                     (Coming Soon)
                   </span>
-                  <span className="mb-1 text-[#b3b3b3]">Powered by PearAI</span>
+                  <span className="mb-1 text-[#b3b3b3]">Powered by Cortex</span>
                 </div>
                 <span className="hidden text-base font-normal lg:flex">
                   (Coming Soon)
                 </span>
                 <p className="text-base text-[#666666]">
-                  Almost all projects require users to login. Let PearAI help
+                  Almost all projects require users to login. Let Cortex help
                   you with this with best practices and the latest tools.
                 </p>
               </div>
               <div className="relative flex-col items-center justify-center">
                 <img
-                  src="/images/PearAILoginVector.svg"
-                  alt="PearAI Creator"
+                  src="/images/CortexLoginVector.svg"
+                  alt="Cortex Creator"
                   className="h-auto w-full lg:pb-7"
                   width={240}
                   height={240}
@@ -173,7 +173,7 @@ export default function Features() {
             <div className="flex h-full flex-col justify-between">
               <div className="space-y-0 px-3 lg:space-y-2 lg:px-0">
                 <div className="flex flex-col justify-between gap-1 lg:flex-row lg:items-end lg:gap-0">
-                  <span className="text-2xl font-medium">PearAI Launch</span>
+                  <span className="text-2xl font-medium">Cortex Launch</span>
                   <span className="flex text-base font-normal lg:hidden">
                     (Coming Soon)
                   </span>
@@ -191,8 +191,8 @@ export default function Features() {
               </div>
               <div className="relative flex items-center justify-center">
                 <img
-                  src="/images/PearAILaunchVector.svg"
-                  alt="PearAI Agent"
+                  src="/images/CortexLaunchVector.svg"
+                  alt="Cortex Agent"
                   className="h-auto w-full"
                   width={240}
                   height={240}
