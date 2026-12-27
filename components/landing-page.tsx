@@ -1,4 +1,3 @@
-import Image from "next/image";
 import Link from "next/link";
 import {
   ArrowDownRight,
@@ -13,6 +12,7 @@ import {
   ScanSearch,
   ShieldCheck,
 } from "lucide-react";
+import CortexDemoVideo from "./cortex-demo-video";
 
 const workflow = [
   {
@@ -72,35 +72,29 @@ const principles = [
   },
 ];
 
-function ScreenshotCard({
+function VideoCard({
   src,
-  alt,
+  description,
   label,
   caption,
   priority = false,
   sourceHref,
-  aspect = "wide",
 }: {
   src: string;
-  alt: string;
+  description: string;
   label: string;
   caption: string;
   priority?: boolean;
   sourceHref?: string;
-  aspect?: "wide" | "detail";
 }) {
   return (
     <figure className="cortex-shot">
-      <div
-        className={`cortex-shot__image ${aspect === "detail" ? "cortex-shot__image--detail" : ""}`}
-      >
-        <Image
+      <div className="cortex-shot__video-frame">
+        <CortexDemoVideo
           src={src}
-          alt={alt}
-          fill
-          priority={priority}
-          sizes="(min-width: 1024px) 48vw, 100vw"
-          className="cortex-shot__img"
+          type={src.endsWith(".webm") ? "video/webm" : "video/mp4"}
+          ariaLabel={description}
+          preload={priority ? "auto" : "metadata"}
         />
       </div>
       <figcaption className="cortex-shot__caption">
@@ -156,11 +150,12 @@ export default function LandingPage() {
         </div>
         <div className="cortex-hero__visual">
           <div className="cortex-hero__glow" aria-hidden="true" />
-          <ScreenshotCard
-            src="/images/cortex-editor-workspace.jpg"
-            alt="Cortex editor workspace with a project file explorer, central editor area and preview panel."
-            label="Cortex · editor workspace"
-            caption="Product screenshot"
+          <VideoCard
+            src="/videos/pearai-inline-edit.webm"
+            description="PearAI demo showing a selected code block edited by AI and reviewed as a diff."
+            label="PearAI · inline edit"
+            caption="View demo source"
+            sourceHref="https://github.com/trypear/pearai-submodule/blob/main/docs/static/videos/cmd%2Bi-documentation.webm"
             priority
           />
           <div className="cortex-hero__visual-meta">
@@ -235,32 +230,35 @@ export default function LandingPage() {
         <div className="cortex-section-heading cortex-section-heading--editor">
           <div>
             <p className="cortex-kicker">Open-source editor, in context</p>
-            <h2 id="editor-title">A closer look at the editor.</h2>
+            <h2 id="editor-title">See the work in motion.</h2>
           </div>
           <p>
-            PearAI helped shape the open-source AI editor landscape. This
-            official PearAI visual is included as a product reference, alongside
-            a Cortex workspace screenshot.
+            Short PearAI demonstrations show code explanation and saved
+            context—two different ways an AI coding workspace can support a
+            developer.
           </p>
         </div>
         <div className="cortex-editor__grid">
-          <ScreenshotCard
-            src="/images/pearai-editor-official.webp"
-            alt="Official PearAI product image showing its AI code editor open on a laptop."
-            label="PearAI · editor reference"
-            caption="View source at PearAI"
-            sourceHref="https://trypear.ai/blog/why-open-source"
+          <VideoCard
+            src="/videos/pearai-code-chat.webm"
+            description="PearAI demo showing code selected in the editor and explained in an AI chat panel."
+            label="PearAI · code chat"
+            caption="View demo source"
+            sourceHref="https://github.com/trypear/pearai-submodule/blob/main/docs/static/videos/cmd%2Bl-documentation.webm"
           />
-          <ScreenshotCard
-            src="/images/cortex-ai-creator-beta.jpg"
-            alt="Cortex AI Creator beta interface displayed within the editor."
-            label="Cortex · creator beta"
-            caption="Product screenshot"
+          <VideoCard
+            src="/videos/pearai-memory-demo.mp4"
+            description="PearAI demo showing a short user note being saved and summarized as AI memory."
+            label="PearAI · memory demo"
+            caption="View demo source"
+            sourceHref="https://github.com/trypear/pearai-submodule/blob/main/gui/public/assets/pearai-memory-welcome.mp4"
           />
         </div>
         <p className="cortex-editor__credit">
-          PearAI is a separate project. Its product image is shown for reference
-          and credited to the official PearAI website.
+          PearAI is a separate project. These source videos are reference demos,
+          not claims about features currently available in Cortex. The clips are
+          unmodified and licensed under Apache 2.0; see the{" "}
+          <a href="/videos/ATTRIBUTION.md">media attribution</a>.
         </p>
       </section>
 
@@ -291,20 +289,6 @@ export default function LandingPage() {
                 <p>{body}</p>
               </article>
             ))}
-          </div>
-          <div className="cortex-principles__screens">
-            <ScreenshotCard
-              src="/images/cortex-code-context.jpg"
-              alt="Close-up of syntax-highlighted code in the Cortex editor with a visible text cursor."
-              label="Code context"
-              caption="Editor detail"
-              aspect="detail"
-            />
-            <p>
-              Context should be useful, visible and yours to control. These
-              screenshots show the editor and creator interfaces in the current
-              project.
-            </p>
           </div>
         </div>
       </section>
