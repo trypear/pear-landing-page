@@ -1,3 +1,4 @@
+import "./css/cortex-home.css";
 import "./css/style.css";
 import "./globals.css";
 import { GeistSans } from "geist/font/sans";
