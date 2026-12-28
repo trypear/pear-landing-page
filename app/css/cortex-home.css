@@ -70,8 +70,9 @@
   min-height: 100vh;
   background: var(--cx-bg);
   color: var(--cx-fg);
-  font-family: var(--font-geist-sans), system-ui, "Helvetica Neue", Helvetica,
-    Arial, sans-serif;
+  font-family:
+    var(--font-geist-sans), system-ui, "Helvetica Neue", Helvetica, Arial,
+    sans-serif;
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
 }
@@ -117,7 +118,9 @@ body:has(#cortex-home) header nav button:not(.bg-black) {
   font-weight: 400 !important;
   letter-spacing: 0.01em;
   border-radius: 9999px !important;
-  transition: color 150ms ease, background-color 150ms ease;
+  transition:
+    color 150ms ease,
+    background-color 150ms ease;
 }
 
 body:has(#cortex-home) header nav a:hover,
@@ -185,7 +188,10 @@ body:has(#cortex-home) header ul.bg-background a:hover {
   letter-spacing: 0.005em;
   text-decoration: none;
   white-space: nowrap;
-  transition: background 150ms ease, border-color 150ms ease, color 150ms ease;
+  transition:
+    background 150ms ease,
+    border-color 150ms ease,
+    color 150ms ease;
 }
 
 .cx-pill svg {
@@ -231,7 +237,9 @@ body:has(#cortex-home) header ul.bg-background a:hover {
   font-weight: 400;
   letter-spacing: 0.005em;
   text-decoration: none;
-  transition: color 150ms ease, gap 150ms ease;
+  transition:
+    color 150ms ease,
+    gap 150ms ease;
 }
 
 .cx-accent-link svg {
@@ -254,7 +262,9 @@ body:has(#cortex-home) header ul.bg-background a:hover {
   border: 1px solid var(--cx-border);
   border-radius: var(--cx-radius);
   background: var(--cx-card);
-  transition: border-color 180ms ease, background 180ms ease;
+  transition:
+    border-color 180ms ease,
+    background 180ms ease;
 }
 
 .cx-card--large {
@@ -334,7 +344,8 @@ body:has(#cortex-home) header ul.bg-background a:hover {
   border: 1px solid rgba(38, 37, 30, 0.14);
   border-radius: 6px;
   background: var(--cx-bg);
-  box-shadow: 0 24px 60px -18px rgba(38, 37, 30, 0.28),
+  box-shadow:
+    0 24px 60px -18px rgba(38, 37, 30, 0.28),
     0 2px 10px rgba(38, 37, 30, 0.08);
 }
 
@@ -369,7 +380,8 @@ body:has(#cortex-home) header ul.bg-background a:hover {
   border: 1px solid rgba(38, 37, 30, 0.14);
   border-radius: 6px;
   background: var(--cx-bg);
-  box-shadow: 0 20px 50px -12px rgba(38, 37, 30, 0.3),
+  box-shadow:
+    0 20px 50px -12px rgba(38, 37, 30, 0.3),
     0 2px 8px rgba(38, 37, 30, 0.08);
 }
 
@@ -662,7 +674,10 @@ body:has(#cortex-home) header ul.bg-background a:hover {
   font-size: 13.5px;
   font-weight: 400;
   cursor: pointer;
-  transition: background 150ms ease, color 150ms ease, border-color 150ms ease;
+  transition:
+    background 150ms ease,
+    color 150ms ease,
+    border-color 150ms ease;
 }
 
 .cx-gallery__tab:hover {
@@ -732,7 +747,9 @@ body:has(#cortex-home) header ul.bg-background a:hover {
   font-weight: 400;
   opacity: 0;
   transform: translateY(4px);
-  transition: opacity 160ms ease, transform 160ms ease;
+  transition:
+    opacity 160ms ease,
+    transform 160ms ease;
 }
 
 .cx-editor-frame__hint svg {
@@ -802,7 +819,9 @@ body:has(#cortex-home) header ul.bg-background a:hover {
   color: var(--cx-fg);
   text-align: left;
   cursor: pointer;
-  transition: border-color 160ms ease, background 160ms ease;
+  transition:
+    border-color 160ms ease,
+    background 160ms ease;
 }
 
 .cx-thumb:hover {
@@ -1167,7 +1186,9 @@ body:has(#cortex-home) header ul.bg-background a:hover {
   background: transparent;
   color: var(--cx-text-sec);
   cursor: pointer;
-  transition: background 140ms ease, color 140ms ease;
+  transition:
+    background 140ms ease,
+    color 140ms ease;
 }
 
 .cx-theme-pill__btn:hover {
