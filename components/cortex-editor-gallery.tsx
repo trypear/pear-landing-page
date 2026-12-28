@@ -1,92 +1,81 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { ArrowUpRight, Maximize2, X } from "lucide-react";
+import { Maximize2, X } from "lucide-react";
 
 export type EditorShot = {
   id: string;
   label: string;
-  editor: string;
+  tag: string;
   title: string;
   description: string;
   src: string;
+  darkSrc?: string;
   alt: string;
-  sourceLabel: string;
-  sourceHref: string;
 };
 
 export const EDITOR_SHOTS: EditorShot[] = [
   {
-    id: "ai-workspace",
-    label: "AI Workspace",
-    editor: "Zed reference",
-    title: "Conversation beside the source",
+    id: "workspace",
+    label: "Workspace",
+    tag: "Explorer + Editor",
+    title: "Calm TypeScript workspace without clutter",
     description:
-      "Keep reasoning threads, checkpoints, and the active file side by side without losing sight of the diff.",
-    src: "/images/editors/editor-ai-workspace.webp",
-    alt: "Dark code editor showing an AI reasoning thread beside a Rust source file, with no VS Code logo.",
-    sourceLabel: "Zed",
-    sourceHref: "https://zed.dev",
+      "File tree, breadcrumbs, git status indicators, and crisp syntax highlighting tuned for long engineering sessions.",
+    src: "/images/vscode/vscode-workspace.webp",
+    darkSrc: "/images/vscode/vscode-workspace-dark.webp",
+    alt: "Code editor workspace showing a TypeScript file explorer, tabs, breadcrumbs, and planner.ts with no VS Code logo.",
   },
   {
-    id: "split-code",
-    label: "Split Editing",
-    editor: "Lapce reference",
-    title: "Two languages, one focus",
+    id: "diff",
+    label: "Diff Review",
+    tag: "Side-by-side Git diff",
+    title: "Every line changed, clear before you commit",
     description:
-      "Inspect backend logic and frontend components side by side in a crisp, distraction-free split view.",
-    src: "/images/editors/editor-split-code.webp",
-    alt: "Dark Lapce code editor displaying Rust and JavaScript files in split panes with a clean file explorer and no VS Code logo.",
-    sourceLabel: "Lapce",
-    sourceHref: "https://github.com/lapce/lapce",
+      "Inspect additions and deletions side by side with inline hunk markers, Source Control badges, and clean commit actions.",
+    src: "/images/vscode/vscode-diff.webp",
+    darkSrc: "/images/vscode/vscode-diff-dark.webp",
+    alt: "Side-by-side Git diff editor comparing changes in review.ts with green additions and Source Control view, with no VS Code logo.",
   },
   {
-    id: "review-threads",
-    label: "Inline Review",
-    editor: "Zed reference",
-    title: "Context attached to every line",
+    id: "split",
+    label: "Split View",
+    tag: "Multi-pane",
+    title: "Keep backend and UI code side by side",
     description:
-      "Surface linked discussions and commit history right where you read code instead of burying them in separate tabs.",
-    src: "/images/editors/editor-review-threads.webp",
-    alt: "Dark code editor showing inline review threads and commit history over Rust imports, with no VS Code logo.",
-    sourceLabel: "Zed",
-    sourceHref: "https://zed.dev/blog/agent-blame",
+      "Compare model routing logic directly next to the React panel that renders it—zero tab-switching fatigue.",
+    src: "/images/vscode/vscode-split.webp",
+    alt: "Split-pane code editor displaying router.ts and workspace.tsx side by side with file explorer, with no VS Code logo.",
   },
   {
-    id: "lsp-docs",
-    label: "LSP & Docs",
-    editor: "LazyVim reference",
-    title: "Completion with instant documentation",
+    id: "terminal",
+    label: "Terminal",
+    tag: "Integrated shell",
+    title: "Git status and tests right beneath your file",
     description:
-      "Stay in flow with fast symbol lookup, inline completion menus, and rich signature docs directly over your buffer.",
-    src: "/images/editors/editor-lsp-docs.webp",
-    alt: "Dark LazyVim Neovim code editor showing a file tree, tab bar, completion menu, and inline Lua documentation popup with no VS Code logo.",
-    sourceLabel: "LazyVim",
-    sourceHref: "https://www.lazyvim.org",
+      "Run git diff stats, unit tests, and build checks without leaving the active editor window.",
+    src: "/images/vscode/vscode-terminal.webp",
+    alt: "Code editor with workspace.tsx open above an integrated terminal running git status, git diff, and tests, with no VS Code logo.",
   },
   {
-    id: "multipane",
-    label: "Multi-pane",
-    editor: "NvChad reference",
-    title: "Structured panes for complex edits",
+    id: "search",
+    label: "Search",
+    tag: "Workspace index",
+    title: "Jump across symbols and references instantly",
     description:
-      "Navigate HTML, scripts, and styles simultaneously with clean status indicators and zero visual clutter.",
-    src: "/images/editors/editor-multipane.webp",
-    alt: "Dark NvChad Neovim editor displaying JavaScript, HTML, and CSS across three panes with a file sidebar and no VS Code logo.",
-    sourceLabel: "NvChad",
-    sourceHref: "https://github.com/NvChad/NvChad",
+      "Filter matches across every file in the repository with highlighted inline previews and direct keyboard jumps.",
+    src: "/images/vscode/vscode-search.webp",
+    alt: "Code editor showing global workspace search results for DiffHunk beside review.ts, with no VS Code logo.",
   },
   {
-    id: "modal-docs",
-    label: "Modal Editing",
-    editor: "Helix reference",
-    title: "Keyboard-first precision",
+    id: "command",
+    label: "Command Palette",
+    tag: "Keyboard-first",
+    title: "Every Git and editor action at your fingertips",
     description:
-      "Combine structural selections with immediate inline reference material for rapid, deliberate refactoring.",
-    src: "/images/editors/editor-modal-docs.webp",
-    alt: "Dark Helix modal code editor displaying Rust code with an inline method documentation overlay and no VS Code logo.",
-    sourceLabel: "Helix",
-    sourceHref: "https://github.com/helix-editor/helix",
+      "Trigger commits, branch switches, refactors, and layout toggles without reaching for the mouse.",
+    src: "/images/vscode/vscode-command.webp",
+    alt: "Code editor displaying the keyboard Command Palette filtered to Git commands over planner.ts, with no VS Code logo.",
   },
 ];
 
@@ -116,7 +105,7 @@ export default function CortexEditorGallery() {
       <div
         className="cx-gallery__tabs"
         role="tablist"
-        aria-label="Code editor workspace views"
+        aria-label="Cortex editor workspace views"
       >
         {EDITOR_SHOTS.map((shot) => {
           const isActive = shot.id === activeShot.id;
@@ -145,21 +134,38 @@ export default function CortexEditorGallery() {
         aria-labelledby={`cx-tab-${activeShot.id}`}
         className="cx-gallery__stage"
       >
-        <div className="cx-frame cx-frame--gallery">
+        <div className="cx-editor-frame">
           <button
             type="button"
-            className="cx-frame__zoom"
+            className="cx-editor-frame__zoom"
             onClick={() => setLightboxShot(activeShot)}
             aria-label={`Expand ${activeShot.label} screenshot`}
           >
-            <img
-              key={activeShot.src}
-              src={activeShot.src}
-              alt={activeShot.alt}
-              className="cx-frame__img cx-frame__img--fade"
-            />
-            <span className="cx-frame__zoom-hint" aria-hidden="true">
-              <Maximize2 /> Inspect
+            {activeShot.darkSrc ? (
+              <>
+                <img
+                  key={`${activeShot.src}-light`}
+                  src={activeShot.src}
+                  alt={activeShot.alt}
+                  className="cx-editor-frame__img cx-img-light cx-fade-in"
+                />
+                <img
+                  key={`${activeShot.darkSrc}-dark`}
+                  src={activeShot.darkSrc}
+                  alt={activeShot.alt}
+                  className="cx-editor-frame__img cx-img-dark cx-fade-in"
+                />
+              </>
+            ) : (
+              <img
+                key={activeShot.src}
+                src={activeShot.src}
+                alt={activeShot.alt}
+                className="cx-editor-frame__img cx-fade-in"
+              />
+            )}
+            <span className="cx-editor-frame__hint" aria-hidden="true">
+              <Maximize2 /> Inspect full size
             </span>
           </button>
         </div>
@@ -169,24 +175,17 @@ export default function CortexEditorGallery() {
             <p className="cx-gallery__title">{activeShot.title}</p>
             <p className="cx-gallery__desc">{activeShot.description}</p>
           </div>
-          <div className="cx-gallery__meta-right">
-            <span className="cx-mono-tag">
+          <div className="cx-gallery__count">
+            <span>{activeShot.tag}</span>
+            <span className="cx-mono">
               {String(activeIndex + 1).padStart(2, "0")} /{" "}
               {String(EDITOR_SHOTS.length).padStart(2, "0")}
             </span>
-            <a
-              href={activeShot.sourceHref}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="cx-inline-link"
-            >
-              {activeShot.sourceLabel} <ArrowUpRight aria-hidden="true" />
-            </a>
           </div>
         </div>
       </div>
 
-      <div className="cx-gallery__grid" aria-label="Additional editor views">
+      <div className="cx-gallery__grid" aria-label="All editor views">
         {EDITOR_SHOTS.map((shot) => {
           const isActive = shot.id === activeShot.id;
           return (
@@ -197,11 +196,28 @@ export default function CortexEditorGallery() {
               onClick={() => setActiveId(shot.id)}
             >
               <div className="cx-thumb__media">
-                <img src={shot.src} alt="" loading="lazy" />
+                {shot.darkSrc ? (
+                  <>
+                    <img
+                      src={shot.src}
+                      alt=""
+                      loading="lazy"
+                      className="cx-img-light"
+                    />
+                    <img
+                      src={shot.darkSrc}
+                      alt=""
+                      loading="lazy"
+                      className="cx-img-dark"
+                    />
+                  </>
+                ) : (
+                  <img src={shot.src} alt="" loading="lazy" />
+                )}
               </div>
               <div className="cx-thumb__caption">
                 <span>{shot.label}</span>
-                <span className="cx-thumb__source">{shot.editor}</span>
+                <span className="cx-thumb__tag">{shot.tag}</span>
               </div>
             </button>
           );
@@ -223,7 +239,7 @@ export default function CortexEditorGallery() {
             <div className="cx-lightbox__bar">
               <div>
                 <strong>{lightboxShot.label}</strong>
-                <span> · {lightboxShot.editor}</span>
+                <span> · {lightboxShot.tag}</span>
               </div>
               <button
                 type="button"
@@ -237,7 +253,12 @@ export default function CortexEditorGallery() {
             <img
               src={lightboxShot.src}
               alt={lightboxShot.alt}
-              className="cx-lightbox__img"
+              className="cx-lightbox__img cx-img-light"
+            />
+            <img
+              src={lightboxShot.darkSrc ?? lightboxShot.src}
+              alt={lightboxShot.alt}
+              className="cx-lightbox__img cx-img-dark"
             />
           </div>
         </div>

@@ -1,130 +1,48 @@
 import Link from "next/link";
-import {
-  ArrowRight,
-  ArrowUpRight,
-  Check,
-  Eye,
-  FileCheck2,
-  FolderGit2,
-  KeyRound,
-  LockKeyhole,
-  ScanSearch,
-  ShieldCheck,
-} from "lucide-react";
+import { ArrowDown, ArrowRight, ArrowUpRight } from "lucide-react";
+import CortexCliCard from "./cortex-cli-card";
 import CortexEditorGallery from "./cortex-editor-gallery";
 
-const pillars = [
-  "Open source by Frankenstein-Labs",
-  "Context-aware edits",
-  "Reviewable diffs",
-  "Human-led approvals",
-  "Built for real codebases",
+const ecosystemCards = [
+  "TypeScript",
+  "Python",
+  "Rust",
+  "Go",
+  "Next.js",
+  "Git Workflows",
+  "Local & Cloud",
+  "Open Source",
 ];
 
-const features = [
+const frontierCards = [
   {
-    id: "feature-split",
-    kicker: "Focused workspace",
-    title: "Turn ideas into clean, reviewable code.",
-    body: "Work across frontend, backend, and configuration files without tab fatigue. Cortex keeps relevant source code visible while changes stay small, legible, and easy to verify.",
-    ctaLabel: "Read the documentation",
-    ctaHref: "/docs",
-    image: "/images/editors/editor-split-code.webp",
-    imageAlt:
-      "Dark Lapce code editor displaying Rust and JavaScript files side by side with a file explorer and no VS Code logo.",
-    caption: "Split-pane editing · Reference: Lapce",
-    reverse: false,
-  },
-  {
-    id: "feature-context",
-    kicker: "Grounded context",
-    title: "Every change tied to the reasoning behind it.",
-    body: "Stop guessing why a line exists. Attach discussions, commit history, and project notes directly to the code so both humans and AI assistants work from shared facts.",
-    ctaLabel: "About Cortex",
-    ctaHref: "/about",
-    image: "/images/editors/editor-review-threads.webp",
-    imageAlt:
-      "Dark code editor showing inline review threads and commit history overlaid on Rust source code, with no VS Code logo.",
-    caption: "Inline context & commit history · Reference: Zed",
-    reverse: true,
-  },
-  {
-    id: "feature-lsp",
-    kicker: "Developer precision",
-    title: "Speed without sacrificing control.",
-    body: "Navigate symbols, inspect inline documentation, and catch issues before anything ships. Fast keyboard workflows and crisp language diagnostics stay front and center.",
+    title: "Multi-model routing",
+    description:
+      "Choose fast inline completions, balanced coding models, or deeper reasoning models—or plug in your own API key anytime.",
     ctaLabel: "Explore pricing",
     ctaHref: "/pricing",
-    image: "/images/editors/editor-lsp-docs.webp",
-    imageAlt:
-      "Dark LazyVim Neovim code editor showing a file tree, inline completion menu, and documentation overlay with no VS Code logo.",
-    caption: "Symbol completion & inline docs · Reference: LazyVim",
-    reverse: false,
+    preview: "router",
+  },
+  {
+    title: "Explicit workspace context",
+    description:
+      "Every file, diff hunk, and symbol stays visible inside the editor so you always know what informs a suggestion.",
+    ctaLabel: "Read the docs",
+    ctaHref: "/docs",
+    preview: "context",
+  },
+  {
+    title: "Open source & inspectable",
+    description:
+      "Built in the open by Frankenstein-Labs on proven editor foundations. Audit permissions, fork workflows, and own your setup.",
+    ctaLabel: "Browse source",
+    ctaHref: "https://github.com/Frankenstein-Labs/Cortex-",
+    external: true,
+    preview: "opensource",
   },
 ];
 
-const workflow = [
-  {
-    number: "01",
-    title: "Understand",
-    description:
-      "Map the task, the relevant files, and architectural constraints before writing a line.",
-    icon: ScanSearch,
-  },
-  {
-    number: "02",
-    title: "Plan",
-    description:
-      "Inspect the proposed scope and approach before any edit touches the working tree.",
-    icon: FileCheck2,
-    gate: "Approval gate",
-  },
-  {
-    number: "03",
-    title: "Modify",
-    description:
-      "Apply focused, multi-file changes that stay anchored to the original intent.",
-    icon: FolderGit2,
-  },
-  {
-    number: "04",
-    title: "Verify",
-    description:
-      "Check diagnostics, tests, and behavior directly against the goal you set.",
-    icon: Check,
-  },
-  {
-    number: "05",
-    title: "Ship",
-    description:
-      "Review the final diff cleanly, then decide when it is ready to merge.",
-    icon: ArrowUpRight,
-    gate: "Your call",
-  },
-];
-
-const principles = [
-  {
-    number: "01",
-    title: "Context stays visible",
-    body: "Know which files, notes, and symbols informed a suggestion—never buried behind opaque prompting.",
-    icon: Eye,
-  },
-  {
-    number: "02",
-    title: "Access stays explicit",
-    body: "Treat permissions and model routing as clear, configurable choices you can inspect, narrow, or revoke.",
-    icon: KeyRound,
-  },
-  {
-    number: "03",
-    title: "Diffs stay reviewable",
-    body: "Favor concise, understandable changes over sprawling rewrites so code review remains fast and trustworthy.",
-    icon: ShieldCheck,
-  },
-];
-
-const changelogHighlights = [
+const changelogEntries = [
   {
     date: "Apr 3, 2025",
     version: "v1.8.6",
@@ -147,253 +65,516 @@ const changelogHighlights = [
   },
 ];
 
+const blogHighlights = [
+  {
+    date: "May 10, 2025",
+    category: "Product",
+    title: "Introducing Cortex Creator (Beta)",
+    author: "Cortex Team",
+    href: "/blog/introducing-pearai-creator",
+  },
+  {
+    date: "Sep 26, 2024",
+    category: "Open Source",
+    title: "Why Open Source Matters for AI Code Editors",
+    author: "Cortex Team",
+    href: "/blog/why-open-source",
+  },
+  {
+    date: "Sep 1, 2024",
+    category: "Engineering",
+    title: "How We Designed Our Servers at Cortex",
+    author: "Nang",
+    href: "/blog/how-we-designed-our-servers-end-to-end-for-pearai",
+  },
+  {
+    date: "Aug 31, 2024",
+    category: "Guide",
+    title: "Setting Up Auto-Complete On Cortex",
+    author: "Nang",
+    href: "/blog/setting-up-auto-complete-on-pearai",
+  },
+];
+
 export default function LandingPage() {
   return (
     <div id="cortex-home" className="cx-home">
-      {/* Hero */}
+      {/* Main Hero (exact cursor.com editorial rhythm) */}
       <section
         id="top"
         aria-labelledby="cx-hero-title"
-        className="cx-hero cx-shell"
+        className="cx-container cx-hero"
       >
-        <div className="cx-hero__copy">
-          <h1 id="cx-hero-title">
-            Built for engineers who care about the code.
+        <div className="cx-hero__header">
+          <h1 id="cx-hero-title" className="cx-hero__title">
+            Cortex is your open-source AI code editor for building real
+            software.
           </h1>
-          <p className="cx-hero__subtitle">
-            Cortex is the open-source AI code editor by
-            Frankenstein-Labs—keeping your task, codebase context, and
-            reviewable diffs together in one calm workspace.
-          </p>
-          <div className="cx-actions">
-            <Link className="cx-btn cx-btn--primary" href="/pricing">
-              Get started
+          <div className="cx-hero__actions">
+            <Link className="cx-pill cx-pill--primary" href="/pricing">
+              Download Cortex <ArrowDown aria-hidden="true" />
             </Link>
             <a
-              className="cx-btn cx-btn--secondary"
+              className="cx-pill cx-pill--secondary"
               href="https://github.com/Frankenstein-Labs/Cortex-"
               target="_blank"
               rel="noopener noreferrer"
             >
-              View on GitHub <ArrowUpRight aria-hidden="true" />
+              View on GitHub <ArrowRight aria-hidden="true" />
             </a>
           </div>
         </div>
 
-        <figure className="cx-hero__stage">
-          <div className="cx-hero__glow" aria-hidden="true" />
-          <div className="cx-frame cx-frame--hero">
-            <img
-              src="/images/editors/editor-ai-workspace.webp"
-              alt="Dark code editor showing an AI conversation thread alongside a Rust source file, with no VS Code logo."
-              className="cx-frame__img"
-            />
+        {/* Painterly canvas backdrop + Real VS Code hero window (zero VS Code logo) */}
+        <div className="cx-stage cx-stage--hero">
+          <img
+            src="/images/backdrops/backdrop-mountain.webp"
+            alt=""
+            aria-hidden="true"
+            className="cx-stage__backdrop"
+          />
+          <div className="cx-stage__content cx-stage__content--hero">
+            <div className="cx-window cx-window--hero">
+              <img
+                src="/images/vscode/vscode-workspace.webp"
+                alt="Real code editor workspace showing Explorer tree, tabs, breadcrumbs, and planner.ts with no VS Code logo."
+                className="cx-window__img cx-img-light"
+              />
+              <img
+                src="/images/vscode/vscode-workspace-dark.webp"
+                alt="Real dark code editor workspace showing Explorer tree, tabs, breadcrumbs, and planner.ts with no VS Code logo."
+                className="cx-window__img cx-img-dark"
+              />
+            </div>
+
+            {/* Subtle floating CLI / Agent summary card echoing cursor.com */}
+            <aside
+              className="cx-float-card"
+              aria-label="Cortex plan review summary"
+            >
+              <div className="cx-float-card__bar">
+                <span className="cx-float-card__dots" aria-hidden="true">
+                  <i />
+                  <i />
+                  <i />
+                </span>
+                <span className="cx-float-card__title">Cortex Agent</span>
+                <span className="cx-float-card__spacer" aria-hidden="true" />
+              </div>
+              <div className="cx-float-card__body">
+                <p className="cx-float-card__lead">
+                  Plan ready for <code>src/diff/review.ts</code>
+                </p>
+                <ol className="cx-float-card__list">
+                  <li>
+                    Add <code>riskLevel</code> threshold to review summary
+                  </li>
+                  <li>
+                    Format compact badge with additions and deletions count
+                  </li>
+                  <li>
+                    Verify clean TypeScript diff before committing to{" "}
+                    <code>main</code>
+                  </li>
+                </ol>
+                <div className="cx-float-card__input">
+                  <span>→ Add a follow-up...</span>
+                  <span className="cx-float-card__meta">+14 -2</span>
+                </div>
+              </div>
+            </aside>
           </div>
-          <figcaption className="cx-frame__caption">
-            <span>AI workspace &amp; source view · Reference: Zed</span>
-            <a href="/images/editors/ATTRIBUTION.md">
-              Media attribution <ArrowUpRight aria-hidden="true" />
-            </a>
-          </figcaption>
-        </figure>
+        </div>
       </section>
 
-      {/* Capabilities Strip */}
-      <section className="cx-strip" aria-label="Core capabilities">
-        <div className="cx-shell cx-strip__inner">
-          {pillars.map((item) => (
-            <span key={item} className="cx-strip__item">
-              {item}
-            </span>
+      {/* 8-Column Strip (mirrors cursor.com trusted teams card row) */}
+      <section
+        className="cx-container cx-section--tight"
+        aria-label="Supported workflows and languages"
+      >
+        <p className="cx-strip-label">
+          Built on familiar editor ergonomics for everyday software engineering
+        </p>
+        <div className="cx-logo-grid">
+          {ecosystemCards.map((item) => (
+            <div key={item} className="cx-logo-card">
+              <span>{item}</span>
+            </div>
           ))}
         </div>
       </section>
 
-      {/* Alternating Feature Showcases */}
+      {/* Feature Stack — 4 Large Alternating Cards (exact cursor.com 24-col rhythm) */}
       <section
         id="features"
-        aria-label="Product capabilities"
-        className="cx-features cx-shell"
+        className="cx-container cx-section cx-feature-stack"
+        aria-label="Core editor features"
       >
-        {features.map((feature) => (
-          <article
-            key={feature.id}
-            id={feature.id}
-            className={
-              feature.reverse ? "cx-feature cx-feature--reverse" : "cx-feature"
-            }
-          >
-            <div className="cx-feature__copy">
-              <p className="cx-kicker">{feature.kicker}</p>
-              <h2>{feature.title}</h2>
-              <p className="cx-feature__body">{feature.body}</p>
-              <Link className="cx-link-arrow" href={feature.ctaHref}>
-                {feature.ctaLabel} <ArrowRight aria-hidden="true" />
-              </Link>
+        {/* Card 1: Text left, Real VS Code split view right */}
+        <article className="cx-card cx-card--large cx-feature-card">
+          <div className="cx-feature-card__copy">
+            <h2>Focused multi-file editing</h2>
+            <p>
+              Keep backend routing logic and frontend components side by side in
+              a calm, distraction-free workspace. Spend less time hunting across
+              tabs and more time shipping clear code.
+            </p>
+            <Link className="cx-accent-link" href="/docs">
+              Read the documentation <ArrowRight aria-hidden="true" />
+            </Link>
+          </div>
+          <div className="cx-feature-card__visual">
+            <img
+              src="/images/backdrops/backdrop-mountain.webp"
+              alt=""
+              aria-hidden="true"
+              className="cx-feature-card__backdrop"
+              loading="lazy"
+            />
+            <div className="cx-window cx-window--inset">
+              <img
+                src="/images/vscode/vscode-split.webp"
+                alt="Real code editor displaying router.ts and workspace.tsx side by side in split panes with no VS Code logo."
+                className="cx-window__img"
+                loading="lazy"
+              />
             </div>
-            <figure className="cx-feature__media">
-              <div className="cx-frame">
-                <img
-                  src={feature.image}
-                  alt={feature.imageAlt}
-                  className="cx-frame__img"
-                  loading="lazy"
-                />
-              </div>
-              <figcaption className="cx-frame__caption">
-                <span>{feature.caption}</span>
-              </figcaption>
-            </figure>
-          </article>
-        ))}
+          </div>
+        </article>
+
+        {/* Card 2: Real VS Code Git diff left, Text right */}
+        <article className="cx-card cx-card--large cx-feature-card cx-feature-card--reverse">
+          <div className="cx-feature-card__visual">
+            <img
+              src="/images/backdrops/backdrop-slate.webp"
+              alt=""
+              aria-hidden="true"
+              className="cx-feature-card__backdrop"
+              loading="lazy"
+            />
+            <div className="cx-window cx-window--inset">
+              <img
+                src="/images/vscode/vscode-diff.webp"
+                alt="Real side-by-side Git diff editor highlighting review.ts additions and deletions with no VS Code logo."
+                className="cx-window__img cx-img-light"
+                loading="lazy"
+              />
+              <img
+                src="/images/vscode/vscode-diff-dark.webp"
+                alt="Real dark side-by-side Git diff editor highlighting review.ts additions and deletions with no VS Code logo."
+                className="cx-window__img cx-img-dark"
+                loading="lazy"
+              />
+            </div>
+          </div>
+          <div className="cx-feature-card__copy">
+            <h2>Every change stays reviewable</h2>
+            <p>
+              Inspect side-by-side Git diffs before anything lands on your
+              branch. Clear additions, deletions, and source-control markers
+              keep human review fast and trustworthy.
+            </p>
+            <Link className="cx-accent-link" href="/about">
+              Learn about our workflow <ArrowRight aria-hidden="true" />
+            </Link>
+          </div>
+        </article>
+
+        {/* Card 3: Text + CLI copy box left, Real VS Code terminal right */}
+        <article className="cx-card cx-card--large cx-feature-card">
+          <div className="cx-feature-card__copy">
+            <h2>In your terminal, at every step</h2>
+            <p>
+              Run Git status checks, diff stats, and test suites directly inside
+              the integrated terminal without breaking focus from the code
+              you&apos;re editing.
+            </p>
+            <CortexCliCard command="git clone https://github.com/Frankenstein-Labs/Cortex-.git" />
+          </div>
+          <div className="cx-feature-card__visual">
+            <img
+              src="/images/backdrops/backdrop-coast.webp"
+              alt=""
+              aria-hidden="true"
+              className="cx-feature-card__backdrop"
+              loading="lazy"
+            />
+            <div className="cx-window cx-window--inset">
+              <img
+                src="/images/vscode/vscode-terminal.webp"
+                alt="Real code editor with workspace.tsx above an integrated terminal showing git status and passing tests, with no VS Code logo."
+                className="cx-window__img"
+                loading="lazy"
+              />
+            </div>
+          </div>
+        </article>
+
+        {/* Card 4: Real VS Code search left, Text right */}
+        <article className="cx-card cx-card--large cx-feature-card cx-feature-card--reverse">
+          <div className="cx-feature-card__visual">
+            <img
+              src="/images/backdrops/backdrop-clouds.webp"
+              alt=""
+              aria-hidden="true"
+              className="cx-feature-card__backdrop"
+              loading="lazy"
+            />
+            <div className="cx-window cx-window--inset">
+              <img
+                src="/images/vscode/vscode-search.webp"
+                alt="Real code editor showing instant global workspace search results for DiffHunk alongside review.ts, with no VS Code logo."
+                className="cx-window__img"
+                loading="lazy"
+              />
+            </div>
+          </div>
+          <div className="cx-feature-card__copy">
+            <h2>Navigate real codebases fast</h2>
+            <p>
+              Search symbols, inspect references, and trigger Git commands from
+              the keyboard—everything responds immediately so large repositories
+              feel light and predictable.
+            </p>
+            <a className="cx-accent-link" href="#gallery">
+              Explore all editor views <ArrowRight aria-hidden="true" />
+            </a>
+          </div>
+        </article>
       </section>
 
-      {/* Interactive Editor Gallery */}
+      {/* Interactive Real VS Code Gallery */}
       <section
         id="gallery"
-        aria-labelledby="cx-gallery-title"
-        className="cx-section-band"
-      >
-        <div className="cx-shell cx-section">
-          <div className="cx-section-head">
-            <div>
-              <p className="cx-kicker">Workspace gallery</p>
-              <h2 id="cx-gallery-title">
-                Modern editor interfaces, zero bloat.
-              </h2>
-            </div>
-            <p>
-              Explore six clean, independent code editor views—sourced from
-              open-source communities without VS Code branding. Select any view
-              to inspect in detail.
-            </p>
-          </div>
-          <CortexEditorGallery />
-        </div>
-      </section>
-
-      {/* Workflow */}
-      <section
-        id="workflow"
-        aria-labelledby="cx-workflow-title"
-        className="cx-shell cx-section"
+        className="cx-container cx-section"
+        aria-labelledby="cx-gallery-heading"
       >
         <div className="cx-section-head">
-          <div>
-            <p className="cx-kicker">How work moves</p>
-            <h2 id="cx-workflow-title">From intent to a reviewed change.</h2>
-          </div>
-          <p>
-            A disciplined five-step loop keeps every AI-assisted action tied to
-            your goal and reserves consequential decisions for a human.
+          <h2 id="cx-gallery-heading">Inside the workspace.</h2>
+          <p className="cx-section-sub">
+            Switch between six live captures of the real code editor
+            interface—configured without VS Code branding. Click any frame to
+            inspect it at full size.
           </p>
         </div>
-
-        <ol className="cx-workflow">
-          {workflow.map(({ number, title, description, icon: Icon, gate }) => (
-            <li key={number} className="cx-step">
-              <div className="cx-step__head">
-                <span className="cx-mono-tag">{number}</span>
-                <Icon aria-hidden="true" />
-              </div>
-              <h3>{title}</h3>
-              <p>{description}</p>
-              {gate && (
-                <span className="cx-step__gate">
-                  <LockKeyhole aria-hidden="true" /> {gate}
-                </span>
-              )}
-            </li>
-          ))}
-        </ol>
+        <CortexEditorGallery />
       </section>
 
-      {/* Trust & Principles */}
+      {/* 3-Column Feature Cards (mirrors cursor.com "Stay on the frontier") */}
       <section
         id="principles"
-        aria-labelledby="cx-principles-title"
-        className="cx-section-band"
+        className="cx-container cx-section"
+        aria-labelledby="cx-frontier-heading"
       >
-        <div className="cx-shell cx-section">
-          <div className="cx-section-head">
-            <div>
-              <p className="cx-kicker">Design principles</p>
-              <h2 id="cx-principles-title">Trust is part of the interface.</h2>
-            </div>
-            <p>
-              Software teams adopt AI tools that stay transparent, predictable,
-              and easy to audit during real code review.
-            </p>
-          </div>
+        <h2 id="cx-frontier-heading" className="cx-heading-md">
+          Stay in control of your stack
+        </h2>
+        <div className="cx-frontier-grid">
+          {frontierCards.map((card) => (
+            <article key={card.title} className="cx-card cx-frontier-card">
+              <div className="cx-frontier-card__copy">
+                <h3>{card.title}</h3>
+                <p>{card.description}</p>
+                {card.external ? (
+                  <a
+                    className="cx-accent-link"
+                    href={card.ctaHref}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    {card.ctaLabel} <ArrowUpRight aria-hidden="true" />
+                  </a>
+                ) : (
+                  <Link className="cx-accent-link" href={card.ctaHref}>
+                    {card.ctaLabel} <ArrowRight aria-hidden="true" />
+                  </Link>
+                )}
+              </div>
 
-          <div className="cx-principles">
-            {principles.map(({ number, title, body, icon: Icon }) => (
-              <article key={number} className="cx-principle">
-                <div className="cx-principle__head">
-                  <span className="cx-mono-tag">{number}</span>
-                  <Icon aria-hidden="true" />
-                </div>
-                <h3>{title}</h3>
-                <p>{body}</p>
-              </article>
-            ))}
-          </div>
+              <div className="cx-frontier-card__media">
+                {card.preview === "router" && (
+                  <div className="cx-mini-picker" aria-hidden="true">
+                    <div className="cx-mini-picker__prompt">
+                      Ask Cortex to review or plan a change
+                    </div>
+                    <ul className="cx-mini-picker__list">
+                      <li>
+                        <span>Auto</span>
+                        <small>Suggested</small>
+                      </li>
+                      <li className="is-selected">
+                        <span>cortex-coder-pro</span>
+                        <small>Balanced</small>
+                      </li>
+                      <li>
+                        <span>cortex-architect-r1</span>
+                        <small>Reasoning</small>
+                      </li>
+                      <li>
+                        <span>qwen2.5-coder:14b</span>
+                        <small>Local</small>
+                      </li>
+                    </ul>
+                  </div>
+                )}
+
+                {card.preview === "context" && (
+                  <div className="cx-mini-picker" aria-hidden="true">
+                    <div className="cx-mini-picker__prompt">
+                      Attached workspace context
+                    </div>
+                    <ul className="cx-mini-picker__list">
+                      <li className="is-selected">
+                        <span>src/diff/review.ts</span>
+                        <small className="cx-diff-add">+14 -2</small>
+                      </li>
+                      <li>
+                        <span>src/agent/planner.ts</span>
+                        <small className="cx-diff-mod">M</small>
+                      </li>
+                      <li>
+                        <span>src/agent/router.ts</span>
+                        <small>Ref</small>
+                      </li>
+                      <li>
+                        <span>tsconfig.json</span>
+                        <small>Cfg</small>
+                      </li>
+                    </ul>
+                  </div>
+                )}
+
+                {card.preview === "opensource" && (
+                  <div className="cx-mini-shot">
+                    <img
+                      src="/images/vscode/vscode-command.webp"
+                      alt="Command Palette filtered to Git commands inside the editor, with no VS Code logo."
+                      loading="lazy"
+                    />
+                  </div>
+                )}
+              </div>
+            </article>
+          ))}
         </div>
       </section>
 
-      {/* Changelog Strip */}
+      {/* Changelog Row (exact cursor.com 4-column card row) */}
       <section
         id="changelog"
-        aria-labelledby="cx-changelog-title"
-        className="cx-shell cx-section"
+        className="cx-container cx-section"
+        aria-labelledby="cx-changelog-heading"
       >
-        <div className="cx-section-head cx-section-head--compact">
-          <h2 id="cx-changelog-title">Changelog</h2>
-          <Link className="cx-link-arrow" href="/changelog">
-            See what&apos;s new <ArrowRight aria-hidden="true" />
-          </Link>
-        </div>
-
-        <div className="cx-changelog">
-          {changelogHighlights.map((entry) => (
+        <h2 id="cx-changelog-heading" className="cx-heading-md">
+          Changelog
+        </h2>
+        <div className="cx-changelog-grid">
+          {changelogEntries.map((entry) => (
             <Link
               key={entry.version}
               href="/changelog"
-              className="cx-changelog__card"
+              className="cx-card cx-changelog-card"
             >
-              <div className="cx-changelog__meta">
+              <div className="cx-changelog-card__meta">
                 <span>{entry.date}</span>
-                <span className="cx-changelog__version">{entry.version}</span>
+                <span>{entry.version}</span>
               </div>
-              <p className="cx-changelog__title">{entry.title}</p>
+              <p className="cx-changelog-card__title">{entry.title}</p>
             </Link>
           ))}
         </div>
+        <Link className="cx-accent-link cx-section-link" href="/changelog">
+          See what&apos;s new in Cortex <ArrowRight aria-hidden="true" />
+        </Link>
       </section>
 
-      {/* Closing CTA */}
-      <section aria-labelledby="cx-close-title" className="cx-close">
-        <div className="cx-shell cx-close__inner">
-          <h2 id="cx-close-title">Try Cortex now.</h2>
-          <p className="cx-close__subtitle">
-            Start building with an open-source workspace designed around clarity
-            and reviewable software engineering.
-          </p>
-          <div className="cx-actions cx-actions--center">
-            <Link className="cx-btn cx-btn--primary" href="/pricing">
-              Download Cortex
-            </Link>
-            <Link className="cx-btn cx-btn--secondary" href="/docs">
-              Read the docs <ArrowRight aria-hidden="true" />
+      {/* Open Source Team Card (mirrors cursor.com Applied Research card) */}
+      <section
+        className="cx-container cx-section"
+        aria-labelledby="cx-oss-heading"
+      >
+        <article className="cx-card cx-card--large cx-feature-card">
+          <div className="cx-feature-card__copy">
+            <h2 id="cx-oss-heading">
+              Cortex is an open-source project built by Frankenstein-Labs.
+            </h2>
+            <p>
+              Contribute features, audit the codebase, or customize every
+              shortcut and theme to fit how your team writes software.
+            </p>
+            <Link
+              className="cx-accent-link"
+              href="/programs/oss-contributor-benefit"
+            >
+              Join contributors <ArrowRight aria-hidden="true" />
             </Link>
           </div>
-          <p className="cx-credit">
-            Reference editor screenshots belong to their respective open-source
-            projects (Zed, Lapce, LazyVim, NvChad, Helix) and contain no VS Code
-            logos. See{" "}
-            <a href="/images/editors/ATTRIBUTION.md">media attribution</a>.
-          </p>
+          <div className="cx-feature-card__visual">
+            <img
+              src="/images/backdrops/backdrop-slate.webp"
+              alt=""
+              aria-hidden="true"
+              className="cx-feature-card__backdrop"
+              loading="lazy"
+            />
+            <div className="cx-window cx-window--inset">
+              <img
+                src="/images/vscode/vscode-workspace.webp"
+                alt="Clean code editor workspace open on Cortex source files, with no VS Code logo."
+                className="cx-window__img cx-img-light"
+                loading="lazy"
+              />
+              <img
+                src="/images/vscode/vscode-workspace-dark.webp"
+                alt="Clean dark code editor workspace open on Cortex source files, with no VS Code logo."
+                className="cx-window__img cx-img-dark"
+                loading="lazy"
+              />
+            </div>
+          </div>
+        </article>
+      </section>
+
+      {/* Recent Highlights (exact cursor.com 4-column blog row) */}
+      <section
+        id="highlights"
+        className="cx-container cx-section"
+        aria-labelledby="cx-highlights-heading"
+      >
+        <h2 id="cx-highlights-heading" className="cx-heading-md">
+          Recent highlights
+        </h2>
+        <div className="cx-changelog-grid">
+          {blogHighlights.map((post) => (
+            <Link
+              key={post.href}
+              href={post.href}
+              className="cx-card cx-blog-card"
+            >
+              <div>
+                <p className="cx-blog-card__meta">
+                  {post.date} · {post.category}
+                </p>
+                <p className="cx-blog-card__title">{post.title}</p>
+              </div>
+              <p className="cx-blog-card__author">{post.author}</p>
+            </Link>
+          ))}
         </div>
+        <Link className="cx-accent-link cx-section-link" href="/blog">
+          View all blog posts <ArrowRight aria-hidden="true" />
+        </Link>
+      </section>
+
+      {/* Final Centered 72px CTA ("Try Cortex now.") */}
+      <section
+        className="cx-container cx-final-cta"
+        aria-labelledby="cx-final-heading"
+      >
+        <h2 id="cx-final-heading">Try Cortex now.</h2>
+        <Link className="cx-pill cx-pill--primary cx-pill--lg" href="/pricing">
+          Download Cortex <ArrowDown aria-hidden="true" />
+        </Link>
       </section>
     </div>
   );
