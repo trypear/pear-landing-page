@@ -1,6 +1,5 @@
 import Link from "next/link";
 import {
-  ArrowDownRight,
   ArrowRight,
   ArrowUpRight,
   Check,
@@ -12,277 +11,326 @@ import {
   ScanSearch,
   ShieldCheck,
 } from "lucide-react";
-import CortexDemoVideo from "./cortex-demo-video";
+import CortexEditorGallery from "./cortex-editor-gallery";
+
+const pillars = [
+  "Open source by Frankenstein-Labs",
+  "Context-aware edits",
+  "Reviewable diffs",
+  "Human-led approvals",
+  "Built for real codebases",
+];
+
+const features = [
+  {
+    id: "feature-split",
+    kicker: "Focused workspace",
+    title: "Turn ideas into clean, reviewable code.",
+    body: "Work across frontend, backend, and configuration files without tab fatigue. Cortex keeps relevant source code visible while changes stay small, legible, and easy to verify.",
+    ctaLabel: "Read the documentation",
+    ctaHref: "/docs",
+    image: "/images/editors/editor-split-code.webp",
+    imageAlt:
+      "Dark Lapce code editor displaying Rust and JavaScript files side by side with a file explorer and no VS Code logo.",
+    caption: "Split-pane editing · Reference: Lapce",
+    reverse: false,
+  },
+  {
+    id: "feature-context",
+    kicker: "Grounded context",
+    title: "Every change tied to the reasoning behind it.",
+    body: "Stop guessing why a line exists. Attach discussions, commit history, and project notes directly to the code so both humans and AI assistants work from shared facts.",
+    ctaLabel: "About Cortex",
+    ctaHref: "/about",
+    image: "/images/editors/editor-review-threads.webp",
+    imageAlt:
+      "Dark code editor showing inline review threads and commit history overlaid on Rust source code, with no VS Code logo.",
+    caption: "Inline context & commit history · Reference: Zed",
+    reverse: true,
+  },
+  {
+    id: "feature-lsp",
+    kicker: "Developer precision",
+    title: "Speed without sacrificing control.",
+    body: "Navigate symbols, inspect inline documentation, and catch issues before anything ships. Fast keyboard workflows and crisp language diagnostics stay front and center.",
+    ctaLabel: "Explore pricing",
+    ctaHref: "/pricing",
+    image: "/images/editors/editor-lsp-docs.webp",
+    imageAlt:
+      "Dark LazyVim Neovim code editor showing a file tree, inline completion menu, and documentation overlay with no VS Code logo.",
+    caption: "Symbol completion & inline docs · Reference: LazyVim",
+    reverse: false,
+  },
+];
 
 const workflow = [
   {
     number: "01",
     title: "Understand",
     description:
-      "Build a shared picture of the task, the codebase and its constraints.",
+      "Map the task, the relevant files, and architectural constraints before writing a line.",
     icon: ScanSearch,
   },
   {
     number: "02",
     title: "Plan",
-    description: "Review the proposed approach before any code is changed.",
+    description:
+      "Inspect the proposed scope and approach before any edit touches the working tree.",
     icon: FileCheck2,
-    gate: "Human approval",
+    gate: "Approval gate",
   },
   {
     number: "03",
     title: "Modify",
-    description: "Keep each focused change connected to the original intent.",
+    description:
+      "Apply focused, multi-file changes that stay anchored to the original intent.",
     icon: FolderGit2,
   },
   {
     number: "04",
     title: "Verify",
-    description: "Check the result against the task and the expected behavior.",
+    description:
+      "Check diagnostics, tests, and behavior directly against the goal you set.",
     icon: Check,
   },
   {
     number: "05",
-    title: "Deliver",
+    title: "Ship",
     description:
-      "Review what changed, then decide whether it is ready to ship.",
+      "Review the final diff cleanly, then decide when it is ready to merge.",
     icon: ArrowUpRight,
-    gate: "Your decision",
+    gate: "Your call",
   },
 ];
 
 const principles = [
   {
     number: "01",
-    title: "Context is named",
-    body: "See which project material informs a proposed change, rather than hiding where the context came from.",
+    title: "Context stays visible",
+    body: "Know which files, notes, and symbols informed a suggestion—never buried behind opaque prompting.",
     icon: Eye,
   },
   {
     number: "02",
-    title: "Access stays in view",
-    body: "Make permissions deliberate, visible choices that can be narrowed or revoked.",
+    title: "Access stays explicit",
+    body: "Treat permissions and model routing as clear, configurable choices you can inspect, narrow, or revoke.",
     icon: KeyRound,
   },
   {
     number: "03",
-    title: "Changes are reviewable",
-    body: "Keep the diff readable and reserve consequential actions for a clear human decision.",
+    title: "Diffs stay reviewable",
+    body: "Favor concise, understandable changes over sprawling rewrites so code review remains fast and trustworthy.",
     icon: ShieldCheck,
   },
 ];
 
-function VideoCard({
-  src,
-  description,
-  label,
-  caption,
-  priority = false,
-  sourceHref,
-}: {
-  src: string;
-  description: string;
-  label: string;
-  caption: string;
-  priority?: boolean;
-  sourceHref?: string;
-}) {
-  return (
-    <figure className="cortex-shot">
-      <div className="cortex-shot__video-frame">
-        <CortexDemoVideo
-          src={src}
-          type={src.endsWith(".webm") ? "video/webm" : "video/mp4"}
-          ariaLabel={description}
-          preload={priority ? "auto" : "metadata"}
-        />
-      </div>
-      <figcaption className="cortex-shot__caption">
-        <span className="cortex-shot__label">{label}</span>
-        {sourceHref ? (
-          <a href={sourceHref} target="_blank" rel="noopener noreferrer">
-            {caption} <ArrowUpRight aria-hidden="true" />
-          </a>
-        ) : (
-          <span>{caption}</span>
-        )}
-      </figcaption>
-    </figure>
-  );
-}
+const changelogHighlights = [
+  {
+    date: "Apr 3, 2025",
+    version: "v1.8.6",
+    title: "Settings page, Roo Code 3.10.2 & new Cortex themes",
+  },
+  {
+    date: "Feb 12, 2025",
+    version: "v1.8.0",
+    title: "Introducing Cortex Coding Agent with environment access",
+  },
+  {
+    date: "Jan 27, 2025",
+    version: "v1.7.1",
+    title: "Improved model selection UI and Add Docs reliability fixes",
+  },
+  {
+    date: "Jan 22, 2025",
+    version: "v1.7.0",
+    title: "Overlay workflow and extension interface overhaul",
+  },
+];
 
 export default function LandingPage() {
   return (
-    <div id="cortex-home" className="cortex-home">
+    <div id="cortex-home" className="cx-home">
+      {/* Hero */}
       <section
         id="top"
-        aria-labelledby="cortex-hero-title"
-        className="cortex-hero cortex-shell"
+        aria-labelledby="cx-hero-title"
+        className="cx-hero cx-shell"
       >
-        <div className="cortex-hero__copy">
-          <p className="cortex-eyebrow">
-            <span className="cortex-eyebrow__dot" aria-hidden="true" /> Cortex
-            by Frankenstein-Labs <span>·</span> Open source
-          </p>
-          <h1 id="cortex-hero-title">
-            An editor for the work <em>behind the code.</em>
+        <div className="cx-hero__copy">
+          <h1 id="cx-hero-title">
+            Built for engineers who care about the code.
           </h1>
-          <p className="cortex-hero__description">
-            Cortex brings AI-assisted coding into a more thoughtful
-            workspace—keeping the task, the code and your decisions connected
-            from the first question to the final review.
+          <p className="cx-hero__subtitle">
+            Cortex is the open-source AI code editor by
+            Frankenstein-Labs—keeping your task, codebase context, and
+            reviewable diffs together in one calm workspace.
           </p>
-          <div className="cortex-actions">
-            <Link
-              className="cortex-button cortex-button--primary"
-              href="/pricing"
+          <div className="cx-actions">
+            <Link className="cx-btn cx-btn--primary" href="/pricing">
+              Get started
+            </Link>
+            <a
+              className="cx-btn cx-btn--secondary"
+              href="https://github.com/Frankenstein-Labs/Cortex-"
+              target="_blank"
+              rel="noopener noreferrer"
             >
-              Explore Cortex <ArrowUpRight aria-hidden="true" />
-            </Link>
-            <Link className="cortex-button cortex-button--quiet" href="/about">
-              About the project <ArrowRight aria-hidden="true" />
-            </Link>
+              View on GitHub <ArrowUpRight aria-hidden="true" />
+            </a>
           </div>
-          <p className="cortex-hero__note">
-            Product vision in progress. Concepts shown here are not a list of
-            currently available features.
-          </p>
         </div>
-        <div className="cortex-hero__visual">
-          <div className="cortex-hero__glow" aria-hidden="true" />
-          <VideoCard
-            src="/videos/pearai-inline-edit.webm"
-            description="PearAI demo showing a selected code block edited by AI and reviewed as a diff."
-            label="PearAI · inline edit"
-            caption="View demo source"
-            sourceHref="https://github.com/trypear/pearai-submodule/blob/main/docs/static/videos/cmd%2Bi-documentation.webm"
-            priority
-          />
-          <div className="cortex-hero__visual-meta">
-            <span>Code · Context · Review</span>
-            <span>01 / 03</span>
+
+        <figure className="cx-hero__stage">
+          <div className="cx-hero__glow" aria-hidden="true" />
+          <div className="cx-frame cx-frame--hero">
+            <img
+              src="/images/editors/editor-ai-workspace.webp"
+              alt="Dark code editor showing an AI conversation thread alongside a Rust source file, with no VS Code logo."
+              className="cx-frame__img"
+            />
           </div>
+          <figcaption className="cx-frame__caption">
+            <span>AI workspace &amp; source view · Reference: Zed</span>
+            <a href="/images/editors/ATTRIBUTION.md">
+              Media attribution <ArrowUpRight aria-hidden="true" />
+            </a>
+          </figcaption>
+        </figure>
+      </section>
+
+      {/* Capabilities Strip */}
+      <section className="cx-strip" aria-label="Core capabilities">
+        <div className="cx-shell cx-strip__inner">
+          {pillars.map((item) => (
+            <span key={item} className="cx-strip__item">
+              {item}
+            </span>
+          ))}
         </div>
       </section>
 
-      <section className="cortex-ribbon" aria-label="Cortex principles">
-        <div className="cortex-shell cortex-ribbon__inner">
-          <span>One connected workspace</span>
-          <span aria-hidden="true">/</span>
-          <span>Human-led decisions</span>
-          <span aria-hidden="true">/</span>
-          <span>Reviewable changes</span>
-          <span aria-hidden="true">/</span>
-          <span>Open-source roots</span>
+      {/* Alternating Feature Showcases */}
+      <section
+        id="features"
+        aria-label="Product capabilities"
+        className="cx-features cx-shell"
+      >
+        {features.map((feature) => (
+          <article
+            key={feature.id}
+            id={feature.id}
+            className={
+              feature.reverse ? "cx-feature cx-feature--reverse" : "cx-feature"
+            }
+          >
+            <div className="cx-feature__copy">
+              <p className="cx-kicker">{feature.kicker}</p>
+              <h2>{feature.title}</h2>
+              <p className="cx-feature__body">{feature.body}</p>
+              <Link className="cx-link-arrow" href={feature.ctaHref}>
+                {feature.ctaLabel} <ArrowRight aria-hidden="true" />
+              </Link>
+            </div>
+            <figure className="cx-feature__media">
+              <div className="cx-frame">
+                <img
+                  src={feature.image}
+                  alt={feature.imageAlt}
+                  className="cx-frame__img"
+                  loading="lazy"
+                />
+              </div>
+              <figcaption className="cx-frame__caption">
+                <span>{feature.caption}</span>
+              </figcaption>
+            </figure>
+          </article>
+        ))}
+      </section>
+
+      {/* Interactive Editor Gallery */}
+      <section
+        id="gallery"
+        aria-labelledby="cx-gallery-title"
+        className="cx-section-band"
+      >
+        <div className="cx-shell cx-section">
+          <div className="cx-section-head">
+            <div>
+              <p className="cx-kicker">Workspace gallery</p>
+              <h2 id="cx-gallery-title">
+                Modern editor interfaces, zero bloat.
+              </h2>
+            </div>
+            <p>
+              Explore six clean, independent code editor views—sourced from
+              open-source communities without VS Code branding. Select any view
+              to inspect in detail.
+            </p>
+          </div>
+          <CortexEditorGallery />
         </div>
       </section>
 
+      {/* Workflow */}
       <section
         id="workflow"
-        aria-labelledby="workflow-title"
-        className="cortex-workflow"
+        aria-labelledby="cx-workflow-title"
+        className="cx-shell cx-section"
       >
-        <div className="cortex-shell cortex-section">
-          <div className="cortex-section-heading">
-            <div>
-              <p className="cortex-kicker">A proposed working loop</p>
-              <h2 id="workflow-title">From intent to a reviewed change.</h2>
-            </div>
-            <p>
-              A product direction for keeping each action tied to its goal—and
-              keeping the developer in control at every decision point.
-            </p>
-          </div>
-          <ol className="cortex-workflow__grid">
-            {workflow.map(
-              ({ number, title, description, icon: Icon, gate }) => (
-                <li className="cortex-step" key={number}>
-                  <div className="cortex-step__top">
-                    <span>{number}</span>
-                    <Icon aria-hidden="true" />
-                  </div>
-                  <h3>{title}</h3>
-                  <p>{description}</p>
-                  {gate && (
-                    <span className="cortex-step__gate">
-                      <LockKeyhole aria-hidden="true" /> {gate}
-                    </span>
-                  )}
-                </li>
-              ),
-            )}
-          </ol>
-          <div className="cortex-note">
-            <ShieldCheck aria-hidden="true" />
-            <p>
-              <strong>People remain in control.</strong> Cortex is being shaped
-              around clear context, reviewable work and deliberate approvals.
-            </p>
-          </div>
-        </div>
-      </section>
-
-      <section
-        id="editor"
-        aria-labelledby="editor-title"
-        className="cortex-editor cortex-shell cortex-section"
-      >
-        <div className="cortex-section-heading cortex-section-heading--editor">
+        <div className="cx-section-head">
           <div>
-            <p className="cortex-kicker">Open-source editor, in context</p>
-            <h2 id="editor-title">See the work in motion.</h2>
+            <p className="cx-kicker">How work moves</p>
+            <h2 id="cx-workflow-title">From intent to a reviewed change.</h2>
           </div>
           <p>
-            Short PearAI demonstrations show code explanation and saved
-            context—two different ways an AI coding workspace can support a
-            developer.
+            A disciplined five-step loop keeps every AI-assisted action tied to
+            your goal and reserves consequential decisions for a human.
           </p>
         </div>
-        <div className="cortex-editor__grid">
-          <VideoCard
-            src="/videos/pearai-code-chat.webm"
-            description="PearAI demo showing code selected in the editor and explained in an AI chat panel."
-            label="PearAI · code chat"
-            caption="View demo source"
-            sourceHref="https://github.com/trypear/pearai-submodule/blob/main/docs/static/videos/cmd%2Bl-documentation.webm"
-          />
-          <VideoCard
-            src="/videos/pearai-memory-demo.mp4"
-            description="PearAI demo showing a short user note being saved and summarized as AI memory."
-            label="PearAI · memory demo"
-            caption="View demo source"
-            sourceHref="https://github.com/trypear/pearai-submodule/blob/main/gui/public/assets/pearai-memory-welcome.mp4"
-          />
-        </div>
-        <p className="cortex-editor__credit">
-          PearAI is a separate project. These source videos are reference demos,
-          not claims about features currently available in Cortex. The clips are
-          unmodified and licensed under Apache 2.0; see the{" "}
-          <a href="/videos/ATTRIBUTION.md">media attribution</a>.
-        </p>
+
+        <ol className="cx-workflow">
+          {workflow.map(({ number, title, description, icon: Icon, gate }) => (
+            <li key={number} className="cx-step">
+              <div className="cx-step__head">
+                <span className="cx-mono-tag">{number}</span>
+                <Icon aria-hidden="true" />
+              </div>
+              <h3>{title}</h3>
+              <p>{description}</p>
+              {gate && (
+                <span className="cx-step__gate">
+                  <LockKeyhole aria-hidden="true" /> {gate}
+                </span>
+              )}
+            </li>
+          ))}
+        </ol>
       </section>
 
+      {/* Trust & Principles */}
       <section
         id="principles"
-        aria-labelledby="principles-title"
-        className="cortex-principles"
+        aria-labelledby="cx-principles-title"
+        className="cx-section-band"
       >
-        <div className="cortex-shell cortex-section">
-          <div className="cortex-section-heading">
+        <div className="cx-shell cx-section">
+          <div className="cx-section-head">
             <div>
-              <p className="cortex-kicker">Built around thoughtful defaults</p>
-              <h2 id="principles-title">Trust is part of the interface.</h2>
+              <p className="cx-kicker">Design principles</p>
+              <h2 id="cx-principles-title">Trust is part of the interface.</h2>
             </div>
             <p>
-              An AI coding tool should make its context and actions legible, so
-              developers can make informed choices.
+              Software teams adopt AI tools that stay transparent, predictable,
+              and easy to audit during real code review.
             </p>
           </div>
-          <div className="cortex-principles__grid">
+
+          <div className="cx-principles">
             {principles.map(({ number, title, body, icon: Icon }) => (
-              <article className="cortex-principle" key={number}>
-                <div className="cortex-principle__top">
-                  <span>{number}</span>
+              <article key={number} className="cx-principle">
+                <div className="cx-principle__head">
+                  <span className="cx-mono-tag">{number}</span>
                   <Icon aria-hidden="true" />
                 </div>
                 <h3>{title}</h3>
@@ -293,40 +341,60 @@ export default function LandingPage() {
         </div>
       </section>
 
-      <section aria-labelledby="closing-title" className="cortex-close">
-        <div className="cortex-shell cortex-close__inner">
-          <div>
-            <p className="cortex-kicker">Make what excites.</p>
-            <h2 id="closing-title">
-              Better tools begin with better questions.
-            </h2>
-            <p>
-              Follow the existing Cortex pages for current product information.
-              This page describes a direction being explored, not a launch
-              announcement.
-            </p>
-          </div>
-          <div className="cortex-actions">
+      {/* Changelog Strip */}
+      <section
+        id="changelog"
+        aria-labelledby="cx-changelog-title"
+        className="cx-shell cx-section"
+      >
+        <div className="cx-section-head cx-section-head--compact">
+          <h2 id="cx-changelog-title">Changelog</h2>
+          <Link className="cx-link-arrow" href="/changelog">
+            See what&apos;s new <ArrowRight aria-hidden="true" />
+          </Link>
+        </div>
+
+        <div className="cx-changelog">
+          {changelogHighlights.map((entry) => (
             <Link
-              className="cortex-button cortex-button--primary"
-              href="/about"
+              key={entry.version}
+              href="/changelog"
+              className="cx-changelog__card"
             >
-              Learn about Cortex <ArrowRight aria-hidden="true" />
+              <div className="cx-changelog__meta">
+                <span>{entry.date}</span>
+                <span className="cx-changelog__version">{entry.version}</span>
+              </div>
+              <p className="cx-changelog__title">{entry.title}</p>
             </Link>
-            <a
-              className="cortex-button cortex-button--quiet"
-              href="https://github.com/Frankenstein-Labs/Cortex-"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              View on GitHub <ArrowUpRight aria-hidden="true" />
-            </a>
-          </div>
+          ))}
         </div>
       </section>
-      <a className="cortex-skip-link" href="#top">
-        <ArrowDownRight aria-hidden="true" /> Back to top
-      </a>
+
+      {/* Closing CTA */}
+      <section aria-labelledby="cx-close-title" className="cx-close">
+        <div className="cx-shell cx-close__inner">
+          <h2 id="cx-close-title">Try Cortex now.</h2>
+          <p className="cx-close__subtitle">
+            Start building with an open-source workspace designed around clarity
+            and reviewable software engineering.
+          </p>
+          <div className="cx-actions cx-actions--center">
+            <Link className="cx-btn cx-btn--primary" href="/pricing">
+              Download Cortex
+            </Link>
+            <Link className="cx-btn cx-btn--secondary" href="/docs">
+              Read the docs <ArrowRight aria-hidden="true" />
+            </Link>
+          </div>
+          <p className="cx-credit">
+            Reference editor screenshots belong to their respective open-source
+            projects (Zed, Lapce, LazyVim, NvChad, Helix) and contain no VS Code
+            logos. See{" "}
+            <a href="/images/editors/ATTRIBUTION.md">media attribution</a>.
+          </p>
+        </div>
+      </section>
     </div>
   );
 }
