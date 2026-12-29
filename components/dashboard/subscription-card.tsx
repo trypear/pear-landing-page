@@ -46,7 +46,7 @@ type SubscriptionCardProps = {
   loading: boolean;
 };
 
-const DEFAULT_OPEN_APP_CALLBACK = "pearai://pearai.pearai/auth";
+const DEFAULT_OPEN_APP_CALLBACK = "pearai://cortex.dev/auth";
 
 export default function SubscriptionCard({
   subscription,
@@ -149,7 +149,7 @@ export default function SubscriptionCard({
 
   if (!subscription) {
     return (
-      <Card className="flex h-full flex-col overflow-auto bg-gray-100/10 text-card-foreground">
+      <Card className="flex h-full flex-col overflow-auto bg-surface text-card-foreground">
         <div className="grid gap-4">
           <CardHeader className="pb-4">
             <CardTitle className="text-xl font-semibold">
@@ -176,7 +176,7 @@ export default function SubscriptionCard({
   }
 
   return (
-    <Card className="overflow-auto bg-gray-100/10 text-card-foreground">
+    <Card className="overflow-auto bg-surface text-card-foreground">
       <div className="grid gap-4">
         <CardHeader className="flex-row justify-between pb-4">
           <CardTitle className="text-xl font-semibold">
@@ -203,7 +203,7 @@ export default function SubscriptionCard({
                     <strong>
                       {usage?.percent_credit_used != null
                         ? `${Math.min(usage.percent_credit_used, 100)}%`
-                        : "Usage info not found. Contact PearAI support"}
+                        : "Usage info not found. Contact Cortex support"}
                     </strong>
                   )}
                 </p>
@@ -217,7 +217,7 @@ export default function SubscriptionCard({
                 <p className="text-sm text-muted-foreground">
                   {loading
                     ? "-"
-                    : `${Math.min(usage?.percent_credit_used ?? 0, 100)}% of PearAI Credits used`}
+                    : `${Math.min(usage?.percent_credit_used ?? 0, 100)}% of Cortex Credits used`}
                 </p>
                 <p className="text-right text-sm text-muted-foreground">
                   Credits refills monthly ({timeLeftUntilRefill})
@@ -231,9 +231,9 @@ export default function SubscriptionCard({
                       <TooltipProvider delayDuration={0}>
                         <Tooltip>
                           <TooltipTrigger asChild>
-                            <InfoIcon className="ml-1 h-3 w-3 text-gray-700 dark:text-gray-600" />
+                            <InfoIcon className="ml-1 h-3 w-3 text-ink-secondary dark:text-muted-foreground" />
                           </TooltipTrigger>
-                          <TooltipContent className="-ml-9 max-w-[200px] border-gray-300 bg-white-50 text-center text-xs text-gray-700 dark:border-gray-200 dark:bg-secondary-main dark:text-gray-800">
+                          <TooltipContent className="-ml-9 max-w-[200px] border-border bg-background text-center text-xs text-ink-secondary dark:border-border dark:bg-secondary-main dark:text-ink-soft">
                             <p>
                               Top-up credit does not expire and is utilized only
                               after the monthly quota is reached.
@@ -258,10 +258,10 @@ export default function SubscriptionCard({
                         <Tooltip>
                           <TooltipTrigger asChild>
                             <Link href="/pay-as-you-go">
-                              <InfoIcon className="ml-1 h-3 w-3 text-gray-700 dark:text-gray-600" />
+                              <InfoIcon className="ml-1 h-3 w-3 text-ink-secondary dark:text-muted-foreground" />
                             </Link>
                           </TooltipTrigger>
-                          <TooltipContent className="-ml-9 max-w-[200px] border-gray-300 bg-white-50 text-center text-xs text-gray-700 dark:border-gray-200 dark:bg-secondary-main dark:text-gray-800">
+                          <TooltipContent className="-ml-9 max-w-[200px] border-border bg-background text-center text-xs text-ink-secondary dark:border-border dark:bg-secondary-main dark:text-ink-soft">
                             <p>
                               Credits billed monthly, or when billing thresholds
                               are hit ($15)
@@ -364,7 +364,7 @@ export default function SubscriptionCard({
                   href={DEFAULT_OPEN_APP_CALLBACK + "?" + openAppQueryParams}
                   target="_parent"
                 >
-                  Open PearAI App
+                  Open Cortex App
                 </Link>
               </Button>
               <TopUpModal />
@@ -409,7 +409,7 @@ export default function SubscriptionCard({
                               id={reason}
                               checked={selectedReasons.includes(reason)}
                               onChange={() => handleReasonToggle(reason)}
-                              className="h-4 w-4 rounded border-gray-300"
+                              className="h-4 w-4 rounded border-border"
                             />
                             <label htmlFor={reason} className="text-sm">
                               {reason}
@@ -428,7 +428,7 @@ export default function SubscriptionCard({
                             id="comment"
                             value={comment}
                             onChange={(e) => setComment(e.target.value)}
-                            className="mt-1 block w-full rounded-md border border-gray-300 px-3 py-2 text-sm"
+                            className="mt-1 block w-full rounded-md border border-border px-3 py-2 text-sm"
                             rows={3}
                             placeholder="Tell us more about your experience..."
                           />
@@ -476,7 +476,7 @@ export default function SubscriptionCard({
           <div className="mt-4 flex items-start text-xs text-muted-foreground">
             <InfoIcon className="mr-1 mt-0.5 h-3 w-3 flex-shrink-0" />
             <div>
-              Make sure PearAI is
+              Make sure Cortex is
               <Link href="/pricing" className="mx-1">
                 <span className="text-primary-800 hover:underline">
                   installed.

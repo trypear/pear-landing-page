@@ -42,15 +42,15 @@ export default function Verification() {
           <div className="mx-auto max-w-xl">
             <div className="flex items-center">
               <div
-                className="mr-3 grow border-t border-dotted border-gray-700"
+                className="mr-3 grow border-t border-dotted border-border"
                 aria-hidden="true"
               ></div>
-              <div className="text-gray-700">
+              <div className="text-ink-secondary">
                 If you&apos;ve already confirmed your email, please sign in
                 below
               </div>
               <div
-                className="ml-3 grow border-t border-dotted border-gray-700"
+                className="ml-3 grow border-t border-dotted border-border"
                 aria-hidden="true"
               ></div>
             </div>
@@ -59,20 +59,20 @@ export default function Verification() {
                 <Button
                   size={"lg"}
                   onClick={handleClick}
-                  className="w-full bg-primary-700 text-white-main hover:bg-primary-800 hover:shadow-sm"
+                  className="w-full bg-brand-solid text-brand-fg hover:bg-brand-solid-hover hover:shadow-sm"
                 >
                   Sign in
                 </Button>
-                <div className="mt-4 text-gray-400">
+                <div className="mt-4 text-ink-tertiary">
                   Make sure to check your spam folder if you don&apos;t see it!
                 </div>
                 {email && (
-                  <div className="mt-2 text-gray-400">
+                  <div className="mt-2 text-ink-tertiary">
                     Didn&apos;t receive an email?{" "}
                     <Button
                       onClick={() => handleResendEmail()}
                       variant={"link"}
-                      className="p-0 text-gray-700 hover:text-primary-800"
+                      className="p-0 text-ink-secondary hover:text-primary-800"
                       disabled={isSubmitting}
                     >
                       {isSubmitting ? "Resending..." : "Resend email"}

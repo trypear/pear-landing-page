@@ -18,7 +18,7 @@ export default function VersionInfo({ dynamicVersions }: VersionInfoProps) {
     <TooltipProvider>
       <Tooltip delayDuration={50}>
         <TooltipTrigger asChild>
-          <div className="ml-2 mr-auto text-sm text-gray-500">
+          <div className="ml-2 mr-auto text-sm text-muted-foreground">
             <span className="underline">Version info</span>
           </div>
         </TooltipTrigger>
@@ -32,13 +32,13 @@ export default function VersionInfo({ dynamicVersions }: VersionInfoProps) {
                     <div className="flex items-center gap-1">
                       <div>{info.version}</div>
                       {info.releaseDate && (
-                        <div className="text-xs text-gray-400">
+                        <div className="text-xs text-ink-tertiary">
                           ({info.releaseDate})
                         </div>
                       )}
                     </div>
                     {platform === "Linux" && (
-                      <div className="text-xs text-gray-400">
+                      <div className="text-xs text-ink-tertiary">
                         *Packaged and released
                         <br />
                         by the open source community

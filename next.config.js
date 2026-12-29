@@ -50,7 +50,7 @@ const nextConfiguration = {
     return [
       {
         source: "/features/tab-autocomplete",
-        destination: "/docs/tab-autocomplete",
+        destination: "/docs",
         permanent: true,
       },
       {

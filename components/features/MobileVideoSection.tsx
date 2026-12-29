@@ -55,17 +55,17 @@ export default function MobileVideoSection() {
           You Can Build Software
         </span>
 
-        <div className="my-[30px] block h-3 w-full bg-[#F4F4F4] lg:hidden"></div>
+        <div className="my-[30px] block h-3 w-full bg-surface lg:hidden"></div>
 
         {videoData.map((video, index) => (
           <div key={video.id}>
             <div className="mx-auto max-w-3xl px-6 lg:max-w-[1049px] lg:p-6">
               <div className="pb-5">
                 <h3 className="pb-2 text-2xl font-medium">{video.title}</h3>
-                <p className="pb-4 text-[#666666]">{video.description}</p>
-                <div className="h-[4px] rounded-full bg-[#c1c1c1]">
+                <p className="pb-4 text-ink-secondary">{video.description}</p>
+                <div className="h-[4px] rounded-full bg-border">
                   <motion.div
-                    className="dark:bg-white h-full rounded-full bg-black"
+                    className="h-full rounded-full bg-foreground"
                     initial={{ width: "0%" }}
                     animate={{ width: `${progressMap[video.id] || 0}%` }}
                     transition={{ duration: 0.3, ease: "easeOut" }}
@@ -75,7 +75,7 @@ export default function MobileVideoSection() {
               {/* Video container removed to save bandwidth costs */}
             </div>
             {index < videoData.length - 1 && (
-              <div className="my-[30px] block h-3 w-full bg-[#F4F4F4] lg:hidden"></div>
+              <div className="my-[30px] block h-3 w-full bg-surface lg:hidden"></div>
             )}
           </div>
         ))}

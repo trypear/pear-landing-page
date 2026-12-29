@@ -6,9 +6,9 @@ import { posts } from "@/lib/blog/postData";
 import Footer from "@/components/footer";
 
 export const metadata: Metadata = constructMetadata({
-  title: "Blog",
+  title: "Cortex blog",
   description:
-    "Discover insightful articles and the latest updates on PearAI. Stay informed, inspired, and ahead with expert tips, trends, and guides.",
+    "Product updates, engineering notes and open source stories from the Cortex team at Frankenstein-Labs.",
   canonical: "/blog",
 });
 

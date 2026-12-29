@@ -4,9 +4,10 @@ import { createClient } from "@/utils/supabase/server";
 import PricingSuccess from "@/components/pricing-success";
 
 export const metadata: Metadata = constructMetadata({
-  title: "Pricing success",
-  description: "The pricing success page for PearAI.",
+  title: "Subscription confirmed",
+  description: "Your Cortex subscription is confirmed.",
   canonical: "/pricing/success",
+  noindex: true,
 });
 
 export default async function Pricing() {

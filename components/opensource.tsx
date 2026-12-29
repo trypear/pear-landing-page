@@ -4,10 +4,10 @@ import { Check } from "lucide-react";
 export default function OpenSource() {
   return (
     <div className="mx-6">
-      <section className="relative mx-auto flex max-w-3xl overflow-hidden rounded-xl border-2 border-gray-200 py-6 dark:border-gray-50 lg:max-w-[1049px]">
+      <section className="relative mx-auto flex max-w-3xl overflow-hidden rounded-xl border-2 border-border py-6 dark:border-border lg:max-w-[1049px]">
         <div className="container relative mx-auto px-4">
           <div className="mx-auto max-w-3xl py-4 text-center">
-            <h2 className="mb-2 text-4xl font-bold text-black dark:text-gray-900 md:text-4xl">
+            <h2 className="mb-2 text-4xl font-bold text-foreground dark:text-foreground md:text-4xl">
               Open source is{" "}
               <>
                 <svg width="0" height="0" style={{ position: "absolute" }}>
@@ -48,7 +48,7 @@ export default function OpenSource() {
                   </defs>
                 </svg>
                 <span
-                  className="bg-gradient-to-r from-[#FF34A1] via-[#754AE9] to-[#00FFC3] bg-clip-text text-transparent"
+                  className="bg-gradient-to-r from-brand via-primary-500 to-primary-400 bg-clip-text text-transparent"
                   style={{ filter: "url(#inner-shadow)" }}
                 >
                   transparency.
@@ -59,26 +59,26 @@ export default function OpenSource() {
               <div></div>
               <div>
                 <div className="flex items-start gap-2">
-                  <Check className="mt-0.5 h-5 w-5 text-gray-300" />
-                  <p className="text-black dark:text-gray-900">
+                  <Check className="mt-0.5 h-5 w-5 text-brand" />
+                  <p className="text-foreground dark:text-foreground">
                     See every line on our public repos.
                   </p>
                 </div>
                 <div className="flex items-start gap-2">
-                  <Check className="mt-0.5 h-5 w-5 text-gray-300" />
-                  <p className="text-black dark:text-gray-900">
+                  <Check className="mt-0.5 h-5 w-5 text-brand" />
+                  <p className="text-foreground dark:text-foreground">
                     We never store your code.
                   </p>
                 </div>
                 <div className="flex items-start gap-2">
-                  <Check className="mt-0.5 h-5 w-5 text-gray-300" />
-                  <p className="text-left text-black dark:text-gray-900">
+                  <Check className="mt-0.5 h-5 w-5 text-brand" />
+                  <p className="text-left text-foreground dark:text-foreground">
                     Zero Data Retention policy with Anthropic.
                   </p>
                 </div>
                 <div className="flex items-start gap-2">
-                  <Check className="mt-0.5 h-5 w-5 text-gray-300" />
-                  <p className="text-black dark:text-gray-900">
+                  <Check className="mt-0.5 h-5 w-5 text-brand" />
+                  <p className="text-foreground dark:text-foreground">
                     Self-host server for enterprise.
                   </p>
                 </div>

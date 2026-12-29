@@ -98,10 +98,10 @@ const UpdatePasswordForm = () => {
           )}
         />
         {errorMessage && (
-          <p className="text-center text-sm text-red-500">{errorMessage}</p>
+          <p className="text-center text-sm text-destructive">{errorMessage}</p>
         )}
         <Button
-          className="mt-6 w-full rounded-md bg-primary-700 text-white-50 hover:bg-primary-800 hover:shadow-sm"
+          className="mt-6 w-full rounded-md bg-brand-solid text-brand-fg hover:bg-brand-solid-hover hover:shadow-sm"
           disabled={isSubmitting}
         >
           {isSubmitting ? "Updating password..." : "Update Password"}

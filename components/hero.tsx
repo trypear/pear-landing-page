@@ -19,7 +19,7 @@ export default function Hero() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6 }}
-            className="mb-2 text-[44px] font-medium leading-tight tracking-tight text-black"
+            className="mb-2 text-[44px] font-medium leading-tight tracking-tight text-foreground"
           >
             The AI Code Editor for Your Next Project.
           </motion.h1>
@@ -27,7 +27,7 @@ export default function Hero() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.2 }}
-            className="mx-auto max-w-4xl text-base font-normal text-[#666666] md:flex md:flex-col md:text-xl"
+            className="mx-auto max-w-4xl text-base font-normal text-ink-secondary md:flex md:flex-col md:text-xl"
           >
             <span>Bring your ideas to life with the best AI code editor. </span>
           </motion.p>
@@ -49,19 +49,19 @@ export default function Hero() {
           >
             <img
               src="/images/HeroImageLarge.svg"
-              alt="PearAI Hero"
+              alt="Cortex Hero"
               width={1920}
               height={1080}
             />
             <img
               src="/images/HeroImageLarge.svg"
-              alt="PearAI Hero"
+              alt="Cortex Hero"
               width={1920}
               height={1080}
             />
             <img
               src="/images/HeroImageLarge.svg"
-              alt="PearAI Hero"
+              alt="Cortex Hero"
               width={1920}
               height={1080}
             />
@@ -72,7 +72,7 @@ export default function Hero() {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.6 }}
-          className="hidden items-center gap-2 font-mono text-sm text-black lg:flex"
+          className="hidden items-center gap-2 font-mono text-sm text-foreground lg:flex"
         >
           <span>BACKED BY</span>
           <img
@@ -84,11 +84,11 @@ export default function Hero() {
           />
           <span>COMBINATOR</span>
           <div className="pb-[1px]">
-            <ChevronRight className="h-4 w-4 stroke-[1.5px] text-[#666666]" />
+            <ChevronRight className="h-4 w-4 stroke-[1.5px] text-ink-secondary" />
           </div>
         </motion.div>
       </section>
-      <div className="relative my-[30px] block h-3 w-screen bg-[#F4F4F4] lg:hidden"></div>
+      <div className="relative my-[30px] block h-3 w-screen bg-surface lg:hidden"></div>
     </>
   );
 }

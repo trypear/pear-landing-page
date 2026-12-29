@@ -8,53 +8,53 @@ export default function TermsOfServiceComponent() {
         {/* Hero content */}
         <div className="relative pb-10 pt-32 md:pb-16 md:pt-40">
           {/* Section header */}
-          <div className="mx-auto max-w-3xl text-left text-gray-800 md:pb-16">
+          <div className="mx-auto max-w-3xl text-left text-ink-soft md:pb-16">
             <h1
-              className="mb-28 text-6xl font-medium text-gray-900"
+              className="mb-28 text-6xl font-medium text-foreground"
               data-aos="fade-up"
             >
               Terms of Service
             </h1>
 
             <div className="space-y-4">
-              <div className="mb-8 text-gray-900">
+              <div className="mb-8 text-foreground">
                 <p>
                   <strong>Last updated Feb 13th, 2025</strong>
                 </p>
               </div>
 
               <p>
-                Welcome, and thank you for your interest in PearAI, Inc.
-                (PearAI,” “we,” or “us”) and our website at&nbsp;
+                Welcome, and thank you for your interest in Cortex, Inc.
+                (Cortex,” “we,” or “us”) and our website at&nbsp;
                 <Link
-                  href="http://www.trypear.ai"
-                  className="font-medium text-gray-900 underline"
+                  href="http://www.cortex.dev"
+                  className="font-medium text-foreground underline"
                 >
-                  www.trypear.ai
+                  www.cortex.dev
                 </Link>
                 , along with the Software (as defined below), our related
                 websites, hosted applications or other downloadable
                 applications, and other services provided by us (collectively,
-                the “Service”). These Terms and Conditions, including PearAI’s
+                the “Service”). These Terms and Conditions, including Cortex’s
                 Privacy Policy (available at:&nbsp;
                 <Link
-                  href="https://trypear.ai/privacy"
-                  className="font-medium text-gray-900 underline"
+                  href="https://cortex.dev/privacy"
+                  className="font-medium text-foreground underline"
                 >
-                  https://trypear.ai/privacy
+                  https://cortex.dev/privacy
                 </Link>
                 ), (together, these “Terms”) are a legally binding contract
-                between you and PearAI regarding your use of the Service.
+                between you and Cortex regarding your use of the Service.
               </p>
 
               <p>
-                <strong className="text-gray-900">
+                <strong className="text-foreground">
                   PLEASE READ THE FOLLOWING TERMS CAREFULLY:
                 </strong>
               </p>
 
               <p>
-                <strong className="text-gray-900">
+                <strong className="text-foreground">
                   BY CLICKING “I ACCEPT,” SIGNING AN ORDER FORM THAT REFERENCES
                   THESE TERMS, OR BY DOWNLOADING, INSTALLING, OR OTHERWISE
                   ACCESSING OR USING THE SERVICE
@@ -71,12 +71,12 @@ export default function TermsOfServiceComponent() {
               <p>
                 If you are using the Service in the course of your work for an
                 entity or organization that has a master subscription agreement
-                with PearAI in effect, then such master subscription agreement
+                with Cortex in effect, then such master subscription agreement
                 controls in the event of a conflict with these Terms.
               </p>
 
               <p>
-                <strong className="text-gray-900">
+                <strong className="text-foreground">
                   NOTICE OF ARBITRATION AND CLASS ACTION WAIVER
                 </strong>
                 . Except for certain kinds of disputes described in Section 15,
@@ -89,17 +89,17 @@ export default function TermsOfServiceComponent() {
 
               <ol className="list-decimal space-y-4 pl-8">
                 <li>
-                  <strong className="text-gray-900">
-                    PearAI Service Overview
+                  <strong className="text-foreground">
+                    Cortex Service Overview
                   </strong>
-                  . Our PearAI platform offers a suite of coding tools driven by
+                  . Our Cortex platform offers a suite of coding tools driven by
                   machine learning to help developers write code more easily and
                   efficiently and can provide suggested code, outputs or other
                   functions.
                 </li>
 
                 <li>
-                  <strong className="text-gray-900">Eligibility</strong>. You
+                  <strong className="text-foreground">Eligibility</strong>. You
                   must be at least the age of majority in your jurisdiction
                   (e.g., 18 years old in the United States). By agreeing to
                   these Terms, you represent and warrant to us that: (a) you are
@@ -114,7 +114,7 @@ export default function TermsOfServiceComponent() {
                 </li>
 
                 <li>
-                  <strong className="text-gray-900">
+                  <strong className="text-foreground">
                     Accounts and Registration
                   </strong>
                   . To access most features of the Service, you must register
@@ -132,7 +132,7 @@ export default function TermsOfServiceComponent() {
                   notify us at&nbsp;
                   <Link
                     href={`mailto:${CONTACT_EMAIL}`}
-                    className="font-medium text-gray-900 underline"
+                    className="font-medium text-foreground underline"
                   >
                     {CONTACT_EMAIL}
                   </Link>
@@ -140,7 +140,7 @@ export default function TermsOfServiceComponent() {
                 </li>
 
                 <li className="space-y-4">
-                  <strong className="text-gray-900">
+                  <strong className="text-foreground">
                     General Payment Terms
                   </strong>
                   . Certain features of the Service may require you to pay fees.
@@ -154,24 +154,24 @@ export default function TermsOfServiceComponent() {
                   <ol className="list-decimal space-y-4 pl-8">
                     <li>
                       <p>
-                        <strong className="text-gray-900">Price</strong>. PearAI
-                        reserves the right to determine pricing for the Service.
-                        PearAI will make reasonable efforts to keep pricing
-                        information published on the Service up to date. We
-                        encourage you to check our pricing page periodically for
-                        current pricing information. PearAI may change the fees
-                        for any feature of the Service, including additional
-                        fees or charges, if PearAI gives you advance notice of
-                        changes before they apply through the Service user
-                        interface, a pop-up notice, email, or through other
+                        <strong className="text-foreground">Price</strong>.
+                        Cortex reserves the right to determine pricing for the
+                        Service. Cortex will make reasonable efforts to keep
+                        pricing information published on the Service up to date.
+                        We encourage you to check our pricing page periodically
+                        for current pricing information. Cortex may change the
+                        fees for any feature of the Service, including
+                        additional fees or charges, if Cortex gives you advance
+                        notice of changes before they apply through the Service
+                        user interface, a pop-up notice, email, or through other
                         reasonable means. Your continued use of the Service
                         after the price change becomes effective constitutes
                         your agreement to pay the changed amount. You will be
                         responsible for all taxes associated with the Service,
-                        other than taxes based on PearAI’s net income. PearAI,
+                        other than taxes based on Cortex’s net income. Cortex,
                         at its sole discretion, may make promotional offers with
                         different features and different pricing to any of
-                        PearAI’s customers. These promotional offers, unless
+                        Cortex’s customers. These promotional offers, unless
                         made to you, will not apply to your offer or these
                         Terms.
                       </p>
@@ -179,34 +179,34 @@ export default function TermsOfServiceComponent() {
 
                     <li>
                       <p>
-                        <strong className="text-gray-900">
+                        <strong className="text-foreground">
                           Payment Processing
                         </strong>
-                        . Notwithstanding any amounts owed to PearAI hereunder,
+                        . Notwithstanding any amounts owed to Cortex hereunder,
                         PEARAI DOES NOT DIRECTLY PROCESS PAYMENT FOR ANY
                         SERVICES. To facilitate payment for the Service via bank
                         account, credit card, or debit card, we use Stripe, Inc.
                         and its affiliates (“
-                        <strong className="text-gray-900">Stripe</strong>
+                        <strong className="text-foreground">Stripe</strong>
                         ”), a third-party payment processor. These payment
                         processing services are provided by Stripe and are
                         subject to&nbsp;the&nbsp;Stripe terms and conditions and
                         other policies available at{" "}
                         <Link
                           href="https://stripe.com/legal"
-                          className="font-medium text-gray-900 underline"
+                          className="font-medium text-foreground underline"
                         >
                           https://stripe.com/legal
                         </Link>{" "}
                         and Stripe&apos;s Global Privacy Policy available at:{" "}
                         <Link
                           href="https://stripe.com/privacy"
-                          className="font-medium text-gray-900 underline"
+                          className="font-medium text-foreground underline"
                         >
                           https://stripe.com/privacy
                         </Link>{" "}
                         (collectively, the &quot;
-                        <strong className="text-gray-900">
+                        <strong className="text-foreground">
                           Stripe Agreements
                         </strong>
                         &quot;). By agreeing to these Terms, users that use the
@@ -216,7 +216,7 @@ export default function TermsOfServiceComponent() {
                         store and continue billing your specified payment method
                         even after such payment method has expired, to avoid
                         interruptions in payment for your use of the Service.
-                        Please contact Stripe for more information. PearAI
+                        Please contact Stripe for more information. Cortex
                         assumes no liability or responsibility for any payments
                         you make through the Service.
                       </p>
@@ -224,17 +224,17 @@ export default function TermsOfServiceComponent() {
 
                     <li>
                       <p>
-                        <strong className="text-gray-900">
+                        <strong className="text-foreground">
                           Subscription Service
                         </strong>
                         . The Service may include certain subscription-based
                         plans with automatically recurring payments for periodic
                         charges (&ldquo;
-                        <strong className="text-gray-900">
+                        <strong className="text-foreground">
                           Subscription Service
                         </strong>
                         &rdquo;). The &ldquo;
-                        <strong className="text-gray-900">
+                        <strong className="text-foreground">
                           Subscription Billing Date
                         </strong>
                         &rdquo; is the date when you purchase your first
@@ -242,24 +242,24 @@ export default function TermsOfServiceComponent() {
                         will begin on the Subscription Billing Date and continue
                         for the subscription period that you select on your
                         account (such period, the &ldquo;
-                        <strong className="text-gray-900">
+                        <strong className="text-foreground">
                           Initial Subscription Period
                         </strong>
                         &rdquo;), and will automatically renew for successive
                         periods of the same duration as the Initial Subscription
                         Period (the Initial Subscription Period and each such
                         renewal period, each a &ldquo;
-                        <strong className="text-gray-900">
+                        <strong className="text-foreground">
                           Subscription Period
                         </strong>
                         &rdquo;) unless you cancel the Subscription Service or
                         we terminate it. If you activate a Subscription Service,
-                        then you authorize PearAI or its third-party payment
+                        then you authorize Cortex or its third-party payment
                         processors to periodically charge, on a going-forward
                         basis and until cancellation of the Subscription
                         Service, all accrued sums on or before the payment due
                         date. For information on the &ldquo;
-                        <strong className="text-gray-900">
+                        <strong className="text-foreground">
                           Subscription Fee
                         </strong>
                         &rdquo;, please see our pricing page. Your account will
@@ -269,7 +269,7 @@ export default function TermsOfServiceComponent() {
                         for the next Subscription Period. You must cancel your
                         Subscription Service before it renews in order to avoid
                         billing of the next periodic Subscription Fee to your
-                        account. PearAI or its third-party payment processor
+                        account. Cortex or its third-party payment processor
                         will bill the periodic Subscription Fee to the payment
                         method associated with your account or that you
                         otherwise provide to us. You may cancel the Subscription
@@ -278,7 +278,7 @@ export default function TermsOfServiceComponent() {
                         at&nbsp;
                         <Link
                           href={`mailto:${CONTACT_EMAIL}`}
-                          className="font-medium text-gray-900 underline"
+                          className="font-medium text-foreground underline"
                         >
                           {CONTACT_EMAIL}
                         </Link>
@@ -291,7 +291,7 @@ export default function TermsOfServiceComponent() {
                         on language model usage costs. You will be alerted of
                         this within the app, and can view your pay-as-you-go
                         credit used in the landing page. You expressly authorize
-                        PearAI to charge your payment method for any additional
+                        Cortex to charge your payment method for any additional
                         usage beyond your subscription plan&apos;s credit
                         allocation.
                       </p>
@@ -299,10 +299,10 @@ export default function TermsOfServiceComponent() {
 
                     <li>
                       <p>
-                        <strong className="text-gray-900">
+                        <strong className="text-foreground">
                           Delinquent Accounts
                         </strong>
-                        . PearAI may suspend or terminate access to the Service,
+                        . Cortex may suspend or terminate access to the Service,
                         including fee-based portions of the Service, for any
                         account for which any amount is due but unpaid. In
                         addition to the amount due for the Service, a delinquent
@@ -310,7 +310,7 @@ export default function TermsOfServiceComponent() {
                         incidental to any chargeback or collection of any unpaid
                         amount, including collection fees. If your payment
                         method is no longer valid at the time a renewal
-                        Subscription Fee is due, then PearAI reserves the right
+                        Subscription Fee is due, then Cortex reserves the right
                         to delete your account and any information associated
                         with your account without any liability to you.
                       </p>
@@ -320,26 +320,30 @@ export default function TermsOfServiceComponent() {
 
                 <li className="space-y-4">
                   <p>
-                    <strong className="text-gray-900">
+                    <strong className="text-foreground">
                       Customer and Usage Data
                     </strong>
                   </p>
                   <ol className="list-decimal space-y-4 pl-8">
                     <li>
                       <p>
-                        <strong className="text-gray-900">Customer Data</strong>
+                        <strong className="text-foreground">
+                          Customer Data
+                        </strong>
                         . Any data, text, and any other works of authorship or
                         other works, including source code (collectively,
                         &ldquo;
-                        <strong className="text-gray-900">Customer Data</strong>
+                        <strong className="text-foreground">
+                          Customer Data
+                        </strong>
                         &rdquo;) that you submit, upload, or otherwise post to
                         or transmit (such actions, collectively,
                         &ldquo;Upload&rdquo;) to the Service are only used to
                         provide Suggestions to you unless you opt-in to allow
-                        PearAI to use such Customer Data to improve and enhance
+                        Cortex to use such Customer Data to improve and enhance
                         the Service and for other development, diagnostic and
                         corrective purposes in connection with the Service and
-                        other PearAI offerings. Customer Data is transmitted
+                        other Cortex offerings. Customer Data is transmitted
                         only to generate Suggestions in real-time and are
                         deleted once Suggestions are generated. Customer Data is
                         not used for any other purpose, including the training
@@ -350,16 +354,16 @@ export default function TermsOfServiceComponent() {
 
                     <li>
                       <p>
-                        <strong className="text-gray-900">Usage Data</strong>.
-                        PearAI may collect, generate, and derive performance,
+                        <strong className="text-foreground">Usage Data</strong>.
+                        Cortex may collect, generate, and derive performance,
                         analytical, or usage data relating to your access to or
                         use of the Service (&ldquo;
-                        <strong className="text-gray-900">Usage Data</strong>
+                        <strong className="text-foreground">Usage Data</strong>
                         &rdquo;). Usage Data will not include any Customer Data.
-                        PearAI will only use Usage Data to provide the Service
+                        Cortex will only use Usage Data to provide the Service
                         to you, to monitor the performance and stability of the
                         Service, and to prevent or address technical issues with
-                        the Service. PearAI may also anonymize Usage Data,
+                        the Service. Cortex may also anonymize Usage Data,
                         aggregate it with other data, and use that aggregated,
                         anonymized data to improve its products and services.
                       </p>
@@ -367,14 +371,14 @@ export default function TermsOfServiceComponent() {
                   </ol>
                 </li>
                 <li>
-                  <strong className="text-gray-900">
+                  <strong className="text-foreground">
                     Third-Party Software
                   </strong>
                   . The Service may include or incorporate third-party software
                   components that are generally available free of charge under
                   licenses granting recipients broad rights to copy, modify, and
                   distribute those components (&ldquo;
-                  <strong className="text-gray-900">
+                  <strong className="text-foreground">
                     Third-Party Components
                   </strong>
                   &rdquo;). Although the Service is provided to you subject to
@@ -387,7 +391,7 @@ export default function TermsOfServiceComponent() {
 
                 <li>
                   <p>
-                    <strong className="text-gray-900">
+                    <strong className="text-foreground">
                       Communications; Email
                     </strong>
                     . We may send you emails concerning our products and
@@ -399,7 +403,7 @@ export default function TermsOfServiceComponent() {
 
                 <li>
                   <p>
-                    <strong className="text-gray-900">
+                    <strong className="text-foreground">
                       Modification of Terms
                     </strong>
                     . We may, from time to time, change these Terms. Please
@@ -408,10 +412,10 @@ export default function TermsOfServiceComponent() {
                     date at the top of these Terms and by maintaining a current
                     version of these Terms at{" "}
                     <Link
-                      href="https://trypear.ai/terms-of-service"
-                      className="font-medium text-gray-900 underline"
+                      href="https://cortex.dev/terms-of-service"
+                      className="font-medium text-foreground underline"
                     >
-                      https://trypear.ai/terms-of-service
+                      https://cortex.dev/terms-of-service
                     </Link>
                     . All modifications will be effective when they are posted,
                     and your continued accessing or use of the Service will
@@ -423,7 +427,7 @@ export default function TermsOfServiceComponent() {
 
                 <li className="space-y-4">
                   <p>
-                    <strong className="text-gray-900">
+                    <strong className="text-foreground">
                       Term, Termination, and Modification of the Service
                     </strong>
                   </p>
@@ -431,23 +435,23 @@ export default function TermsOfServiceComponent() {
                   <ol className="list-decimal space-y-4 pl-8">
                     <li>
                       <p>
-                        <strong className="text-gray-900">Term</strong>. These
+                        <strong className="text-foreground">Term</strong>. These
                         Terms are effective beginning when you accept the Terms
                         or first download, install, access, or use the Service,
                         and ending on the earlier of: (i) the effective date of
                         termination by either party in accordance with these
                         Terms, including when terminated as described in Section
                         11.2, or (ii) when no Order Form remains in effect, if
-                        you and PearAI had previously executed an Order Form.
+                        you and Cortex had previously executed an Order Form.
                       </p>
                     </li>
 
                     <li>
                       <p>
-                        <strong className="text-gray-900">Termination</strong>.
-                        If you violate any provision of these Terms, then your
+                        <strong className="text-foreground">Termination</strong>
+                        . If you violate any provision of these Terms, then your
                         authorization to access the Service and these Terms
-                        automatically terminate. In addition, PearAI may, at its
+                        automatically terminate. In addition, Cortex may, at its
                         sole discretion, terminate these Terms or your account
                         on the Service, or suspend or terminate your access to
                         the Service, at any time for any reason or no reason,
@@ -466,19 +470,19 @@ export default function TermsOfServiceComponent() {
 
                     <li>
                       <p>
-                        <strong className="text-gray-900">
+                        <strong className="text-foreground">
                           Effect of Termination
                         </strong>
                         . Upon termination of these Terms: (a) your license
                         rights will terminate and you must immediately cease all
                         use of the Service; (b) you will no longer be authorized
                         to access your account or the Service; (c) you must pay
-                        PearAI any unpaid amount that was due prior to
+                        Cortex any unpaid amount that was due prior to
                         termination; and (d) all payment obligations accrued
                         prior to termination and Sections 5.3 (Feedback), 6
                         (Ownership; Proprietary Rights), 11.3 (Effect of
                         Termination), 12 (Indemnity), 13 (Disclaimers; No
-                        Warranties by PearAI), 14 (Limitation of Liability), 15
+                        Warranties by Cortex), 14 (Limitation of Liability), 15
                         (Dispute Resolution and Arbitration), and 16
                         (Miscellaneous) will survive. You are solely responsible
                         for retaining copies of any content you upload to the
@@ -494,14 +498,14 @@ export default function TermsOfServiceComponent() {
 
                     <li>
                       <p>
-                        <strong className="text-gray-900">
+                        <strong className="text-foreground">
                           Modification of the Service
                         </strong>
-                        . PearAI reserves the right to modify or discontinue all
+                        . Cortex reserves the right to modify or discontinue all
                         or any portion of the Service at any time (including by
                         limiting or discontinuing certain features of the
                         Service), temporarily or permanently, without notice to
-                        you. PearAI will have no liability for any change to the
+                        you. Cortex will have no liability for any change to the
                         Service, including any paid-for functionalities of the
                         Service, or any suspension or termination of your access
                         to or use of the Service. You should retain copies of
@@ -516,13 +520,13 @@ export default function TermsOfServiceComponent() {
 
                 <li>
                   <p>
-                    <strong className="text-gray-900">Indemnity</strong>. To the
-                    fullest extent permitted by law, you are responsible for
+                    <strong className="text-foreground">Indemnity</strong>. To
+                    the fullest extent permitted by law, you are responsible for
                     your use of the Service, and you will defend and indemnify
-                    PearAI, its affiliates and their respective shareholders,
+                    Cortex, its affiliates and their respective shareholders,
                     directors, managers, members, officers, employees,
                     consultants, and agents (together, the “
-                    <strong className="text-gray-900">PearAI Entities</strong>
+                    <strong className="text-foreground">Cortex Entities</strong>
                     ”) from and against every claim brought by a third party,
                     and any related liability, damage, loss, and expense,
                     including attorneys’ fees and costs, arising out of or
@@ -544,8 +548,8 @@ export default function TermsOfServiceComponent() {
 
                 <li className="space-y-4">
                   <p>
-                    <strong className="text-gray-700">
-                      Disclaimers; No Warranties by PearAI
+                    <strong className="text-ink-secondary">
+                      Disclaimers; No Warranties by Cortex
                     </strong>
                   </p>
 
@@ -594,8 +598,8 @@ export default function TermsOfServiceComponent() {
                       <p>
                         THE LIMITATIONS, EXCLUSIONS AND DISCLAIMERS IN THIS
                         SECTION 13 APPLY TO THE FULLEST EXTENT PERMITTED BY LAW.
-                        PearAI does not disclaim any warranty or other right
-                        that PearAI is prohibited from disclaiming under
+                        Cortex does not disclaim any warranty or other right
+                        that Cortex is prohibited from disclaiming under
                         applicable law.
                       </p>
                     </li>
@@ -604,7 +608,7 @@ export default function TermsOfServiceComponent() {
 
                 <li className="space-y-4">
                   <p>
-                    <strong className="text-gray-900">
+                    <strong className="text-foreground">
                       Limitation of Liability
                     </strong>
                   </p>
@@ -661,13 +665,13 @@ export default function TermsOfServiceComponent() {
 
                 <li className="space-y-4">
                   <p>
-                    <strong className="text-gray-900">
+                    <strong className="text-foreground">
                       Dispute Resolution By Binding Arbitration
                     </strong>
                   </p>
 
                   <p>
-                    <strong className="text-gray-900">
+                    <strong className="text-foreground">
                       PLEASE READ THIS SECTION CAREFULLY AS IT AFFECTS YOUR
                       RIGHTS.
                     </strong>
@@ -676,16 +680,16 @@ export default function TermsOfServiceComponent() {
                   <ol className="list-decimal space-y-4 pl-8">
                     <li>
                       <p>
-                        <strong className="text-gray-900">
+                        <strong className="text-foreground">
                           Agreement to Arbitrate
                         </strong>
                         . This Dispute Resolution by Binding Arbitration section
                         is referred to in these Terms as the “
-                        <strong className="text-gray-900">
+                        <strong className="text-foreground">
                           Arbitration Agreement
                         </strong>
                         .” You agree that any and all disputes or claims that
-                        have arisen or may arise between you and PearAI, whether
+                        have arisen or may arise between you and Cortex, whether
                         arising out of or relating to these Terms (including any
                         alleged breach thereof), the Service, any advertising,
                         or any aspect of the relationship or transactions
@@ -698,7 +702,7 @@ export default function TermsOfServiceComponent() {
                         bringing issues to the attention of federal, state, or
                         local agencies, and such agencies can, if the law
                         allows, seek relief against us on your behalf. You agree
-                        that, by entering into these Terms, you and PearAI are
+                        that, by entering into these Terms, you and Cortex are
                         each waiving the right to a trial by jury or to
                         participate in a class action. Your rights will be
                         determined by a neutral arbitrator, not a judge or jury.
@@ -709,7 +713,7 @@ export default function TermsOfServiceComponent() {
 
                     <li>
                       <p>
-                        <strong className="text-gray-900">
+                        <strong className="text-foreground">
                           Prohibition of Class and Representative Actions and
                           Non-Individualized Relief
                         </strong>
@@ -734,43 +738,43 @@ export default function TermsOfServiceComponent() {
 
                     <li>
                       <p>
-                        <strong className="text-gray-900">
+                        <strong className="text-foreground">
                           Pre-Arbitration Dispute Resolution
                         </strong>
-                        . PearAI is always interested in resolving disputes
+                        . Cortex is always interested in resolving disputes
                         amicably and efficiently, and most customer concerns can
                         be resolved quickly and to the customer’s satisfaction
                         by emailing customer support at&nbsp;
                         <Link
                           href={`mailto:${CONTACT_EMAIL}`}
-                          className="font-medium text-gray-900 underline"
+                          className="font-medium text-foreground underline"
                         >
                           {CONTACT_EMAIL}
                         </Link>
                         . If such efforts prove unsuccessful, a party who
                         intends to seek arbitration must first send to the
                         other, by certified mail, a written Notice of Dispute (“
-                        <strong className="text-gray-900">Notice</strong>
-                        ”). The Notice to PearAI should be sent to (“
-                        <strong className="text-gray-900">
+                        <strong className="text-foreground">Notice</strong>
+                        ”). The Notice to Cortex should be sent to (“
+                        <strong className="text-foreground">
                           Notice Address
                         </strong>
                         ”). The Notice must (i) describe the nature and basis of
                         the claim or dispute and (ii) set forth the specific
-                        relief sought. If PearAI and you do not resolve the
+                        relief sought. If Cortex and you do not resolve the
                         claim within sixty (60) calendar days after the Notice
-                        is received, you or PearAI may commence an arbitration
+                        is received, you or Cortex may commence an arbitration
                         proceeding. During the arbitration, the amount of any
-                        settlement offer made by PearAI or you will not be
+                        settlement offer made by Cortex or you will not be
                         disclosed to the arbitrator until after the arbitrator
-                        determines the amount, if any, to which you or PearAI is
+                        determines the amount, if any, to which you or Cortex is
                         entitled.
                       </p>
                     </li>
 
                     <li className="space-y-4">
                       <p>
-                        <strong className="text-gray-900">
+                        <strong className="text-foreground">
                           Arbitration Procedures
                         </strong>
                         . Arbitration will be conducted by a neutral arbitrator
@@ -781,7 +785,7 @@ export default function TermsOfServiceComponent() {
                         For information on the AAA, please visit its website,{" "}
                         <Link
                           href="https://www.adr.org"
-                          className="font-medium text-gray-900 underline"
+                          className="font-medium text-foreground underline"
                         >
                           https://www.adr.org
                         </Link>
@@ -790,7 +794,7 @@ export default function TermsOfServiceComponent() {
                         page,{" "}
                         <Link
                           href="https://www.adr.org/consumer"
-                          className="font-medium text-gray-900 underline"
+                          className="font-medium text-foreground underline"
                         >
                           https://www.adr.org/consumer
                         </Link>
@@ -815,13 +819,13 @@ export default function TermsOfServiceComponent() {
                       </p>
 
                       <p>
-                        Unless PearAI and you agree otherwise, any arbitration
+                        Unless Cortex and you agree otherwise, any arbitration
                         hearings will take place in a reasonably convenient
                         location for both parties with due consideration of
                         their ability to travel and other pertinent
                         circumstances. If the parties are unable to agree on a
                         location, the determination will be made by AAA. If your
-                        claim is for $10,000 or less, PearAI agrees that you may
+                        claim is for $10,000 or less, Cortex agrees that you may
                         choose whether the arbitration will be conducted solely
                         on the basis of documents submitted to the arbitrator,
                         through a telephonic hearing, or by an in-person hearing
@@ -837,28 +841,28 @@ export default function TermsOfServiceComponent() {
 
                     <li className="space-y-4">
                       <p>
-                        <strong className="text-gray-900">
+                        <strong className="text-foreground">
                           Costs of Arbitration
                         </strong>
                         . Payment of all filing, administration, and arbitrator
                         fees (collectively, the “
-                        <strong className="text-gray-900">
+                        <strong className="text-foreground">
                           Arbitration Fees
                         </strong>
                         ”) will be governed by the AAA Rules, unless otherwise
                         provided in this Arbitration Agreement. To the extent
                         any Arbitration Fees are not specifically allocated to
-                        either PearAI or you under the AAA Rules, PearAI and you
+                        either Cortex or you under the AAA Rules, Cortex and you
                         shall split them equally; provided that if you are able
                         to demonstrate to the arbitrator that you are
                         economically unable to pay your portion of such
                         Arbitration Fees or if the arbitrator otherwise
                         determines for any reason that you should not be
                         required to pay your portion of any Arbitration Fees,
-                        PearAI will pay your portion of such fees. In addition,
+                        Cortex will pay your portion of such fees. In addition,
                         if you demonstrate to the arbitrator that the costs of
                         arbitration will be prohibitive as compared to the costs
-                        of litigation, PearAI will pay as much of the
+                        of litigation, Cortex will pay as much of the
                         Arbitration Fees as the arbitrator deems necessary to
                         prevent the arbitration from being cost-prohibitive. Any
                         payment of attorneys’ fees will be governed by the AAA
@@ -868,7 +872,7 @@ export default function TermsOfServiceComponent() {
 
                     <li>
                       <p>
-                        <strong className="text-gray-900">
+                        <strong className="text-foreground">
                           Confidentiality
                         </strong>
                         . All aspects of the arbitration proceeding, and any
@@ -879,8 +883,10 @@ export default function TermsOfServiceComponent() {
 
                     <li>
                       <p>
-                        <strong className="text-gray-900">Severability</strong>.
-                        If a court or the arbitrator decides that any term or
+                        <strong className="text-foreground">
+                          Severability
+                        </strong>
+                        . If a court or the arbitrator decides that any term or
                         provision of this Arbitration Agreement (other than the
                         subsection (b) above titled “Prohibition of Class and
                         Representative Actions and Non-Individualized Relief”
@@ -904,15 +910,15 @@ export default function TermsOfServiceComponent() {
 
                     <li>
                       <p>
-                        <strong className="text-gray-900">
+                        <strong className="text-foreground">
                           Future Changes to Arbitration Agreement
                         </strong>{" "}
                         Notwithstanding any provision in these Terms to the
-                        contrary, PearAI agrees that if it makes any future
+                        contrary, Cortex agrees that if it makes any future
                         change to this Arbitration Agreement (other than a
                         change to the Notice Address) while you are a user of
                         the Service, you may reject any such change by sending
-                        PearAI written notice within thirty (30) calendar days
+                        Cortex written notice within thirty (30) calendar days
                         of the change to the Notice Address provided above. By
                         rejecting any future change, you are agreeing that you
                         will arbitrate any dispute between us in accordance with
@@ -926,17 +932,19 @@ export default function TermsOfServiceComponent() {
 
                 <li className="space-y-4">
                   <p>
-                    <strong className="text-gray-900">Miscellaneous</strong>
+                    <strong className="text-foreground">Miscellaneous</strong>
                   </p>
 
                   <ol className="list-decimal space-y-4 pl-8">
                     <li>
                       <p>
-                        <strong className="text-gray-900">General Terms</strong>
+                        <strong className="text-foreground">
+                          General Terms
+                        </strong>
                         . These Terms, including the Privacy Policy, and any
                         other agreements expressly incorporated by reference
                         into these Terms, are the entire and exclusive
-                        understanding and agreement between you and PearAI
+                        understanding and agreement between you and Cortex
                         regarding your use of the Service. You may not assign or
                         transfer these Terms or your rights under these Terms,
                         in whole or in part, by operation of law or otherwise,
@@ -963,13 +971,15 @@ export default function TermsOfServiceComponent() {
 
                     <li>
                       <p>
-                        <strong className="text-gray-900">Governing Law</strong>
+                        <strong className="text-foreground">
+                          Governing Law
+                        </strong>
                         . These Terms are governed by the laws of the State of
                         California without regard to conflict of law principles.
                         All disputes and claims arising from these Terms will be
                         governed in accordance with the arbitration provisions
                         set forth above in Section 15; provided that you and
-                        PearAI submit to the personal and exclusive jurisdiction
+                        Cortex submit to the personal and exclusive jurisdiction
                         of the state courts and federal courts located within
                         Santa Clara County, California for (a) individuals
                         claims brought in small claims court, (b) claims for
@@ -985,20 +995,20 @@ export default function TermsOfServiceComponent() {
 
                     <li>
                       <p>
-                        <strong className="text-gray-900">
+                        <strong className="text-foreground">
                           Privacy Policy
                         </strong>
-                        . Please read the PearAI Privacy Policy (available
+                        . Please read the Cortex Privacy Policy (available
                         at:&nbsp;
                         <Link
-                          href="https://trypear.ai/privacy"
-                          className="font-medium text-gray-900 underline"
+                          href="https://cortex.dev/privacy"
+                          className="font-medium text-foreground underline"
                         >
-                          https://trypear.ai/privacy
+                          https://cortex.dev/privacy
                         </Link>
                         ) (the “Privacy Policy”) carefully for information
                         relating to our collection, use, storage, and disclosure
-                        of your personal information. The PearAI Privacy Policy
+                        of your personal information. The Cortex Privacy Policy
                         is incorporated by this reference into, and made a part
                         of, these Terms.
                       </p>
@@ -1006,7 +1016,7 @@ export default function TermsOfServiceComponent() {
 
                     <li>
                       <p>
-                        <strong className="text-gray-900">
+                        <strong className="text-foreground">
                           Consent to Electronic Communications
                         </strong>
                         . By using the Service, you consent to receiving certain
@@ -1023,16 +1033,16 @@ export default function TermsOfServiceComponent() {
 
                     <li>
                       <p>
-                        <strong className="text-gray-900">
+                        <strong className="text-foreground">
                           Contact Information
                         </strong>
-                        . The Service is offered by PearAI, Inc., located at 54
+                        . The Service is offered by Cortex, Inc., located at 54
                         State Street, Ste 804 Albany NY 12207. You may contact
                         us by sending correspondence to that address or by
                         emailing us at&nbsp;
                         <Link
                           href={`mailto:${CONTACT_EMAIL}`}
-                          className="font-medium text-gray-900 underline"
+                          className="font-medium text-foreground underline"
                         >
                           {CONTACT_EMAIL}
                         </Link>
@@ -1042,7 +1052,7 @@ export default function TermsOfServiceComponent() {
 
                     <li>
                       <p>
-                        <strong className="text-gray-900">
+                        <strong className="text-foreground">
                           Notice to California Residents
                         </strong>
                         . If you are a California resident, then under
@@ -1059,7 +1069,7 @@ export default function TermsOfServiceComponent() {
 
                     <li>
                       <p>
-                        <strong className="text-gray-900">No Support</strong>.
+                        <strong className="text-foreground">No Support</strong>.
                         We are under no obligation to provide support for the
                         Service. In instances where we may offer support, the
                         support will be subject to published policies.
@@ -1068,7 +1078,7 @@ export default function TermsOfServiceComponent() {
 
                     <li>
                       <p>
-                        <strong className="text-gray-900">
+                        <strong className="text-foreground">
                           International Use
                         </strong>
                         . The Service is intended for visitors located within
@@ -1082,11 +1092,11 @@ export default function TermsOfServiceComponent() {
 
                     <li>
                       <p>
-                        <strong className="text-gray-900">Features</strong>. The
-                        Service is a fork of VSCode, but does not promise that
-                        all existing features of VSCode will be present. For
-                        example, certain extensions, such as WSL for Windows, is
-                        currently not supported.
+                        <strong className="text-foreground">Features</strong>.
+                        The Service is a fork of VSCode, but does not promise
+                        that all existing features of VSCode will be present.
+                        For example, certain extensions, such as WSL for
+                        Windows, is currently not supported.
                       </p>
                     </li>
                   </ol>

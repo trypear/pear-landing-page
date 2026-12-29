@@ -25,7 +25,7 @@ const updates: ChangelogEntry[] = [
         <ul className="mt-2 list-disc space-y-3 ps-6 text-lg">
           <li>Settings Page</li>
           <li>Roo Code 3.10.2</li>
-          <li>New Pear Themes</li>
+          <li>New Cortex Themes</li>
           <li>Fixed various minor bugs</li>
         </ul>
       </>
@@ -39,7 +39,7 @@ const updates: ChangelogEntry[] = [
     description: (
       <>
         <ul className="mt-2 list-disc space-y-3 ps-6 text-lg">
-          <li>Introducing PearAI Coding Agent, powered by Roo Code / Cline.</li>
+          <li>Introducing Cortex Coding Agent, powered by Roo Code / Cline.</li>
           <li>
             This coding agent, with your permission, accesses your development
             environment to facilitate a feedback loop, enabling it to code on
@@ -48,7 +48,7 @@ const updates: ChangelogEntry[] = [
           <li className="flex items-center gap-6">
             <img
               src="/images/changelogs/pearai-cline_v1.8.png"
-              alt="PearAI Cline v1.8"
+              alt="Cortex Cline v1.8"
               width={800}
               height={0}
               sizes="100vw"
@@ -85,7 +85,7 @@ const updates: ChangelogEntry[] = [
         <ul className="mt-2 list-disc space-y-3 ps-6 text-lg">
           <li>
             <strong>VS Code 1.96.2: </strong>
-            PearAI updated to vscode release 1.96.2 ✨
+            Cortex updated to vscode release 1.96.2 ✨
           </li>
           <li>
             <strong>Added 🐋 deepseek models</strong>
@@ -211,7 +211,7 @@ const updates: ChangelogEntry[] = [
         <h2 className="mt-6 text-xl font-semibold">New Features</h2>
         <ul className="mt-2 list-disc space-y-3 ps-6 text-lg">
           <li>
-            <strong>PearAI Memory:</strong>
+            <strong>Cortex Memory:</strong>
             Integrated Mem0 for up-to-date AI web search
           </li>
         </ul>
@@ -229,7 +229,7 @@ const updates: ChangelogEntry[] = [
   // =================================================================
   {
     date: "23 November 2024",
-    title: "Major Architecture Overhaul & PearAI Inventory: Creator, Search",
+    title: "Major Architecture Overhaul & Cortex Inventory: Creator, Search",
     version: "v1.5.2",
     description: (
       <>
@@ -243,15 +243,15 @@ const updates: ChangelogEntry[] = [
         <h2 className="mt-6 text-xl font-semibold">New Features 🎉</h2>
         <ul className="mt-2 list-disc space-y-3 ps-6 text-lg">
           <li>
-            <strong>PearAI Creator:</strong> No-code feature for direct codebase
+            <strong>Cortex Creator:</strong> No-code feature for direct codebase
             modifications. Aider integration!
           </li>
           <li>
-            <strong>PearAI Search:</strong> Integrated Perplexity for up-to-date
+            <strong>Cortex Search:</strong> Integrated Perplexity for up-to-date
             AI web search
           </li>
           <li>
-            <strong>PearAI Chat:</strong> multiple bug fixes
+            <strong>Cortex Chat:</strong> multiple bug fixes
           </li>
         </ul>
 
@@ -293,14 +293,7 @@ const updates: ChangelogEntry[] = [
         <h2 className="mt-6 text-xl font-semibold">Fixes</h2>
         <ul className="mt-2 list-disc space-y-3 ps-6 text-lg">
           <li>
-            <Link
-              href="https://x.com/trypearai/status/1843336384322601366"
-              className="text-primary-600 hover:underline"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Added open source fixes
-            </Link>
+            <span>Added open source fixes</span>
           </li>
         </ul>
       </>
@@ -340,33 +333,33 @@ const updates: ChangelogEntry[] = [
             </span>
           </li>
           <li className="">
-            <span className="mr-1 rounded-lg bg-green-200 px-1 py-0.5 font-mono text-black">
+            <span className="mr-1 rounded-lg border border-brand-border bg-brand-soft px-1 py-0.5 font-mono text-brand">
               /v0
             </span>{" "}
             create a <span className="font-mono">v0</span> component link
-            directly from pearai
+            directly from Cortex
           </li>
           <li className="">Auto Updating for Mac 📦</li>
-          <li className="">PearAI Theme</li>
+          <li className="">Cortex Theme</li>
         </ul>
 
         <h2 className="mt-6 text-xl font-semibold">Improvements</h2>
         <ul className="mt-2 list-disc space-y-3 ps-6 text-lg">
           <li className="">
-            <span className="mr-1 rounded-lg bg-green-200 px-2 py-0.5 text-black">
+            <span className="mr-1 rounded-lg border border-brand-border bg-brand-soft px-2 py-0.5 text-brand">
               /sensei
             </span>{" "}
             slash command which will help you learn by guiding rather than
             providing direct answers
           </li>
           <li className="">
-            <span className="mr-1 rounded-lg bg-green-200 px-2 py-0.5 text-black">
+            <span className="mr-1 rounded-lg border border-brand-border bg-brand-soft px-2 py-0.5 text-brand">
               /leetcode
             </span>{" "}
             slash command, it will help you learn by guiding like a interviewer
           </li>
           <li className="">Preserve extension state on import from vscode</li>
-          <li className="">Default PearAI Themes</li>
+          <li className="">Default Cortex Themes</li>
         </ul>
       </>
     ),
@@ -374,7 +367,7 @@ const updates: ChangelogEntry[] = [
   // =================================================================
   {
     date: "30 August 2024",
-    title: "PearAI v1.0.0 - The Cupertino v1 Launch",
+    title: "Cortex v1.0.0 - The Cupertino v1 Launch",
     version: "🎉 v1.0.0",
     description: (
       <>
@@ -384,7 +377,7 @@ const updates: ChangelogEntry[] = [
         {/* <div className="relative w-20"> */}
         <img
           src="/images/changelogs/CupertinoV1 - v1.0.0.png"
-          alt="PearAI v1.0.0 Dashboard"
+          alt="Cortex v1.0.0 Dashboard"
           width={800}
           height={0}
           sizes="100vw"
@@ -401,7 +394,7 @@ const updates: ChangelogEntry[] = [
           <li className="font-medium">
             🛠 Fixed &quot;Continue generating&quot; feature
           </li>
-          <li className="font-medium">🔄 Model Choice on PearAI Server</li>
+          <li className="font-medium">🔄 Model Choice on Cortex Server</li>
           <li className="font-medium">⌨️ Improved shortcuts</li>
           <li className="font-medium">🆘 Improved help window</li>
           <li className="font-medium">🔓 Enabled free trials</li>
@@ -422,7 +415,7 @@ const updates: ChangelogEntry[] = [
       <ul className="list-disc space-y-3 ps-6 text-lg">
         <li>
           <Link
-            href="https://github.com/trypear/pearai-submodule/pull/137"
+            href="https://github.com/Frankenstein-Labs/cortex-code"
             target="_blank"
             rel="noopener noreferrer"
             className="underline-offset-4 hover:underline"
@@ -437,12 +430,12 @@ const updates: ChangelogEntry[] = [
         <li>Added FAQ Page</li>
         <li>CMD+I context + options improved</li>
         <li>
-          <span className="mr-1 rounded-lg bg-green-200 px-2 py-1 text-black">
+          <span className="mr-1 rounded-lg border border-brand-border bg-brand-soft px-2 py-1 text-brand">
             @codebase
           </span>{" "}
           searching enhanced
         </li>
-        <li>PearAI token refresh bug fixed</li>
+        <li>Cortex token refresh bug fixed</li>
         <li>Onboarding flow revamp</li>
       </ul>
     ),
@@ -475,14 +468,14 @@ const updates: ChangelogEntry[] = [
           <li>Chat with AI models who have full code context</li>
           <li>
             Tag your files{" "}
-            <span className="ml-1 rounded-lg bg-green-200 px-2 py-1 text-black">
+            <span className="ml-1 rounded-lg border border-brand-border bg-brand-soft px-2 py-1 text-brand">
               @filename
             </span>
           </li>
         </ul>
         <img
           src="/images/changelogs/includeFile - v0.0.1.png"
-          alt="PearAI v1.0.0 Dashboard"
+          alt="Cortex v1.0.0 Dashboard"
           width={800}
           height={0}
           sizes="100vw"

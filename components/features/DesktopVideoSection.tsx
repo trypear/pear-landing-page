@@ -58,8 +58,8 @@ export default function DesktopVideoSection() {
             key={video.id}
             className={`relative flex flex-1 flex-col rounded-xl border-[2.3px] ${
               activeCard === video.id
-                ? "border-[#666666] bg-[#F1F1F1]"
-                : "border-[#e6e6e6]"
+                ? "border-ink-secondary bg-surface-hover"
+                : "border-border"
             }`}
           >
             <button
@@ -69,17 +69,17 @@ export default function DesktopVideoSection() {
               <div className="flex h-full w-full flex-col justify-between">
                 <div>
                   <h3 className="pb-2 text-2xl font-medium">{video.title}</h3>
-                  <p className="text-base text-[#666666]">
+                  <p className="text-base text-ink-secondary">
                     {video.description}
                   </p>
                 </div>
                 <div className="mt-auto pt-4">
                   <div
-                    className={`h-[4px] rounded-full ${activeCard === video.id ? "bg-[#c1c1c1]" : "bg-transparent"}`}
+                    className={`h-[4px] rounded-full ${activeCard === video.id ? "bg-border" : "bg-transparent"}`}
                   >
                     {activeCard === video.id && (
                       <motion.div
-                        className="dark:bg-white h-full rounded-full bg-black"
+                        className="h-full rounded-full bg-foreground"
                         initial={{ width: "0%" }}
                         animate={{ width: `${progress}%` }}
                         transition={{ duration: 0.3, ease: "easeOut" }}

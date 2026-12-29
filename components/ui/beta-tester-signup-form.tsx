@@ -97,9 +97,9 @@ export function BetaTesterSignupForm() {
       <Form {...form}>
         <form
           onSubmit={form.handleSubmit(onSubmit)}
-          className="bg-white space-y-6 rounded-xl border border-gray-200 p-6 shadow"
+          className="space-y-6 rounded-xl border border-border bg-card p-6 shadow"
         >
-          <div className="mb-2 text-center text-2xl font-semibold text-black">
+          <div className="mb-2 text-center text-2xl font-semibold text-foreground">
             Apply to become a Beta Tester
           </div>
           <FormField
@@ -126,8 +126,8 @@ export function BetaTesterSignupForm() {
               <FormItem>
                 <FormLabel>
                   Email{" "}
-                  <span className="text-xs text-gray-400">
-                    (used for your PearAI Account)
+                  <span className="text-xs text-ink-tertiary">
+                    (used for your Cortex Account)
                   </span>
                 </FormLabel>
                 <FormControl>
@@ -149,23 +149,12 @@ export function BetaTesterSignupForm() {
               <FormItem>
                 <FormLabel>
                   Discord{" "}
-                  <span className="text-xs text-gray-400">
-                    (make sure you&apos;re in the{" "}
-                    <a
-                      href="https://discord.gg/7QMraJUsQt"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="text-primary-700 underline hover:text-primary-800"
-                    >
-                      PearAI server
-                    </a>
-                    )
-                  </span>
+                  <span className="text-xs text-ink-tertiary">(optional)</span>
                 </FormLabel>
 
                 <FormControl>
                   <Input
-                    placeholder="e.g. PearAI#1234"
+                    placeholder="e.g. Cortex#1234"
                     disabled={status === "submitting"}
                     {...field}
                   />
@@ -240,13 +229,13 @@ export function BetaTesterSignupForm() {
           />
 
           {status === "success" && (
-            <div className="text-center text-sm font-bold text-green-600">
+            <div className="text-center text-sm font-bold text-brand">
               Thanks! Your application has been submitted. We appreciate your
               interest.
             </div>
           )}
           {status === "error" && (
-            <div className="text-center text-sm font-bold text-red-600">
+            <div className="text-center text-sm font-bold text-destructive">
               {error}
             </div>
           )}
@@ -254,7 +243,7 @@ export function BetaTesterSignupForm() {
             type="submit"
             disabled={status === "submitting"}
             size="lg"
-            className="w-full bg-primary-700 text-white-main hover:bg-primary-800 hover:shadow-sm"
+            className="w-full bg-brand-solid text-brand-fg hover:bg-brand-solid-hover hover:shadow-sm"
           >
             {status === "submitting" ? "Submitting..." : "Submit Application"}
           </Button>

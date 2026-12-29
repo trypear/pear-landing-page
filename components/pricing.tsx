@@ -105,7 +105,7 @@ const PricingTier: React.FC<ExtendedPricingTierProps> = ({
         <div className="flex items-center">
           <span>
             Monthly refill of <span className="underline"> increased</span>{" "}
-            PearAI Credits for market-leading AI models
+            Cortex Credits for market-leading AI models
             <PearCreditsTooltip type="enterprise" />
           </span>
         </div>
@@ -116,45 +116,45 @@ const PricingTier: React.FC<ExtendedPricingTierProps> = ({
 
   return (
     <Card
-      className={`bg-white/50 flex h-full w-full flex-col shadow-none ring-0 ${index === 0 ? "border-[#e6e6e6] lg:rounded-l-xl lg:rounded-r-none lg:border-2" : ""} ${index === 1 ? "rounded-none border-y-2 border-[#e6e6e6] bg-[#61CDFF] bg-opacity-5" : ""} ${index === 2 ? "border-[#e6e6e6] lg:rounded-l-none lg:rounded-r-xl lg:border-2" : ""}`}
+      className={`flex h-full w-full flex-col bg-card shadow-none ring-0 ${index === 0 ? "border-border lg:rounded-l-xl lg:rounded-r-none lg:border-2" : ""} ${index === 1 ? "rounded-none border-y-2 border-border bg-brand-soft" : ""} ${index === 2 ? "border-border lg:rounded-l-none lg:rounded-r-xl lg:border-2" : ""}`}
     >
       <div className="flex h-full w-full flex-col">
-        <CardHeader className="h-[164px] space-y-1 border-[#e6e6e6] p-5 lg:border-b-2">
-          <CardTitle className="text-2xl font-medium text-black">
+        <CardHeader className="h-[164px] space-y-1 border-border p-5 lg:border-b-2">
+          <CardTitle className="text-2xl font-medium text-foreground">
             {title}
           </CardTitle>
           {!isFree ? (
             <div className="flex flex-col items-start justify-center space-y-2">
               <p
-                className="text-2xl font-medium text-[#666666]"
+                className="text-2xl font-medium text-ink-secondary"
                 aria-label={`Price: $${price} per month`}
               >
                 {title === "Enterprise"
                   ? "Purchase bulk at a discount"
                   : `$${price}`}
-                <small className="text-2xl font-medium text-[#666666]">
+                <small className="text-2xl font-medium text-ink-secondary">
                   {title === "Enterprise" ? "" : `${priceUnit}`}
                 </small>
                 {(title === "Enterprise" || "Maker") && (
-                  <small className="ml-1 inline-flex -translate-y-1 items-center rounded-lg bg-[#B3F353] px-2 py-1 text-xs font-medium text-[#16760C] opacity-80">
+                  <small className="ml-1 inline-flex -translate-y-1 items-center rounded-lg bg-brand-soft px-2 py-1 text-xs font-medium text-brand opacity-80">
                     EARLY BIRD
                   </small>
                 )}
               </p>
 
-              <p className="text-[#666666]">
+              <p className="text-ink-secondary">
                 {title === "Intern" || title === "Maker" ? description : ""}
               </p>
             </div>
           ) : (
             <div className="flex flex-col items-start justify-center space-y-2">
               <p
-                className="text-2xl font-medium text-[#666666]"
+                className="text-2xl font-medium text-ink-secondary"
                 aria-label="Price: Free"
               >
                 Free
               </p>
-              <p className="text-[#666666]">Download with a free trial</p>
+              <p className="text-ink-secondary">Download with a free trial</p>
             </div>
           )}
         </CardHeader>
@@ -165,10 +165,10 @@ const PricingTier: React.FC<ExtendedPricingTierProps> = ({
               {features.map((feature, index) => (
                 <li
                   key={index}
-                  className="flex items-start gap-2 text-base text-[#666666]"
+                  className="flex items-start gap-2 text-base text-ink-secondary"
                 >
                   <CheckIcon
-                    className="h-5 w-5 flex-shrink-0 stroke-[4] text-black"
+                    className="h-5 w-5 flex-shrink-0 stroke-[4] text-foreground"
                     aria-hidden="true"
                   />
                   {featureRowDescription(feature)}
@@ -201,8 +201,8 @@ const PricingTier: React.FC<ExtendedPricingTierProps> = ({
               {/* <VersionInfo dynamicVersions={dynamicVersions} /> */}
 
               {downloadLink !== undefined && (
-                <p className="text-gray-400">
-                  Thanks for trying out PearAI! Your download should have
+                <p className="text-ink-tertiary">
+                  Thanks for trying out Cortex! Your download should have
                   started, if it hasn&apos;t, click{" "}
                   <a
                     className="cursor-pointer text-primary-700 transition-colors hover:text-primary-800"
@@ -215,7 +215,7 @@ const PricingTier: React.FC<ExtendedPricingTierProps> = ({
               )}
               <div className="flex w-full max-w-md gap-2">
                 <Button
-                  className="flex-1 bg-black font-semibold hover:bg-black/80"
+                  className="flex-1 bg-foreground font-semibold text-background hover:bg-ink-soft"
                   onClick={() => {
                     if (detectedOS) {
                       handleDownload(detectedOS);
@@ -240,8 +240,8 @@ const PricingTier: React.FC<ExtendedPricingTierProps> = ({
 
                 <DropdownMenu modal={false}>
                   <DropdownMenuTrigger asChild>
-                    <Button className="bg-[#E8E8E8] px-2 hover:bg-[#E8E8E8]/80">
-                      <EllipsisVerticalIcon className="h-6 w-6 text-black" />
+                    <Button className="bg-surface-muted px-2 hover:bg-surface-strong">
+                      <EllipsisVerticalIcon className="h-6 w-6 text-foreground" />
                     </Button>
                   </DropdownMenuTrigger>
                   <DropdownMenuContent
@@ -250,25 +250,25 @@ const PricingTier: React.FC<ExtendedPricingTierProps> = ({
                     className="w-fit border border-border/50 bg-background p-1"
                   >
                     <DropdownMenuItem
-                      className="flex w-full items-center gap-2 rounded px-2 py-1.5 font-medium focus:bg-secondary-300/10"
+                      className="flex w-full items-center gap-2 rounded px-2 py-1.5 font-medium focus:bg-surface-hover"
                       onSelect={() => handleDownload("windows")}
                     >
                       Windows
                     </DropdownMenuItem>
                     <DropdownMenuItem
-                      className="flex w-full items-center gap-2 rounded px-2 py-1.5 font-medium focus:bg-secondary-300/10"
+                      className="flex w-full items-center gap-2 rounded px-2 py-1.5 font-medium focus:bg-surface-hover"
                       onSelect={() => handleDownload("darwin-arm64")}
                     >
                       MacOS (Silicon)
                     </DropdownMenuItem>
                     <DropdownMenuItem
-                      className="flex w-full items-center gap-2 rounded px-2 py-1.5 font-medium focus:bg-secondary-300/10"
+                      className="flex w-full items-center gap-2 rounded px-2 py-1.5 font-medium focus:bg-surface-hover"
                       onSelect={() => handleDownload("intel-x64")}
                     >
                       MacOS (Intel)
                     </DropdownMenuItem>
                     <DropdownMenuItem
-                      className="flex w-full items-center gap-2 rounded px-2 py-1.5 font-medium focus:bg-secondary-300/10"
+                      className="flex w-full items-center gap-2 rounded px-2 py-1.5 font-medium focus:bg-surface-hover"
                       onSelect={() =>
                         (window.location.href =
                           "/blog/download-pearai-on-linux")
@@ -284,12 +284,12 @@ const PricingTier: React.FC<ExtendedPricingTierProps> = ({
           {!isFree && (
             <>
               {disabled ? (
-                <Button className="w-full bg-[#E8E8E8] px-6 py-3 font-semibold text-black hover:bg-[#E8E8E8] hover:shadow-none">
+                <Button className="w-full bg-surface-muted px-6 py-3 font-semibold text-foreground hover:bg-surface-muted hover:shadow-none">
                   Contact Us
                 </Button>
               ) : (
                 <Button
-                  className="relative z-10 w-full bg-black font-semibold text-white-50 hover:bg-black"
+                  className="relative z-10 w-full bg-foreground font-semibold text-background hover:bg-ink-soft"
                   onClick={() => priceId && handleCheckout(priceId)}
                   disabled={isSubmitting}
                   aria-busy={isSubmitting}
@@ -319,7 +319,7 @@ const PricingPage: React.FC<PricingPageProps> = ({ user }) => {
           <div className="flex flex-col items-center lg:space-y-10">
             <div className="flex w-full flex-col items-start justify-between space-y-4 lg:flex-row lg:items-center lg:space-y-0">
               <div>
-                <p className="text-sm text-[#666666]">PRICING</p>
+                <p className="text-sm text-ink-secondary">PRICING</p>
                 <h1
                   id="pricing-heading"
                   className="text-[44px] font-medium tracking-tight"
@@ -327,7 +327,7 @@ const PricingPage: React.FC<PricingPageProps> = ({ user }) => {
                   Make your next project today.
                 </h1>
               </div>
-              <div className="flex flex-col space-y-[2px] rounded-lg bg-[#B3F353] bg-opacity-80 p-3 text-[#16760C]">
+              <div className="flex flex-col space-y-[2px] rounded-lg bg-brand-soft p-3 text-brand">
                 <span className="text-xs font-medium">
                   Be the early bird and get a discount{" "}
                   <span className="font-bold">forever.</span>
@@ -338,7 +338,7 @@ const PricingPage: React.FC<PricingPageProps> = ({ user }) => {
               </div>
             </div>
 
-            <div className="my-[30px] block h-3 w-full bg-[#F4F4F4] lg:hidden"></div>
+            <div className="my-[30px] block h-3 w-full bg-surface lg:hidden"></div>
 
             {!isLoading &&
               PRICING_TIERS.standard &&
@@ -368,7 +368,7 @@ const PricingPage: React.FC<PricingPageProps> = ({ user }) => {
         </div>
       </section>
 
-      <div className="my-[30px] block h-3 w-full bg-[#F4F4F4] lg:hidden"></div>
+      <div className="my-[30px] block h-3 w-full bg-surface lg:hidden"></div>
 
       <CTA />
       <Footer />
@@ -394,7 +394,7 @@ export const PearCreditsTooltip = ({ type }: { type: string }) => {
           <p className="max-w-[250px]">
             Current built-in models for this plan include (but not limited to)
             <ul className="list-disc pl-4">
-              <li>PearAI Model</li>
+              <li>Cortex Model</li>
               <li>Claude 3.7 Sonnet</li>
               <li>Claude 3.5 Sonnet</li>
               <li>GPT4o</li>
@@ -405,7 +405,7 @@ export const PearCreditsTooltip = ({ type }: { type: string }) => {
               <li>Claude 3.5 Haiku (unlimited)</li>
             </ul>
             <br />
-            Your PearAI Credits usage depends on the price of the underlying
+            Your Cortex Credits usage depends on the price of the underlying
             LLM, and your prompt&apos;s input and output sizes.
           </p>
         </TooltipContent>
@@ -458,7 +458,7 @@ export const ServerAccessTooltip = () => {
         <TooltipContent sideOffset={5}>
           <p className="max-w-[250px]">
             No need to configure and manage different API&apos;s and tools,
-            PearAI will work out of the box.
+            Cortex will work out of the box.
           </p>
         </TooltipContent>
       </Tooltip>

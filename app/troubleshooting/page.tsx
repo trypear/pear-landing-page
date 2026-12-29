@@ -4,30 +4,27 @@ const TroubleshootingPage: React.FC = () => {
   return (
     <section className="mx-auto mt-36 flex w-full flex-col items-center px-4">
       <div className="mb-16 text-center">
-        <h2
+        <h1
           className="mb-4 whitespace-pre-line text-3xl font-bold text-primary-700"
           data-aos="fade-up"
         >
           Troubleshooting
-        </h2>
+        </h1>
         <p
-          className="whitespace-pre-line text-base text-gray-600"
+          className="whitespace-pre-line text-base text-muted-foreground"
           data-aos="fade-up"
         >
-          If you are experiencing issues, please join our Discord server for
-          support.
+          If you are experiencing issues, write to us and include your operating
+          system, the Cortex version and a short description of the problem.
           <br />
-          Once in the server, you can message us for assistance and we&apos;ll
-          help you immediately!
+          We answer as quickly as we can.
         </p>
         <div className="mt-8">
           <a
-            href="https://discord.gg/7QMraJUsQt"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="text-white inline-block rounded bg-primary-600 px-6 py-3 font-normal shadow-md hover:bg-primary-700 focus:outline-none focus:ring-2 focus:ring-primary-600 focus:ring-opacity-50"
+            href="mailto:Coumbassaabdoulaye98@gmail.com"
+            className="inline-block rounded bg-brand-solid px-6 py-3 font-normal text-brand-fg shadow-md hover:bg-brand-solid-hover focus:outline-none focus:ring-2 focus:ring-brand focus:ring-opacity-50"
           >
-            Join PearAI Discord
+            Email Cortex support
           </a>
         </div>
       </div>

@@ -79,6 +79,11 @@ export default function SignUp() {
         "Account created successfully. Please check your email to verify your account.",
       );
       form.reset();
+      if (result?.needsConfirmation === false) {
+        router.push("/dashboard");
+      } else {
+        router.push(`/verification?email=${encodeURIComponent(data.email)}`);
+      }
     } catch (error) {
       toast.error("An unexpected error occurred. Please try again.");
     } finally {
@@ -117,7 +122,7 @@ export default function SignUp() {
                 variant="authgroup"
                 className="relative flex w-full items-center rounded-md px-0"
               >
-                <GoogleLogoColored className="text-white mx-1 h-4 w-4 shrink-0" />
+                <GoogleLogoColored className="mx-1 h-4 w-4 shrink-0 text-primary-foreground" />
                 <span>Sign up with Google</span>
               </Button>
             </form>
@@ -135,7 +140,7 @@ export default function SignUp() {
                     variant="authgroup"
                     className="relative flex w-full items-center rounded-md px-0"
                   >
-                    <GitHubLogo className="mx-1 h-4 w-4 shrink-0 text-gray-700" />
+                    <GitHubLogo className="mx-1 h-4 w-4 shrink-0 text-ink-secondary" />
                     <span>Sign up with Github</span>
                   </Button>
                 </div>
@@ -143,12 +148,14 @@ export default function SignUp() {
             </form>
             <div className="my-6 flex items-center">
               <div
-                className="mr-3 grow border-t border-dotted border-gray-400"
+                className="mr-3 grow border-t border-dotted border-border"
                 aria-hidden="true"
               />
-              <div className="text-gray-400">Or, register with your email</div>
+              <div className="text-ink-tertiary">
+                Or, register with your email
+              </div>
               <div
-                className="ml-3 grow border-t border-dotted border-gray-400"
+                className="ml-3 grow border-t border-dotted border-border"
                 aria-hidden="true"
               />
             </div>
@@ -219,7 +226,7 @@ export default function SignUp() {
                     checked={isPasswordVisible}
                     onCheckedChange={togglePasswordVisibility}
                   />
-                  <span className="ml-2 cursor-pointer text-gray-600">
+                  <span className="ml-2 cursor-pointer text-muted-foreground">
                     Show Password
                   </span>
                 </Label>
@@ -254,10 +261,10 @@ export default function SignUp() {
                   />
                 </div>
 
-                <div className="text-center text-sm text-gray-600">
+                <div className="text-center text-sm text-muted-foreground">
                   <Link
                     href="/privacy"
-                    className="underline transition duration-150 ease-in-out hover:text-gray-700 hover:no-underline"
+                    className="underline transition duration-150 ease-in-out hover:text-ink-secondary hover:no-underline"
                   >
                     Privacy Policy
                   </Link>
@@ -277,11 +284,11 @@ export default function SignUp() {
               </form>
             </Form>
 
-            <div className="mt-6 text-center text-gray-600">
+            <div className="mt-6 text-center text-muted-foreground">
               Already have an account?{" "}
               <Link
                 href="/signin"
-                className="text-gray-800 underline transition duration-150 ease-in-out hover:text-primary-800"
+                className="text-ink-soft underline transition duration-150 ease-in-out hover:text-primary-800"
               >
                 Sign in
               </Link>

@@ -63,7 +63,7 @@ export default function MobileMenu({
         <Button
           variant="ghost"
           size="icon"
-          className="rounded-md hover:bg-secondary-300/10"
+          className="hover:bg-secondary-300/10 rounded-md"
           aria-label="Open menu"
         >
           <Menu className="h-6 w-6" />
@@ -75,7 +75,7 @@ export default function MobileMenu({
       >
         <div>
           <SheetHeader className="mb-4">
-            <SheetTitle className="text-center">PearAI Menu</SheetTitle>
+            <SheetTitle className="text-center">Cortex Menu</SheetTitle>
           </SheetHeader>
           <nav aria-label="Mobile menu">
             <ul className="space-y-1">
@@ -134,7 +134,7 @@ export default function MobileMenu({
                         className="mt-4 w-full justify-start"
                       >
                         <SquareArrowRight className="mr-2 h-4 w-4" />
-                        Try PearAI
+                        Try Cortex
                       </Button>
                     </Link>
                   </>
@@ -155,7 +155,7 @@ export default function MobileMenu({
                         About
                       </MobileNavItem>
                       <MobileNavItem
-                        href="https://github.com/trypear/pearai-master"
+                        href="https://github.com/Frankenstein-Labs/cortex-code"
                         onClick={() => setIsOpen(false)}
                       >
                         Github

@@ -17,10 +17,10 @@ const faqData: FAQItem[] = [
     question: "What You'll Receive",
     answer: (
       <ul className="list-disc space-y-1 pl-6 text-left">
-        <li>Free base PearAI subscription for an entire month</li>
+        <li>Free base Cortex subscription for an entire month</li>
         <li>Official contributor status to add to your LinkedIn and resume</li>
         <li>
-          Distinguished Discord role with regular shoutouts in the PearAI
+          Distinguished Discord role with regular shoutouts in the Cortex
           community
         </li>
       </ul>
@@ -38,7 +38,7 @@ const faqData: FAQItem[] = [
               Solving needed tickets listed in our Sprint board{" "}
               <a
                 className="text-primary-700 underline"
-                href="https://github.com/orgs/trypear/projects"
+                href="https://github.com/Frankenstein-Labs/cortex-code/issues"
                 target="_blank"
                 rel="noopener"
               >
@@ -69,7 +69,7 @@ const faqData: FAQItem[] = [
               bounty amount. View bounty-based tickets{" "}
               <a
                 className="text-primary-700 underline"
-                href="https://github.com/orgs/trypear/projects/14"
+                href="https://github.com/Frankenstein-Labs/cortex-code/issues"
                 target="_blank"
                 rel="noopener"
               >
@@ -94,7 +94,7 @@ const faqData: FAQItem[] = [
         </li>
         <li>
           <span className="font-medium">Free benefits &amp; Bounties:</span>{" "}
-          Enjoy a free PearAI base subscription. Potentially earn monetary
+          Enjoy a free Cortex base subscription. Potentially earn monetary
           bounties.
         </li>
         <li>
@@ -115,7 +115,7 @@ const faqData: FAQItem[] = [
           Visit our GitHub repository{" "}
           <a
             className="text-primary-700 underline"
-            href="https://github.com/trypear/pearai-master"
+            href="https://github.com/Frankenstein-Labs/cortex-code"
             target="_blank"
             rel="noopener"
           >
@@ -168,14 +168,14 @@ const OSSContribution: React.FC = () => {
       <div className="w-full px-6">
         <section className="mx-auto mb-[68px] mt-[122px] flex max-w-[1049px] flex-col">
           <div className="mb-16 flex flex-col gap-5">
-            <h2 className="text-[44px] font-semibold text-black">
-              Join the PearAI OSS Contributor Program!
-            </h2>
-            <p className="text-xl text-[#666666]">
-              PearAI is proudly open source, driven by an amazing community
+            <h1 className="text-[44px] font-semibold text-foreground">
+              Join the Cortex OSS Contributor Program!
+            </h1>
+            <p className="text-xl text-ink-secondary">
+              Cortex is proudly open source, driven by an amazing community
               working together to help anyone build software. Whether
               you&apos;re a student looking to enhance your resume, a coding
-              enthusiast, or a PearAI user hoping to improve the product, we
+              enthusiast, or a Cortex user hoping to improve the product, we
               welcome and value your contributions!
             </p>
           </div>
@@ -183,7 +183,7 @@ const OSSContribution: React.FC = () => {
           <Accordion
             type="single"
             collapsible
-            className="mb-16 w-full rounded-xl border-[1.5px] border-[#e6e6e6] bg-[#F4F4F4]"
+            className="mb-16 w-full rounded-xl border-[1.5px] border-border bg-surface"
             value={openItem}
             onValueChange={setOpenItem}
           >
@@ -192,12 +192,12 @@ const OSSContribution: React.FC = () => {
                 key={item.id}
                 value={item.id}
                 id={item.id}
-                className={`border-b-[#e6e6e6] p-7 ${index === faqData.length - 1 ? "border-none" : "border-b-[1.5px]"}`}
+                className={`border-b-border p-7 ${index === faqData.length - 1 ? "border-none" : "border-b-[1.5px]"}`}
               >
                 <AccordionTrigger className="p-0 text-left text-2xl font-medium hover:no-underline">
                   {item.question}
                 </AccordionTrigger>
-                <AccordionContent className="whitespace-pre-line p-0 pt-3 text-xl text-[#666666]">
+                <AccordionContent className="whitespace-pre-line p-0 pt-3 text-xl text-ink-secondary">
                   {item.answer}
                 </AccordionContent>
               </AccordionItem>
@@ -205,10 +205,10 @@ const OSSContribution: React.FC = () => {
           </Accordion>
 
           <div className="mx-auto">
-            <h3 className="mb-4 flex justify-center text-4xl text-black">
+            <h3 className="mb-4 flex justify-center text-4xl text-foreground">
               We Can&apos;t Do This Without You 🍐
             </h3>
-            <p className="mx-auto w-full max-w-2xl text-center text-[#666666]">
+            <p className="mx-auto w-full max-w-2xl text-center text-ink-secondary">
               Your contributions directly help build better tools for everyone
               who wants to create software. Join us in making software
               development accessible to all!

@@ -19,7 +19,7 @@ const faqData: FAQItem[] = [
     question: "What's In It For You?",
     answer: (
       <ul className="list-disc space-y-1 pl-4 text-left">
-        <li>Free base PearAI subscription for the entire month</li>
+        <li>Free base Cortex subscription for the entire month</li>
         <li>Exclusive early access to experimental features and updates</li>
         <li>
           Direct influence on product development—your feedback shapes what we
@@ -28,7 +28,7 @@ const faqData: FAQItem[] = [
         <li>
           Be part of the inner circle that&apos;s helping create the next
           generation of AI tools. You&apos;ll get a special Discord role as well
-          on the PearAI server.
+          on the Cortex server.
         </li>
       </ul>
     ),
@@ -94,22 +94,22 @@ const BetaTester: React.FC = () => {
       <div className="w-full px-6">
         <section className="mx-auto mb-[68px] mt-[122px] flex max-w-[1049px] flex-col">
           <div className="mb-16 flex flex-col gap-5">
-            <h2 className="text-[44px] font-semibold text-black">
-              Join the PearAI Beta Tester Program!
-            </h2>
-            <p className="text-xl text-[#666666]">
-              At PearAI, our mission is to allow anyone to turn their ideas into
+            <h1 className="text-[44px] font-semibold text-foreground">
+              Join the Cortex Beta Tester Program!
+            </h1>
+            <p className="text-xl text-ink-secondary">
+              At Cortex, our mission is to allow anyone to turn their ideas into
               creation. We&apos;re constantly adding new features and updates to
               get closer to our goal. To make sure public releases are bug-free,
-              we regularly release early versions of PearAI with experimental
-              features to those in the PearAI Beta Tester Program!
+              we regularly release early versions of Cortex with experimental
+              features to those in the Cortex Beta Tester Program!
             </p>
           </div>
 
           <Accordion
             type="single"
             collapsible
-            className="mb-16 w-full rounded-xl border-[1.5px] border-[#e6e6e6] bg-[#F4F4F4]"
+            className="mb-16 w-full rounded-xl border-[1.5px] border-border bg-surface"
             value={openItem}
             onValueChange={setOpenItem}
           >
@@ -118,12 +118,12 @@ const BetaTester: React.FC = () => {
                 key={item.id}
                 value={item.id}
                 id={item.id}
-                className={`border-b-[#e6e6e6] p-7 ${index === faqData.length - 1 ? "border-none" : "border-b-[1.5px]"}`}
+                className={`border-b-border p-7 ${index === faqData.length - 1 ? "border-none" : "border-b-[1.5px]"}`}
               >
                 <AccordionTrigger className="p-0 text-left text-2xl font-medium hover:no-underline">
                   {item.question}
                 </AccordionTrigger>
-                <AccordionContent className="whitespace-pre-line p-0 pt-3 text-xl text-[#666666]">
+                <AccordionContent className="whitespace-pre-line p-0 pt-3 text-xl text-ink-secondary">
                   {item.answer}
                 </AccordionContent>
               </AccordionItem>

@@ -21,7 +21,7 @@ const NavLink: React.FC<NavLinkProps> = ({
   return (
     <Link
       href={href}
-      className={`text-nowrap align-middle text-gray-800 transition duration-150 ease-in-out hover:text-primary-800 ${
+      className={`text-nowrap align-middle text-ink-soft transition duration-150 ease-in-out hover:text-primary-800 ${
         isActive ? "text-primary-800" : ""
       }`}
       {...(isExternal && {
@@ -40,14 +40,10 @@ const Navigation: React.FC = () => {
     { label: "About", path: "/about", isExternal: false },
     {
       label: "GitHub",
-      path: "https://github.com/trypear/pearai-master",
+      path: "https://github.com/Frankenstein-Labs/cortex-code",
       isExternal: true,
     },
-    {
-      label: "Discord",
-      path: "https://discord.gg/AKy5FmqCkF",
-      isExternal: true,
-    },
+
     {
       label: "Download",
       path: "/pricing",

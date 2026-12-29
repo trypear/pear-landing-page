@@ -3,8 +3,10 @@ import { constructMetadata } from "@/lib/utils";
 import { Metadata } from "next/types";
 
 export const metadata: Metadata = constructMetadata({
-  title: "About",
-  description: "About PearAI",
+  title: "About Cortex – Frankenstein-Labs",
+  description:
+    "Cortex is built by Frankenstein-Labs: an open source AI code editor, the people behind it and the ideas that guide the product.",
+  absoluteTitle: true,
   canonical: "/about",
 });
 

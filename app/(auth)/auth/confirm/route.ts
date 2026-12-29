@@ -39,6 +39,7 @@ export async function GET(request: NextRequest) {
 
   // If verification fails or parameters are missing, redirect to an error or sign-in page
   // Consider handling redirectUrl even in error scenarios if applicable
-  redirectTo.pathname = "/signin?message=cannot-verify-otp";
+  redirectTo.pathname = "/signin";
+  redirectTo.search = "?message=cannot-verify-otp";
   return NextResponse.redirect(redirectTo);
 }

@@ -6,6 +6,7 @@ import { Metadata } from "next/types";
 
 export const metadata: Metadata = constructMetadata({
   title: "Dashboard",
+  noindex: true,
   description: "Manage your account, billing, and team preferences.",
   canonical: "/dashboard",
 });

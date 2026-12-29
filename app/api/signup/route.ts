@@ -1,30 +1,40 @@
 import { NextResponse } from "next/server";
+import { createClient } from "@/utils/supabase/server";
+import { getURL } from "@/lib/utils";
 
+// Accounts live in Supabase Auth; the profiles trigger in
+// supabase/migrations reads full_name from raw_user_meta_data.
 export async function POST(request: Request) {
   try {
-    const data = await request.json();
-    const response = await fetch(`${process.env.PEARAI_SERVER_URL}/signup`, {
-      method: "POST",
-      headers: {
-        "Content-Type": "application/json",
-        "X-Frontend-Key": process.env.X_FRONTEND_KEY!,
-      },
-      body: JSON.stringify(data),
-    });
-    if (!response.ok) {
-      const error = await response.json();
+    const { email, password, user_metadata, captchaToken } =
+      await request.json();
+
+    if (!email || !password) {
       return NextResponse.json(
-        {
-          error:
-            error.detail ||
-            "Failed to sign up, please contact us on Discord for assistance",
-        },
-        { status: response.status },
+        { error: "Email and password are required" },
+        { status: 400 },
       );
     }
 
-    const result = await response.json();
-    return NextResponse.json(result);
+    const supabase = createClient();
+    const { data, error } = await supabase.auth.signUp({
+      email,
+      password,
+      options: {
+        data: user_metadata ?? {},
+        captchaToken,
+        emailRedirectTo: `${getURL()}/auth/callback?next=/dashboard`,
+      },
+    });
+
+    if (error) {
+      return NextResponse.json({ error: error.message }, { status: 400 });
+    }
+
+    return NextResponse.json({
+      needsConfirmation: !data.session,
+      email: data.user?.email,
+    });
   } catch (error) {
     return NextResponse.json(
       { error: (error as Error).message },

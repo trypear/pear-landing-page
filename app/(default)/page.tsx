@@ -1,23 +1,21 @@
-import Features from "@/components/Features";
-import VideoSection from "@/components/features/VideoSection";
-import Hero from "@/components/hero";
-import OpenSource from "@/components/opensource";
-import Showcase from "@/components/showcase";
+import LandingPage from "@/components/landing-page";
+import { SoftwareApplicationJsonLd } from "@/components/structured-data";
 import { constructMetadata } from "@/lib/utils";
-import { Metadata } from "next/types";
+import type { Metadata } from "next";
 
 export const metadata: Metadata = constructMetadata({
+  title: "Cortex – AI Coding Platform | Frankenstein-Labs",
+  description:
+    "Cortex is an AI coding platform by Frankenstein-Labs: an open source code editor that keeps the task, the code and the decisions connected.",
   canonical: "/",
+  absoluteTitle: true,
 });
 
 export default function Home() {
   return (
     <>
-      <Hero />
-      <VideoSection />
-      <Features />
-      {/* <OpenSource /> */}
-      <Showcase />
+      <LandingPage />
+      <SoftwareApplicationJsonLd />
     </>
   );
 }

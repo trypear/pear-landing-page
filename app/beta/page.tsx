@@ -4,8 +4,9 @@ import { Metadata } from "next/types";
 import { createClient } from "@/utils/supabase/server";
 
 export const metadata: Metadata = constructMetadata({
-  title: "Beta Download",
-  description: "Download the beta version of PearAI.",
+  title: "Download the Cortex beta",
+  description:
+    "Download the Cortex beta for Windows, macOS and Linux and try upcoming AI features before their stable release.",
   canonical: "/beta",
 });
 

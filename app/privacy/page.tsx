@@ -5,7 +5,8 @@ import { Metadata } from "next/types";
 
 export const metadata: Metadata = constructMetadata({
   title: "Privacy Policy",
-  description: "The privacy policy for PearAI.",
+  description:
+    "How Cortex and Frankenstein-Labs collect, use and protect personal data on this website, and the choices you have.",
   canonical: "/privacy",
 });
 

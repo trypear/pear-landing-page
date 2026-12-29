@@ -1,42 +1,22 @@
 import { footerSections, socialMediaLinks } from "@/utils/constants";
 import Link from "next/link";
-import PearWhiteLogo from "./ui/PearWhiteLogo.svg";
-import { Button } from "./ui/button";
+import ThemeSwitcher from "./theme-switcher";
 
 export default function Footer() {
   return (
-    <footer className="w-full bg-[#1F1F1F] px-6 py-[60px]">
-      <div className="mx-auto max-w-3xl lg:max-w-[1049px]">
-        <div className="grid grid-cols-2 gap-x-5 gap-y-9 sm:grid-cols-5 sm:gap-6">
-          {/* Logo and tagline */}
-          <div className="col-span-full xl:col-span-2">
-            <Link className="inline-block dark:invert" href="/">
-              <PearWhiteLogo />
-            </Link>
-            <p className="mb-2 text-[#808080]">Make What Excites.</p>
-            <p className="mb-4 text-[#808080] sm:mb-2">
-              * For more information about how integrations are built into
-              PearAI, see{" "}
-              <span className="cursor-pointer text-white-50 underline hover:text-white-50/80">
-                here.
-              </span>
-            </p>
-            <Button className="bg-white-50 px-6 py-3 text-sm font-semibold text-black hover:bg-white-50/80 sm:text-base">
-              <Link href="/pricing">Download</Link>
-            </Button>
-          </div>
-
-          {/* Sections with links */}
-          {footerSections.map(({ title, links }, idx) => (
-            <div key={idx}>
-              <h5 className="font-semibold text-white-50">{title}</h5>
-              <ul className="mt-5 space-y-3 text-[#808080]">
-                {links.map(({ text, href, target = "_self" }, idx) => (
-                  <li key={idx}>
+    <footer className="cx-footer">
+      <div className="cx-container">
+        <div className="cx-footer__grid">
+          {footerSections.map(({ title, links }) => (
+            <div key={title}>
+              <h5 className="cx-footer__heading">{title}</h5>
+              <ul className="cx-footer__list">
+                {links.map(({ text, href, target = "_self" }) => (
+                  <li key={`${title}-${text}`}>
                     <Link
                       href={href}
                       target={target}
-                      className="hover:text-white-50/80"
+                      className="cx-footer__link"
                     >
                       {text}
                     </Link>
@@ -45,31 +25,81 @@ export default function Footer() {
               </ul>
             </div>
           ))}
-        </div>
 
-        <div className="my-10 border-b border-[#2B2B2B]" />
-
-        <div className="flex flex-row-reverse items-center justify-between text-neutral-500">
-          {/* Social media links */}
-          <div className="-mr-[3px] flex items-center">
-            {socialMediaLinks.map(({ icon: Icon, link }) => (
-              <Button
-                key={link}
-                variant="ghost"
-                size="icon"
-                className="-mr-2 rounded-full hover:bg-transparent"
-              >
-                <Link href={link} target="_blank" rel="noopener noreferrer">
-                  <Icon className="h-5 w-5 text-[#808080] hover:text-white-50/80" />
-                </Link>
-              </Button>
-            ))}
+          <div>
+            <h5 className="cx-footer__heading">Open Source</h5>
+            <ul className="cx-footer__list">
+              <li>
+                <a
+                  href="https://github.com/Frankenstein-Labs/Cortex-"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="cx-footer__link"
+                >
+                  Cortex Website
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://github.com/Frankenstein-Labs/cortex-code"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="cx-footer__link"
+                >
+                  Cortex Editor
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://github.com/Frankenstein-Labs"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="cx-footer__link"
+                >
+                  Frankenstein-Labs
+                </a>
+              </li>
+            </ul>
           </div>
 
-          {/* Copyright */}
-          <span className="text-base text-[#808080]">
-            &copy; {new Date().getFullYear()} PearAI - All rights reserved.
-          </span>
+          <div>
+            <h5 className="cx-footer__heading">Connect</h5>
+            <ul className="cx-footer__list">
+              {socialMediaLinks.map(({ link }) => (
+                <li key={link}>
+                  <a
+                    href={link}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="cx-footer__link"
+                  >
+                    GitHub
+                  </a>
+                </li>
+              ))}
+              <li>
+                <Link href="/pricing" className="cx-footer__link">
+                  Download
+                </Link>
+              </li>
+              <li>
+                <Link href="/docs" className="cx-footer__link">
+                  Docs
+                </Link>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div className="cx-footer__bottom">
+          <div className="cx-footer__legal">
+            <span>&copy; {new Date().getFullYear()} Frankenstein-Labs</span>
+            <span aria-hidden="true">·</span>
+            <span>Cortex Open Source AI Code Editor</span>
+          </div>
+          <div className="cx-footer__controls">
+            <ThemeSwitcher />
+          </div>
         </div>
       </div>
     </footer>

@@ -5,12 +5,12 @@ export default function CreatorTroubleshooting() {
     <main className="min-h-screen">
       <div className="container mx-auto max-w-4xl px-6 pb-16 pt-32">
         <h1 className="mb-4 text-4xl font-bold">
-          PearAI Creator (Powered by{" "}
+          Cortex Creator (Powered by{" "}
           <a
             href="https://aider.chat/2024/06/02/main-swe-bench.html"
             target="_blank"
             rel="noopener noreferrer"
-            className="text-blue-500 hover:underline"
+            className="text-brand underline decoration-brand-border underline-offset-4 hover:text-brand-hover"
           >
             aider
           </a>
@@ -20,7 +20,7 @@ export default function CreatorTroubleshooting() {
         <div className="mb-8 text-lg text-muted-foreground">
           <p>
             If you&apos;re experiencing any issues with the setup or
-            installation of PearAI Creator, you&apos;ll find solutions to common
+            installation of Cortex Creator, you&apos;ll find solutions to common
             problems below. As this feature is currently in beta, we&apos;re
             continuously improving the experience and appreciate your patience
             during this period.
@@ -28,12 +28,12 @@ export default function CreatorTroubleshooting() {
         </div>
 
         {/* Git Repository Error */}
-        <div className="mb-8 rounded-xl bg-secondary-300/10 p-6">
+        <div className="mb-8 rounded-xl border border-border bg-surface p-6">
           <h2 className="mb-4 text-2xl font-semibold">
             Git Repository Required
           </h2>
           <p className="mb-4">
-            If you see the error: &quot;To use PearAI Creator, please open a git
+            If you see the error: &quot;To use Cortex Creator, please open a git
             repository or initialize current workspace directory as a git
             repository&quot;
           </p>
@@ -53,7 +53,7 @@ export default function CreatorTroubleshooting() {
         </div>
 
         {/* Manual Installation Instructions */}
-        <div className="mb-8 rounded-xl bg-secondary-300/10 p-6">
+        <div className="mb-8 rounded-xl border border-border bg-surface p-6">
           <h2 className="mb-4 text-2xl font-semibold">
             Manual Installation Instructions
           </h2>
@@ -63,7 +63,7 @@ export default function CreatorTroubleshooting() {
           </p>
 
           {/* MacOS Instructions */}
-          <div className="rounded-xl bg-secondary-300/10 p-6">
+          <div className="rounded-xl border border-border bg-surface p-6">
             <h3 className="mb-2 text-xl font-semibold">For macOS/Linux:</h3>
             <ol className="list-inside list-decimal">
               <li className="mb-4">
@@ -107,13 +107,13 @@ export default function CreatorTroubleshooting() {
                 </pre>
               </li>
               <li>
-                <strong>Finally, please restart PearAI</strong>
+                <strong>Finally, please restart Cortex</strong>
               </li>
             </ol>
           </div>
 
           {/* Windows Instructions */}
-          <div className="mt-4 rounded-xl bg-secondary-300/10 p-6">
+          <div className="mt-4 rounded-xl border border-border bg-surface p-6">
             <h3 className="mb-2 text-xl font-semibold">For Windows:</h3>
             <ol className="list-inside list-decimal">
               <li className="mb-2">
@@ -147,36 +147,34 @@ export default function CreatorTroubleshooting() {
                 </pre>
               </li>
               <li>
-                <strong>Finally, please close and reopen PearAI</strong>
+                <strong>Finally, please close and reopen Cortex</strong>
               </li>
             </ol>
           </div>
         </div>
 
-        <div className="rounded-xl bg-secondary-300/10 p-6">
+        <div className="rounded-xl border border-border bg-surface p-6">
           <p>
             If you followed the above instructions correctly and restarted
-            PearAI, then PearAI Creator should work!
+            Cortex, then Cortex Creator should work!
             <br />
-            If you&apos;re still experiencing issues, please contact PearAI
-            Support on{" "}
+            If you&apos;re still experiencing issues, please contact Cortex
+            Support at
             <a
-              className="text-blue-500 hover:underline"
-              href="https://discord.gg/avc2y2Kqsa"
-              target="_blank"
-              rel="noopener noreferrer"
+              className="text-brand underline decoration-brand-border underline-offset-4 hover:text-brand-hover"
+              href="mailto:Coumbassaabdoulaye98@gmail.com"
             >
-              Discord
+              Coumbassaabdoulaye98@gmail.com
             </a>
             .
           </p>
         </div>
 
-        <p className="mx-2 mt-8 text-center text-sm text-gray-500">
-          *View PearAI{" "}
+        <p className="mx-2 mt-8 text-center text-sm text-muted-foreground">
+          *View Cortex{" "}
           <Link
             href="/disclaimer"
-            className="text-primary-700 underline hover:text-primary-700/90"
+            className="text-brand underline decoration-brand-border underline-offset-4 hover:text-brand-hover"
           >
             Disclaimer page
           </Link>

@@ -51,7 +51,7 @@ export default function DownloadFeedbackForm({
             While You Wait, Mind Telling Us About Your Next Project?
           </DialogTitle>
           <DialogDescription>
-            We&apos;re excited to see what you&apos;ll make with PearAI. Share
+            We&apos;re excited to see what you&apos;ll make with Cortex. Share
             your vision with us and help us improve the product. And remember to
             make what excites!
           </DialogDescription>
@@ -65,7 +65,7 @@ export default function DownloadFeedbackForm({
             <select
               value={role}
               onChange={(e) => setRole(e.target.value)}
-              className="w-full rounded-md border border-gray-300 bg-transparent px-3 py-2 text-sm"
+              className="w-full rounded-md border border-border bg-transparent px-3 py-2 text-sm"
             >
               <option value="" disabled>
                 Select a role...
@@ -85,7 +85,7 @@ export default function DownloadFeedbackForm({
             <select
               value={experienceLevel}
               onChange={(e) => setExperienceLevel(e.target.value)}
-              className="w-full rounded-md border border-gray-300 bg-transparent px-3 py-2 text-sm"
+              className="w-full rounded-md border border-border bg-transparent px-3 py-2 text-sm"
             >
               <option value="" disabled>
                 Select experience level...
@@ -104,12 +104,12 @@ export default function DownloadFeedbackForm({
 
           <div className="space-y-2">
             <label className="text-sm font-medium">
-              Primary use case for PearAI?
+              Primary use case for Cortex?
             </label>
             <select
               value={primaryUse}
               onChange={(e) => setPrimaryUse(e.target.value)}
-              className="w-full rounded-md border border-gray-300 bg-transparent px-3 py-2 text-sm"
+              className="w-full rounded-md border border-border bg-transparent px-3 py-2 text-sm"
             >
               <option value="" disabled>
                 Select primary use...
@@ -124,13 +124,13 @@ export default function DownloadFeedbackForm({
 
           <div className="space-y-2">
             <label className="text-sm font-medium">
-              What are you planning to make with PearAI, and why are you making
+              What are you planning to make with Cortex, and why are you making
               it?
             </label>
             <textarea
               value={projectDescription}
               onChange={(e) => setProjectDescription(e.target.value)}
-              className="h-20 w-full rounded-md border border-gray-300 bg-transparent px-3 py-2 text-sm"
+              className="h-20 w-full rounded-md border border-border bg-transparent px-3 py-2 text-sm"
               placeholder="Tell us about the projects you're working on!"
             />
           </div>

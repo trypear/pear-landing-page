@@ -5,7 +5,8 @@ import { Metadata } from "next/types";
 
 export const metadata: Metadata = constructMetadata({
   title: "Terms of Service",
-  description: "The terms of service for PearAI.",
+  description:
+    "Terms of service for the Cortex website, products and services provided by Frankenstein-Labs.",
   canonical: "/terms-of-service",
 });
 

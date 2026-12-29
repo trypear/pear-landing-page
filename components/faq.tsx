@@ -15,12 +15,12 @@ import CTA from "./cta";
 const faqData: FAQItem[] = [
   {
     id: "name",
-    question: "Why is it called PearAI?!",
-    answer: <p>Pair programming... Pear Programming... PearAI! 🍐💡</p>,
+    question: "Why is it called Cortex?!",
+    answer: <p>Pair programming... Cortex Programming... Cortex! 🍐💡</p>,
   },
   {
     id: "privacy",
-    question: "Does PearAI store my code?!",
+    question: "Does Cortex store my code?!",
     answer: (
       <p>
         No. All codebase indexing occurs and remains strictly local on your
@@ -28,7 +28,7 @@ const faqData: FAQItem[] = [
         <Link
           target="_blank"
           className="underline underline-offset-4"
-          href="https://github.com/trypear/pearai-submodule/tree/main/core/indexing"
+          href="https://github.com/Frankenstein-Labs/cortex-code"
         >
           source
         </Link>
@@ -40,11 +40,11 @@ const faqData: FAQItem[] = [
   },
   {
     id: "contribute",
-    question: "How can I contribute to PearAI?!",
+    question: "How can I contribute to Cortex?!",
     answer: (
       <p>
         See the contributor&apos;s section:{" "}
-        <Link className="underline" target="_blank" href="/docs/contributors">
+        <Link className="underline" target="_blank" href="/docs#contributors">
           Contributing 101
         </Link>
         .
@@ -89,31 +89,28 @@ const FAQComponent: React.FC = () => {
         <section className="mx-auto mb-[68px] mt-[122px] flex max-w-[1049px] flex-col">
           <div className="mb-16 flex flex-col gap-10">
             <div className="flex flex-col gap-5">
-              <h2 className="text-[44px] font-semibold text-black">
+              <h1 className="text-[44px] font-semibold text-foreground">
                 Frequently Asked Questions
-              </h2>
-              <p className="text-xl text-[#666666]">
-                Can&apos;t find the answer you&apos;re looking for? Ask us
-                directly in our{" "}
-                <Link
+              </h1>
+              <p className="text-xl text-ink-secondary">
+                Can&apos;t find the answer you&apos;re looking for? Write to us
+                at
+                <a
+                  href="mailto:Coumbassaabdoulaye98@gmail.com"
                   className="underline"
-                  target="_blank"
-                  href="https://discord.gg/AKy5FmqCkF"
                 >
-                  Discord
-                </Link>{" "}
-                or through{" "}
-                <a href="mailto:pear@trypear.ai" className="underline">
-                  email
+                  Coumbassaabdoulaye98@gmail.com
                 </a>
                 .
               </p>
             </div>
 
             <div>
-              <h3 className="text-xl font-semibold text-black">Why PearAI?</h3>
-              <p className="text-xl text-[#666666]">
-                You just want to be able to make what you want, fast. PearAI
+              <h3 className="text-xl font-semibold text-foreground">
+                Why Cortex?
+              </h3>
+              <p className="text-xl text-ink-secondary">
+                You just want to be able to make what you want, fast. Cortex
                 gets you that.
               </p>
             </div>
@@ -122,7 +119,7 @@ const FAQComponent: React.FC = () => {
           <Accordion
             type="single"
             collapsible
-            className="w-full rounded-xl border-[1.5px] border-[#e6e6e6] bg-[#F4F4F4]"
+            className="w-full rounded-xl border-[1.5px] border-border bg-surface"
             value={openItem}
             onValueChange={setOpenItem}
           >
@@ -131,12 +128,12 @@ const FAQComponent: React.FC = () => {
                 key={item.id}
                 value={item.id}
                 id={item.id}
-                className={`border-b-[#e6e6e6] p-7 ${index === faqData.length - 1 ? "border-none" : "border-b-[1.5px]"}`}
+                className={`border-b-border p-7 ${index === faqData.length - 1 ? "border-none" : "border-b-[1.5px]"}`}
               >
                 <AccordionTrigger className="p-0 text-left text-2xl font-medium hover:no-underline">
                   {item.question}
                 </AccordionTrigger>
-                <AccordionContent className="whitespace-pre-line p-0 pt-3 text-xl text-[#666666]">
+                <AccordionContent className="whitespace-pre-line p-0 pt-3 text-xl text-ink-secondary">
                   {item.answer}
                 </AccordionContent>
               </AccordionItem>

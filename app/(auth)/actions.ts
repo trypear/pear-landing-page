@@ -86,7 +86,9 @@ export async function resetPassword(formData: FormData) {
   const captchaToken = formData.get("captchaToken") as string;
 
   const { error } = await supabase.auth.resetPasswordForEmail(email, {
-    redirectTo: `${getURL()}/update-password`,
+    // The recovery link must land on the code-exchange route first, otherwise
+    // the PKCE `code` is never exchanged and /update-password has no session.
+    redirectTo: `${getURL()}/auth/callback?next=/update-password`,
     captchaToken,
   });
 
@@ -129,7 +131,8 @@ export async function resendConfirmationEmail(email: string) {
     type: "signup",
     email: email,
     options: {
-      emailRedirectTo: `${getURL()}/dashboard`,
+      // Same as above: exchange the PKCE code before landing on the dashboard.
+      emailRedirectTo: `${getURL()}/auth/callback?next=/dashboard`,
     },
   });
 

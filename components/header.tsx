@@ -1,6 +1,6 @@
 import { ReactNode, forwardRef, ComponentPropsWithoutRef } from "react";
 import Link from "next/link";
-import PearDark from "./ui/PearDark.svg";
+import CortexLogo from "./ui/CortexLogo";
 import {
   NavigationMenu,
   NavigationMenuContent,
@@ -59,13 +59,13 @@ const ListItem = forwardRef<
         ref={ref}
         href={href}
         className={cn(
-          "block select-none space-y-1 rounded-md p-3 leading-none no-underline outline-none transition-colors hover:bg-secondary-300/10 hover:text-accent-foreground focus:bg-secondary-300/10 focus:text-accent-foreground",
+          "block select-none space-y-1 rounded-md p-3 leading-none no-underline outline-none transition-colors hover:bg-surface-hover hover:text-accent-foreground focus:bg-surface-hover focus:text-accent-foreground",
           className,
         )}
         {...props}
       >
         <div className="text-sm font-medium leading-none">{title}</div>
-        <p className="line-clamp-2 text-sm leading-snug text-gray-600/90 dark:text-gray-500">
+        <p className="line-clamp-2 text-sm leading-snug text-muted-foreground">
           {children}
         </p>
       </Link>
@@ -89,37 +89,37 @@ export default async function Header() {
   };
 
   return (
-    <header className="fixed left-0 right-0 top-0 z-50 border-b border-[#e6e6e6] bg-background bg-white-50 p-2 transition-all duration-300 ease-in-out">
+    <header className="fixed left-0 right-0 top-0 z-50 border-b border-border bg-background p-2 transition-all duration-300 ease-in-out">
       <nav
-        className="mx-auto flex max-w-[1070px] items-center justify-between px-2 transition-all duration-300 ease-in-out dark:border-gray-50"
+        className="mx-auto flex max-w-[1070px] items-center justify-between px-2 transition-all duration-300 ease-in-out dark:border-border"
         aria-label="Main navigation"
       >
         <div className="flex items-center">
           <Link
             href="/"
             className="flex flex-shrink-0 items-center"
-            aria-label="PearAI Home"
+            aria-label="Cortex Home"
           >
-            <PearDark />
-            <div className="ml-1 mt-[2px] text-xl font-semibold">PearAI</div>
+            <CortexLogo className="h-7 w-7" />
+            <div className="ml-1 mt-[2px] text-xl font-semibold">Cortex</div>
           </Link>
           <nav className="ml-4 hidden md:block" aria-label="Main menu">
             <NavigationMenu>
-              <NavigationMenuList className="text-[#666666] dark:text-gray-500">
+              <NavigationMenuList className="text-ink-secondary dark:text-muted-foreground">
                 <DropdownNavItem trigger="Resources">
                   <ul className="grid w-[400px] gap-3 bg-background p-4 md:w-[500px] md:grid-cols-2 lg:w-[600px]">
                     <ListItem href="/about" title="About">
-                      Learn more about PearAI
+                      Learn more about Cortex
                     </ListItem>
                     <ListItem href="/blog" title="Blog">
-                      Read insights on PearAI&apos;s development by our
+                      Read insights on Cortex&apos;s development by our
                       contributors
                     </ListItem>
                     <ListItem href="/faq" title="FAQ">
-                      Frequently asked questions about PearAI
+                      Frequently asked questions about Cortex
                     </ListItem>
                     <ListItem href="/changelog" title="Changelog">
-                      See what&apos;s new in PearAI
+                      See what&apos;s new in Cortex
                     </ListItem>
                     <ListItem href="/beta" title="Beta">
                       Download the latest beta version
@@ -132,20 +132,20 @@ export default async function Header() {
                       href="/programs/oss-contributor-benefit"
                       title="OSS Contributor Program"
                     >
-                      Contribute to PearAI and get rewards!
+                      Contribute to Cortex and get rewards!
                     </ListItem>
                     <ListItem
                       href="/programs/beta-tester"
                       title="Beta Tester Program"
                     >
-                      Join PearAI Beta Tester Program for free PearAI
+                      Join Cortex Beta Tester Program for free Cortex
                       subscription and more!
                     </ListItem>
                   </ul>
                 </DropdownNavItem>
                 <NavItem href="/pricing">Pricing</NavItem>
                 <NavItem
-                  href="https://github.com/trypear/pearai-master"
+                  href="https://github.com/Frankenstein-Labs/cortex-code"
                   target="_blank"
                 >
                   GitHub
