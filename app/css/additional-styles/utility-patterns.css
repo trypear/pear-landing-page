@@ -1,5 +1,5 @@
 /* Typography */
-. {
+.h1 {
   @apply text-4xl font-bold leading-tight tracking-tight; /* was extrabold, tracking-tighter */
 }
 
@@ -46,7 +46,7 @@
 .form-select,
 .form-checkbox,
 .form-radio {
-  @apply border border-gray-700 focus:border-gray-500;
+  @apply border border-input bg-surface-elevated text-foreground focus:border-brand;
 }
 
 .form-input,
@@ -66,7 +66,7 @@
 
 .form-input,
 .form-textarea {
-  @apply placeholder-gray-500;
+  @apply placeholder:text-muted-foreground;
 }
 
 .form-select {
@@ -75,17 +75,16 @@
 
 .form-checkbox,
 .form-radio {
-  @apply text-purple-600;
+  color: var(--cx-brand-solid);
 }
 
 /* can add more to this - currently made to serve signin/signup/reset-password pages */
 .form-input,
 .form-checkbox {
-  @apply focus:border-primary-400/20 focus:ring-primary-400/20 !important;
+  @apply focus:border-primary-700/40 focus:ring-primary-700/20 !important;
 }
 
 /* changed the checkbox color to theme green */
 .form-checkbox {
-  @apply text-gray-700 !important;
-  @apply bg-gray-500/10;
+  @apply bg-surface-hover text-foreground !important;
 }

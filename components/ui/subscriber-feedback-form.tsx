@@ -68,7 +68,7 @@ export function SubscriberFeedbackForm() {
 
   return (
     <div className="my-8">
-      <div className="mb-6 text-center text-gray-700">
+      <div className="mb-6 text-center text-ink-secondary">
         You can start using Cortex immediately! But if you have a second,
         we&apos;d love to learn more about how you plan to use Cortex! It&apos;d
         be very helpful - but totally optional!
@@ -120,7 +120,7 @@ export function SubscriberFeedbackForm() {
               <Button
                 type="submit"
                 size="lg"
-                className="w-full bg-primary-700 text-white-main hover:bg-primary-800 hover:shadow-sm"
+                className="w-full bg-brand-solid text-brand-fg hover:bg-brand-solid-hover hover:shadow-sm"
               >
                 Go to dashboard
               </Button>

@@ -63,7 +63,7 @@ export default function MobileMenu({
         <Button
           variant="ghost"
           size="icon"
-          className="rounded-md hover:bg-secondary-300/10"
+          className="hover:bg-secondary-300/10 rounded-md"
           aria-label="Open menu"
         >
           <Menu className="h-6 w-6" />

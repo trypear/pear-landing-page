@@ -89,10 +89,10 @@ const FAQComponent: React.FC = () => {
         <section className="mx-auto mb-[68px] mt-[122px] flex max-w-[1049px] flex-col">
           <div className="mb-16 flex flex-col gap-10">
             <div className="flex flex-col gap-5">
-              <h1 className="text-[44px] font-semibold text-black">
+              <h1 className="text-[44px] font-semibold text-foreground">
                 Frequently Asked Questions
               </h1>
-              <p className="text-xl text-[#666666]">
+              <p className="text-xl text-ink-secondary">
                 Can&apos;t find the answer you&apos;re looking for? Write to us
                 at
                 <a
@@ -106,8 +106,10 @@ const FAQComponent: React.FC = () => {
             </div>
 
             <div>
-              <h3 className="text-xl font-semibold text-black">Why Cortex?</h3>
-              <p className="text-xl text-[#666666]">
+              <h3 className="text-xl font-semibold text-foreground">
+                Why Cortex?
+              </h3>
+              <p className="text-xl text-ink-secondary">
                 You just want to be able to make what you want, fast. Cortex
                 gets you that.
               </p>
@@ -117,7 +119,7 @@ const FAQComponent: React.FC = () => {
           <Accordion
             type="single"
             collapsible
-            className="w-full rounded-xl border-[1.5px] border-[#e6e6e6] bg-[#F4F4F4]"
+            className="w-full rounded-xl border-[1.5px] border-border bg-surface"
             value={openItem}
             onValueChange={setOpenItem}
           >
@@ -126,12 +128,12 @@ const FAQComponent: React.FC = () => {
                 key={item.id}
                 value={item.id}
                 id={item.id}
-                className={`border-b-[#e6e6e6] p-7 ${index === faqData.length - 1 ? "border-none" : "border-b-[1.5px]"}`}
+                className={`border-b-border p-7 ${index === faqData.length - 1 ? "border-none" : "border-b-[1.5px]"}`}
               >
                 <AccordionTrigger className="p-0 text-left text-2xl font-medium hover:no-underline">
                   {item.question}
                 </AccordionTrigger>
-                <AccordionContent className="whitespace-pre-line p-0 pt-3 text-xl text-[#666666]">
+                <AccordionContent className="whitespace-pre-line p-0 pt-3 text-xl text-ink-secondary">
                   {item.answer}
                 </AccordionContent>
               </AccordionItem>

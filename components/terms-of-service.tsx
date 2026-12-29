@@ -8,16 +8,16 @@ export default function TermsOfServiceComponent() {
         {/* Hero content */}
         <div className="relative pb-10 pt-32 md:pb-16 md:pt-40">
           {/* Section header */}
-          <div className="mx-auto max-w-3xl text-left text-gray-800 md:pb-16">
+          <div className="mx-auto max-w-3xl text-left text-ink-soft md:pb-16">
             <h1
-              className="mb-28 text-6xl font-medium text-gray-900"
+              className="mb-28 text-6xl font-medium text-foreground"
               data-aos="fade-up"
             >
               Terms of Service
             </h1>
 
             <div className="space-y-4">
-              <div className="mb-8 text-gray-900">
+              <div className="mb-8 text-foreground">
                 <p>
                   <strong>Last updated Feb 13th, 2025</strong>
                 </p>
@@ -28,7 +28,7 @@ export default function TermsOfServiceComponent() {
                 (Cortex,” “we,” or “us”) and our website at&nbsp;
                 <Link
                   href="http://www.cortex.dev"
-                  className="font-medium text-gray-900 underline"
+                  className="font-medium text-foreground underline"
                 >
                   www.cortex.dev
                 </Link>
@@ -39,7 +39,7 @@ export default function TermsOfServiceComponent() {
                 Privacy Policy (available at:&nbsp;
                 <Link
                   href="https://cortex.dev/privacy"
-                  className="font-medium text-gray-900 underline"
+                  className="font-medium text-foreground underline"
                 >
                   https://cortex.dev/privacy
                 </Link>
@@ -48,13 +48,13 @@ export default function TermsOfServiceComponent() {
               </p>
 
               <p>
-                <strong className="text-gray-900">
+                <strong className="text-foreground">
                   PLEASE READ THE FOLLOWING TERMS CAREFULLY:
                 </strong>
               </p>
 
               <p>
-                <strong className="text-gray-900">
+                <strong className="text-foreground">
                   BY CLICKING “I ACCEPT,” SIGNING AN ORDER FORM THAT REFERENCES
                   THESE TERMS, OR BY DOWNLOADING, INSTALLING, OR OTHERWISE
                   ACCESSING OR USING THE SERVICE
@@ -76,7 +76,7 @@ export default function TermsOfServiceComponent() {
               </p>
 
               <p>
-                <strong className="text-gray-900">
+                <strong className="text-foreground">
                   NOTICE OF ARBITRATION AND CLASS ACTION WAIVER
                 </strong>
                 . Except for certain kinds of disputes described in Section 15,
@@ -89,7 +89,7 @@ export default function TermsOfServiceComponent() {
 
               <ol className="list-decimal space-y-4 pl-8">
                 <li>
-                  <strong className="text-gray-900">
+                  <strong className="text-foreground">
                     Cortex Service Overview
                   </strong>
                   . Our Cortex platform offers a suite of coding tools driven by
@@ -99,7 +99,7 @@ export default function TermsOfServiceComponent() {
                 </li>
 
                 <li>
-                  <strong className="text-gray-900">Eligibility</strong>. You
+                  <strong className="text-foreground">Eligibility</strong>. You
                   must be at least the age of majority in your jurisdiction
                   (e.g., 18 years old in the United States). By agreeing to
                   these Terms, you represent and warrant to us that: (a) you are
@@ -114,7 +114,7 @@ export default function TermsOfServiceComponent() {
                 </li>
 
                 <li>
-                  <strong className="text-gray-900">
+                  <strong className="text-foreground">
                     Accounts and Registration
                   </strong>
                   . To access most features of the Service, you must register
@@ -132,7 +132,7 @@ export default function TermsOfServiceComponent() {
                   notify us at&nbsp;
                   <Link
                     href={`mailto:${CONTACT_EMAIL}`}
-                    className="font-medium text-gray-900 underline"
+                    className="font-medium text-foreground underline"
                   >
                     {CONTACT_EMAIL}
                   </Link>
@@ -140,7 +140,7 @@ export default function TermsOfServiceComponent() {
                 </li>
 
                 <li className="space-y-4">
-                  <strong className="text-gray-900">
+                  <strong className="text-foreground">
                     General Payment Terms
                   </strong>
                   . Certain features of the Service may require you to pay fees.
@@ -154,16 +154,16 @@ export default function TermsOfServiceComponent() {
                   <ol className="list-decimal space-y-4 pl-8">
                     <li>
                       <p>
-                        <strong className="text-gray-900">Price</strong>. Cortex
-                        reserves the right to determine pricing for the Service.
-                        Cortex will make reasonable efforts to keep pricing
-                        information published on the Service up to date. We
-                        encourage you to check our pricing page periodically for
-                        current pricing information. Cortex may change the fees
-                        for any feature of the Service, including additional
-                        fees or charges, if Cortex gives you advance notice of
-                        changes before they apply through the Service user
-                        interface, a pop-up notice, email, or through other
+                        <strong className="text-foreground">Price</strong>.
+                        Cortex reserves the right to determine pricing for the
+                        Service. Cortex will make reasonable efforts to keep
+                        pricing information published on the Service up to date.
+                        We encourage you to check our pricing page periodically
+                        for current pricing information. Cortex may change the
+                        fees for any feature of the Service, including
+                        additional fees or charges, if Cortex gives you advance
+                        notice of changes before they apply through the Service
+                        user interface, a pop-up notice, email, or through other
                         reasonable means. Your continued use of the Service
                         after the price change becomes effective constitutes
                         your agreement to pay the changed amount. You will be
@@ -179,7 +179,7 @@ export default function TermsOfServiceComponent() {
 
                     <li>
                       <p>
-                        <strong className="text-gray-900">
+                        <strong className="text-foreground">
                           Payment Processing
                         </strong>
                         . Notwithstanding any amounts owed to Cortex hereunder,
@@ -187,26 +187,26 @@ export default function TermsOfServiceComponent() {
                         SERVICES. To facilitate payment for the Service via bank
                         account, credit card, or debit card, we use Stripe, Inc.
                         and its affiliates (“
-                        <strong className="text-gray-900">Stripe</strong>
+                        <strong className="text-foreground">Stripe</strong>
                         ”), a third-party payment processor. These payment
                         processing services are provided by Stripe and are
                         subject to&nbsp;the&nbsp;Stripe terms and conditions and
                         other policies available at{" "}
                         <Link
                           href="https://stripe.com/legal"
-                          className="font-medium text-gray-900 underline"
+                          className="font-medium text-foreground underline"
                         >
                           https://stripe.com/legal
                         </Link>{" "}
                         and Stripe&apos;s Global Privacy Policy available at:{" "}
                         <Link
                           href="https://stripe.com/privacy"
-                          className="font-medium text-gray-900 underline"
+                          className="font-medium text-foreground underline"
                         >
                           https://stripe.com/privacy
                         </Link>{" "}
                         (collectively, the &quot;
-                        <strong className="text-gray-900">
+                        <strong className="text-foreground">
                           Stripe Agreements
                         </strong>
                         &quot;). By agreeing to these Terms, users that use the
@@ -224,17 +224,17 @@ export default function TermsOfServiceComponent() {
 
                     <li>
                       <p>
-                        <strong className="text-gray-900">
+                        <strong className="text-foreground">
                           Subscription Service
                         </strong>
                         . The Service may include certain subscription-based
                         plans with automatically recurring payments for periodic
                         charges (&ldquo;
-                        <strong className="text-gray-900">
+                        <strong className="text-foreground">
                           Subscription Service
                         </strong>
                         &rdquo;). The &ldquo;
-                        <strong className="text-gray-900">
+                        <strong className="text-foreground">
                           Subscription Billing Date
                         </strong>
                         &rdquo; is the date when you purchase your first
@@ -242,14 +242,14 @@ export default function TermsOfServiceComponent() {
                         will begin on the Subscription Billing Date and continue
                         for the subscription period that you select on your
                         account (such period, the &ldquo;
-                        <strong className="text-gray-900">
+                        <strong className="text-foreground">
                           Initial Subscription Period
                         </strong>
                         &rdquo;), and will automatically renew for successive
                         periods of the same duration as the Initial Subscription
                         Period (the Initial Subscription Period and each such
                         renewal period, each a &ldquo;
-                        <strong className="text-gray-900">
+                        <strong className="text-foreground">
                           Subscription Period
                         </strong>
                         &rdquo;) unless you cancel the Subscription Service or
@@ -259,7 +259,7 @@ export default function TermsOfServiceComponent() {
                         basis and until cancellation of the Subscription
                         Service, all accrued sums on or before the payment due
                         date. For information on the &ldquo;
-                        <strong className="text-gray-900">
+                        <strong className="text-foreground">
                           Subscription Fee
                         </strong>
                         &rdquo;, please see our pricing page. Your account will
@@ -278,7 +278,7 @@ export default function TermsOfServiceComponent() {
                         at&nbsp;
                         <Link
                           href={`mailto:${CONTACT_EMAIL}`}
-                          className="font-medium text-gray-900 underline"
+                          className="font-medium text-foreground underline"
                         >
                           {CONTACT_EMAIL}
                         </Link>
@@ -299,7 +299,7 @@ export default function TermsOfServiceComponent() {
 
                     <li>
                       <p>
-                        <strong className="text-gray-900">
+                        <strong className="text-foreground">
                           Delinquent Accounts
                         </strong>
                         . Cortex may suspend or terminate access to the Service,
@@ -320,18 +320,22 @@ export default function TermsOfServiceComponent() {
 
                 <li className="space-y-4">
                   <p>
-                    <strong className="text-gray-900">
+                    <strong className="text-foreground">
                       Customer and Usage Data
                     </strong>
                   </p>
                   <ol className="list-decimal space-y-4 pl-8">
                     <li>
                       <p>
-                        <strong className="text-gray-900">Customer Data</strong>
+                        <strong className="text-foreground">
+                          Customer Data
+                        </strong>
                         . Any data, text, and any other works of authorship or
                         other works, including source code (collectively,
                         &ldquo;
-                        <strong className="text-gray-900">Customer Data</strong>
+                        <strong className="text-foreground">
+                          Customer Data
+                        </strong>
                         &rdquo;) that you submit, upload, or otherwise post to
                         or transmit (such actions, collectively,
                         &ldquo;Upload&rdquo;) to the Service are only used to
@@ -350,11 +354,11 @@ export default function TermsOfServiceComponent() {
 
                     <li>
                       <p>
-                        <strong className="text-gray-900">Usage Data</strong>.
+                        <strong className="text-foreground">Usage Data</strong>.
                         Cortex may collect, generate, and derive performance,
                         analytical, or usage data relating to your access to or
                         use of the Service (&ldquo;
-                        <strong className="text-gray-900">Usage Data</strong>
+                        <strong className="text-foreground">Usage Data</strong>
                         &rdquo;). Usage Data will not include any Customer Data.
                         Cortex will only use Usage Data to provide the Service
                         to you, to monitor the performance and stability of the
@@ -367,14 +371,14 @@ export default function TermsOfServiceComponent() {
                   </ol>
                 </li>
                 <li>
-                  <strong className="text-gray-900">
+                  <strong className="text-foreground">
                     Third-Party Software
                   </strong>
                   . The Service may include or incorporate third-party software
                   components that are generally available free of charge under
                   licenses granting recipients broad rights to copy, modify, and
                   distribute those components (&ldquo;
-                  <strong className="text-gray-900">
+                  <strong className="text-foreground">
                     Third-Party Components
                   </strong>
                   &rdquo;). Although the Service is provided to you subject to
@@ -387,7 +391,7 @@ export default function TermsOfServiceComponent() {
 
                 <li>
                   <p>
-                    <strong className="text-gray-900">
+                    <strong className="text-foreground">
                       Communications; Email
                     </strong>
                     . We may send you emails concerning our products and
@@ -399,7 +403,7 @@ export default function TermsOfServiceComponent() {
 
                 <li>
                   <p>
-                    <strong className="text-gray-900">
+                    <strong className="text-foreground">
                       Modification of Terms
                     </strong>
                     . We may, from time to time, change these Terms. Please
@@ -409,7 +413,7 @@ export default function TermsOfServiceComponent() {
                     version of these Terms at{" "}
                     <Link
                       href="https://cortex.dev/terms-of-service"
-                      className="font-medium text-gray-900 underline"
+                      className="font-medium text-foreground underline"
                     >
                       https://cortex.dev/terms-of-service
                     </Link>
@@ -423,7 +427,7 @@ export default function TermsOfServiceComponent() {
 
                 <li className="space-y-4">
                   <p>
-                    <strong className="text-gray-900">
+                    <strong className="text-foreground">
                       Term, Termination, and Modification of the Service
                     </strong>
                   </p>
@@ -431,7 +435,7 @@ export default function TermsOfServiceComponent() {
                   <ol className="list-decimal space-y-4 pl-8">
                     <li>
                       <p>
-                        <strong className="text-gray-900">Term</strong>. These
+                        <strong className="text-foreground">Term</strong>. These
                         Terms are effective beginning when you accept the Terms
                         or first download, install, access, or use the Service,
                         and ending on the earlier of: (i) the effective date of
@@ -444,8 +448,8 @@ export default function TermsOfServiceComponent() {
 
                     <li>
                       <p>
-                        <strong className="text-gray-900">Termination</strong>.
-                        If you violate any provision of these Terms, then your
+                        <strong className="text-foreground">Termination</strong>
+                        . If you violate any provision of these Terms, then your
                         authorization to access the Service and these Terms
                         automatically terminate. In addition, Cortex may, at its
                         sole discretion, terminate these Terms or your account
@@ -466,7 +470,7 @@ export default function TermsOfServiceComponent() {
 
                     <li>
                       <p>
-                        <strong className="text-gray-900">
+                        <strong className="text-foreground">
                           Effect of Termination
                         </strong>
                         . Upon termination of these Terms: (a) your license
@@ -494,7 +498,7 @@ export default function TermsOfServiceComponent() {
 
                     <li>
                       <p>
-                        <strong className="text-gray-900">
+                        <strong className="text-foreground">
                           Modification of the Service
                         </strong>
                         . Cortex reserves the right to modify or discontinue all
@@ -516,13 +520,13 @@ export default function TermsOfServiceComponent() {
 
                 <li>
                   <p>
-                    <strong className="text-gray-900">Indemnity</strong>. To the
-                    fullest extent permitted by law, you are responsible for
+                    <strong className="text-foreground">Indemnity</strong>. To
+                    the fullest extent permitted by law, you are responsible for
                     your use of the Service, and you will defend and indemnify
                     Cortex, its affiliates and their respective shareholders,
                     directors, managers, members, officers, employees,
                     consultants, and agents (together, the “
-                    <strong className="text-gray-900">Cortex Entities</strong>
+                    <strong className="text-foreground">Cortex Entities</strong>
                     ”) from and against every claim brought by a third party,
                     and any related liability, damage, loss, and expense,
                     including attorneys’ fees and costs, arising out of or
@@ -544,7 +548,7 @@ export default function TermsOfServiceComponent() {
 
                 <li className="space-y-4">
                   <p>
-                    <strong className="text-gray-700">
+                    <strong className="text-ink-secondary">
                       Disclaimers; No Warranties by Cortex
                     </strong>
                   </p>
@@ -604,7 +608,7 @@ export default function TermsOfServiceComponent() {
 
                 <li className="space-y-4">
                   <p>
-                    <strong className="text-gray-900">
+                    <strong className="text-foreground">
                       Limitation of Liability
                     </strong>
                   </p>
@@ -661,13 +665,13 @@ export default function TermsOfServiceComponent() {
 
                 <li className="space-y-4">
                   <p>
-                    <strong className="text-gray-900">
+                    <strong className="text-foreground">
                       Dispute Resolution By Binding Arbitration
                     </strong>
                   </p>
 
                   <p>
-                    <strong className="text-gray-900">
+                    <strong className="text-foreground">
                       PLEASE READ THIS SECTION CAREFULLY AS IT AFFECTS YOUR
                       RIGHTS.
                     </strong>
@@ -676,12 +680,12 @@ export default function TermsOfServiceComponent() {
                   <ol className="list-decimal space-y-4 pl-8">
                     <li>
                       <p>
-                        <strong className="text-gray-900">
+                        <strong className="text-foreground">
                           Agreement to Arbitrate
                         </strong>
                         . This Dispute Resolution by Binding Arbitration section
                         is referred to in these Terms as the “
-                        <strong className="text-gray-900">
+                        <strong className="text-foreground">
                           Arbitration Agreement
                         </strong>
                         .” You agree that any and all disputes or claims that
@@ -709,7 +713,7 @@ export default function TermsOfServiceComponent() {
 
                     <li>
                       <p>
-                        <strong className="text-gray-900">
+                        <strong className="text-foreground">
                           Prohibition of Class and Representative Actions and
                           Non-Individualized Relief
                         </strong>
@@ -734,7 +738,7 @@ export default function TermsOfServiceComponent() {
 
                     <li>
                       <p>
-                        <strong className="text-gray-900">
+                        <strong className="text-foreground">
                           Pre-Arbitration Dispute Resolution
                         </strong>
                         . Cortex is always interested in resolving disputes
@@ -743,16 +747,16 @@ export default function TermsOfServiceComponent() {
                         by emailing customer support at&nbsp;
                         <Link
                           href={`mailto:${CONTACT_EMAIL}`}
-                          className="font-medium text-gray-900 underline"
+                          className="font-medium text-foreground underline"
                         >
                           {CONTACT_EMAIL}
                         </Link>
                         . If such efforts prove unsuccessful, a party who
                         intends to seek arbitration must first send to the
                         other, by certified mail, a written Notice of Dispute (“
-                        <strong className="text-gray-900">Notice</strong>
+                        <strong className="text-foreground">Notice</strong>
                         ”). The Notice to Cortex should be sent to (“
-                        <strong className="text-gray-900">
+                        <strong className="text-foreground">
                           Notice Address
                         </strong>
                         ”). The Notice must (i) describe the nature and basis of
@@ -770,7 +774,7 @@ export default function TermsOfServiceComponent() {
 
                     <li className="space-y-4">
                       <p>
-                        <strong className="text-gray-900">
+                        <strong className="text-foreground">
                           Arbitration Procedures
                         </strong>
                         . Arbitration will be conducted by a neutral arbitrator
@@ -781,7 +785,7 @@ export default function TermsOfServiceComponent() {
                         For information on the AAA, please visit its website,{" "}
                         <Link
                           href="https://www.adr.org"
-                          className="font-medium text-gray-900 underline"
+                          className="font-medium text-foreground underline"
                         >
                           https://www.adr.org
                         </Link>
@@ -790,7 +794,7 @@ export default function TermsOfServiceComponent() {
                         page,{" "}
                         <Link
                           href="https://www.adr.org/consumer"
-                          className="font-medium text-gray-900 underline"
+                          className="font-medium text-foreground underline"
                         >
                           https://www.adr.org/consumer
                         </Link>
@@ -837,12 +841,12 @@ export default function TermsOfServiceComponent() {
 
                     <li className="space-y-4">
                       <p>
-                        <strong className="text-gray-900">
+                        <strong className="text-foreground">
                           Costs of Arbitration
                         </strong>
                         . Payment of all filing, administration, and arbitrator
                         fees (collectively, the “
-                        <strong className="text-gray-900">
+                        <strong className="text-foreground">
                           Arbitration Fees
                         </strong>
                         ”) will be governed by the AAA Rules, unless otherwise
@@ -868,7 +872,7 @@ export default function TermsOfServiceComponent() {
 
                     <li>
                       <p>
-                        <strong className="text-gray-900">
+                        <strong className="text-foreground">
                           Confidentiality
                         </strong>
                         . All aspects of the arbitration proceeding, and any
@@ -879,8 +883,10 @@ export default function TermsOfServiceComponent() {
 
                     <li>
                       <p>
-                        <strong className="text-gray-900">Severability</strong>.
-                        If a court or the arbitrator decides that any term or
+                        <strong className="text-foreground">
+                          Severability
+                        </strong>
+                        . If a court or the arbitrator decides that any term or
                         provision of this Arbitration Agreement (other than the
                         subsection (b) above titled “Prohibition of Class and
                         Representative Actions and Non-Individualized Relief”
@@ -904,7 +910,7 @@ export default function TermsOfServiceComponent() {
 
                     <li>
                       <p>
-                        <strong className="text-gray-900">
+                        <strong className="text-foreground">
                           Future Changes to Arbitration Agreement
                         </strong>{" "}
                         Notwithstanding any provision in these Terms to the
@@ -926,13 +932,15 @@ export default function TermsOfServiceComponent() {
 
                 <li className="space-y-4">
                   <p>
-                    <strong className="text-gray-900">Miscellaneous</strong>
+                    <strong className="text-foreground">Miscellaneous</strong>
                   </p>
 
                   <ol className="list-decimal space-y-4 pl-8">
                     <li>
                       <p>
-                        <strong className="text-gray-900">General Terms</strong>
+                        <strong className="text-foreground">
+                          General Terms
+                        </strong>
                         . These Terms, including the Privacy Policy, and any
                         other agreements expressly incorporated by reference
                         into these Terms, are the entire and exclusive
@@ -963,7 +971,9 @@ export default function TermsOfServiceComponent() {
 
                     <li>
                       <p>
-                        <strong className="text-gray-900">Governing Law</strong>
+                        <strong className="text-foreground">
+                          Governing Law
+                        </strong>
                         . These Terms are governed by the laws of the State of
                         California without regard to conflict of law principles.
                         All disputes and claims arising from these Terms will be
@@ -985,14 +995,14 @@ export default function TermsOfServiceComponent() {
 
                     <li>
                       <p>
-                        <strong className="text-gray-900">
+                        <strong className="text-foreground">
                           Privacy Policy
                         </strong>
                         . Please read the Cortex Privacy Policy (available
                         at:&nbsp;
                         <Link
                           href="https://cortex.dev/privacy"
-                          className="font-medium text-gray-900 underline"
+                          className="font-medium text-foreground underline"
                         >
                           https://cortex.dev/privacy
                         </Link>
@@ -1006,7 +1016,7 @@ export default function TermsOfServiceComponent() {
 
                     <li>
                       <p>
-                        <strong className="text-gray-900">
+                        <strong className="text-foreground">
                           Consent to Electronic Communications
                         </strong>
                         . By using the Service, you consent to receiving certain
@@ -1023,7 +1033,7 @@ export default function TermsOfServiceComponent() {
 
                     <li>
                       <p>
-                        <strong className="text-gray-900">
+                        <strong className="text-foreground">
                           Contact Information
                         </strong>
                         . The Service is offered by Cortex, Inc., located at 54
@@ -1032,7 +1042,7 @@ export default function TermsOfServiceComponent() {
                         emailing us at&nbsp;
                         <Link
                           href={`mailto:${CONTACT_EMAIL}`}
-                          className="font-medium text-gray-900 underline"
+                          className="font-medium text-foreground underline"
                         >
                           {CONTACT_EMAIL}
                         </Link>
@@ -1042,7 +1052,7 @@ export default function TermsOfServiceComponent() {
 
                     <li>
                       <p>
-                        <strong className="text-gray-900">
+                        <strong className="text-foreground">
                           Notice to California Residents
                         </strong>
                         . If you are a California resident, then under
@@ -1059,7 +1069,7 @@ export default function TermsOfServiceComponent() {
 
                     <li>
                       <p>
-                        <strong className="text-gray-900">No Support</strong>.
+                        <strong className="text-foreground">No Support</strong>.
                         We are under no obligation to provide support for the
                         Service. In instances where we may offer support, the
                         support will be subject to published policies.
@@ -1068,7 +1078,7 @@ export default function TermsOfServiceComponent() {
 
                     <li>
                       <p>
-                        <strong className="text-gray-900">
+                        <strong className="text-foreground">
                           International Use
                         </strong>
                         . The Service is intended for visitors located within
@@ -1082,11 +1092,11 @@ export default function TermsOfServiceComponent() {
 
                     <li>
                       <p>
-                        <strong className="text-gray-900">Features</strong>. The
-                        Service is a fork of VSCode, but does not promise that
-                        all existing features of VSCode will be present. For
-                        example, certain extensions, such as WSL for Windows, is
-                        currently not supported.
+                        <strong className="text-foreground">Features</strong>.
+                        The Service is a fork of VSCode, but does not promise
+                        that all existing features of VSCode will be present.
+                        For example, certain extensions, such as WSL for
+                        Windows, is currently not supported.
                       </p>
                     </li>
                   </ol>

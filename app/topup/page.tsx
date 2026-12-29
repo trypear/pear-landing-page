@@ -57,7 +57,7 @@ export default function TopUpPage() {
               <h1 className="text-4xl font-medium leading-tight">
                 Top Up Credits
               </h1>
-              <p className="text-[#666666]">
+              <p className="text-ink-secondary">
                 Pay-as-you-go is temporarily paused. Top up credits never expire
                 and are only used after your Monthly Cortex credits are
                 exhausted. Usage cost varies based on prompt size and LLM model
@@ -76,7 +76,7 @@ export default function TopUpPage() {
                     className={`relative cursor-pointer transition-all ${
                       selectedAmount === idValue
                         ? "bg-tertiary-100 ring-2 ring-secondary-main dark:bg-secondary-main dark:ring-white-50"
-                        : "before:z-0 before:transition-colors hover:before:bg-tertiary-50 dark:hover:before:bg-secondary-main/50"
+                        : "dark:hover:before:bg-secondary-main/50 before:z-0 before:transition-colors hover:before:bg-tertiary-50"
                     } ${option.popular ? "overflow-hidden" : ""}`}
                     onClick={() => setSelectedAmount(idValue)}
                   >
@@ -84,17 +84,17 @@ export default function TopUpPage() {
                       <div className="relative flex">
                         <div className="absolute">
                           {selectedAmount === idValue && (
-                            <CheckCircle2 className="h-5 w-5 fill-gray-100/[0.15] text-secondary-main dark:fill-secondary-main dark:text-white-50" />
+                            <CheckCircle2 className="h-5 w-5 fill-gray-100/[0.15] text-secondary-main dark:fill-secondary-main dark:text-primary-foreground" />
                           )}
                         </div>
                         <div className="mt-6">
                           {option.amount === null && option.label ? (
-                            <p className="flex flex-col text-2xl font-bold text-secondary-main dark:text-white-50">
+                            <p className="flex flex-col text-2xl font-bold text-secondary-main dark:text-primary-foreground">
                               <span>Custom</span>{" "}
                               <span className="text-lg">credits</span>
                             </p>
                           ) : (
-                            <p className="flex flex-col text-2xl font-bold text-secondary-main dark:text-white-50">
+                            <p className="flex flex-col text-2xl font-bold text-secondary-main dark:text-primary-foreground">
                               <span>${option.amount}</span>
                               <span className="text-lg">credits</span>
                             </p>

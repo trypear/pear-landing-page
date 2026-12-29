@@ -333,7 +333,7 @@ const updates: ChangelogEntry[] = [
             </span>
           </li>
           <li className="">
-            <span className="mr-1 rounded-lg bg-green-200 px-1 py-0.5 font-mono text-black">
+            <span className="mr-1 rounded-lg border border-brand-border bg-brand-soft px-1 py-0.5 font-mono text-brand">
               /v0
             </span>{" "}
             create a <span className="font-mono">v0</span> component link
@@ -346,14 +346,14 @@ const updates: ChangelogEntry[] = [
         <h2 className="mt-6 text-xl font-semibold">Improvements</h2>
         <ul className="mt-2 list-disc space-y-3 ps-6 text-lg">
           <li className="">
-            <span className="mr-1 rounded-lg bg-green-200 px-2 py-0.5 text-black">
+            <span className="mr-1 rounded-lg border border-brand-border bg-brand-soft px-2 py-0.5 text-brand">
               /sensei
             </span>{" "}
             slash command which will help you learn by guiding rather than
             providing direct answers
           </li>
           <li className="">
-            <span className="mr-1 rounded-lg bg-green-200 px-2 py-0.5 text-black">
+            <span className="mr-1 rounded-lg border border-brand-border bg-brand-soft px-2 py-0.5 text-brand">
               /leetcode
             </span>{" "}
             slash command, it will help you learn by guiding like a interviewer
@@ -430,7 +430,7 @@ const updates: ChangelogEntry[] = [
         <li>Added FAQ Page</li>
         <li>CMD+I context + options improved</li>
         <li>
-          <span className="mr-1 rounded-lg bg-green-200 px-2 py-1 text-black">
+          <span className="mr-1 rounded-lg border border-brand-border bg-brand-soft px-2 py-1 text-brand">
             @codebase
           </span>{" "}
           searching enhanced
@@ -468,7 +468,7 @@ const updates: ChangelogEntry[] = [
           <li>Chat with AI models who have full code context</li>
           <li>
             Tag your files{" "}
-            <span className="ml-1 rounded-lg bg-green-200 px-2 py-1 text-black">
+            <span className="ml-1 rounded-lg border border-brand-border bg-brand-soft px-2 py-1 text-brand">
               @filename
             </span>
           </li>

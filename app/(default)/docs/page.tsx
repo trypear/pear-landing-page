@@ -72,7 +72,7 @@ export default function Docs() {
     <div className="min-h-screen">
       <div className="container mx-auto max-w-4xl px-6 pb-16 pt-32">
         <h1 className="mb-4 text-4xl font-bold">Documentation</h1>
-        <p className="mb-16 max-w-2xl text-base text-black/60 dark:text-gray-500">
+        <p className="mb-16 max-w-2xl text-base text-muted-foreground">
           Everything you need to install Cortex, connect a model provider and
           contribute back to the project.
         </p>
@@ -81,12 +81,12 @@ export default function Docs() {
             <section
               key={section.id}
               id={section.id}
-              className="scroll-mt-32 rounded-xl bg-secondary-300/10 p-6"
+              className="scroll-mt-32 rounded-xl border border-border bg-surface p-6"
             >
               <h2 className="mb-3 text-xl font-bold text-card-foreground">
                 {section.title}
               </h2>
-              <p className="mb-5 text-base text-black/60 dark:text-gray-500">
+              <p className="mb-5 text-base text-muted-foreground">
                 {section.description}
               </p>
               <ul className="flex flex-wrap gap-x-6 gap-y-2">
@@ -97,14 +97,14 @@ export default function Docs() {
                         href={link.href}
                         target="_blank"
                         rel="noreferrer"
-                        className="text-primary-700 underline hover:text-primary-700/90"
+                        className="text-brand underline decoration-brand-border underline-offset-4 hover:text-brand-hover"
                       >
                         {link.label}
                       </a>
                     ) : (
                       <Link
                         href={link.href}
-                        className="text-primary-700 underline hover:text-primary-700/90"
+                        className="text-brand underline decoration-brand-border underline-offset-4 hover:text-brand-hover"
                       >
                         {link.label}
                       </Link>

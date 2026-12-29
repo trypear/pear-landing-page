@@ -69,7 +69,7 @@ export default function Showcase() {
             <span className="text-4xl font-semibold lg:text-[44px]">
               Makers Love Cortex.
             </span>
-            <span className="hidden text-xl text-[#666666] lg:block">
+            <span className="hidden text-xl text-ink-secondary lg:block">
               Cortex is made for makers of any technical level!
             </span>
           </div>
@@ -107,16 +107,16 @@ export default function Showcase() {
                       initial={{ opacity: 0, y: 20 }}
                       animate={{ opacity: 1, y: 0 }}
                       transition={{ duration: 0.3, delay: index * 0.1 }}
-                      className="flex h-[400px] flex-col justify-between rounded-xl p-4 transition-colors lg:h-full lg:bg-[#F4F4F4] lg:p-7"
+                      className="flex h-[400px] flex-col justify-between rounded-xl p-4 transition-colors lg:h-full lg:bg-surface lg:p-7"
                     >
-                      <p className="mb-2 text-base text-[#666666] lg:mb-4">
+                      <p className="mb-2 text-base text-ink-secondary lg:mb-4">
                         {testimonial.text}
                       </p>
                       <div className="mt-auto">
                         <p className="text-base font-semibold">
                           {testimonial.author}
                         </p>
-                        <p className="text-base text-[#666666]">
+                        <p className="text-base text-ink-secondary">
                           {testimonial.role}
                         </p>
                       </div>
@@ -128,7 +128,7 @@ export default function Showcase() {
 
           <div className="flex items-center justify-center gap-2">
             <ChevronRight
-              className="h-4 w-4 rotate-180 cursor-pointer stroke-[2.5] text-[#808080]"
+              className="h-4 w-4 rotate-180 cursor-pointer stroke-[2.5] text-ink-muted"
               onClick={() => navigate("previous")}
             />
 
@@ -137,14 +137,14 @@ export default function Showcase() {
                 <div
                   key={i}
                   className={`h-2 w-2 rounded-full ${
-                    i === currentPage ? "bg-[#808080]" : "bg-[#e6e6e6]"
+                    i === currentPage ? "bg-ink-muted" : "bg-surface-muted"
                   }`}
                 />
               ))}
             </div>
 
             <ChevronRight
-              className="h-4 w-4 cursor-pointer stroke-[2.5] text-[#808080]"
+              className="h-4 w-4 cursor-pointer stroke-[2.5] text-ink-muted"
               onClick={() => navigate("next")}
             />
           </div>

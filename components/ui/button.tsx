@@ -5,27 +5,27 @@ import { cn } from "@/lib/utils";
 import Spinner from "./spinner";
 
 const buttonVariants = cva(
-  "inline-flex items-center gap-2 justify-center whitespace-nowrap rounded-md text-sm font-medium ring-offset-background transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50",
+  "inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm font-medium ring-offset-background transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50",
   {
     variants: {
       variant: {
         default:
-          "rounded-xl bg-primary-700  text-white-main hover:bg-primary-800 dark:hover:bg-primary-600 hover:shadow-sm",
+          "rounded-xl bg-brand-solid text-brand-fg hover:bg-brand-solid-hover hover:shadow-sm",
         destructive:
-          "rounded-xl bg-red-600/90 dark:bg-red-600/70 border border-red-700 dark:border-red-600 text-white-main hover:bg-red-700 hover:shadow-sm",
+          "rounded-xl border border-destructive bg-destructive text-destructive-foreground hover:opacity-90 hover:shadow-sm",
         outline:
-          "rounded-xl ring-1 ring-gray-400/40 bg-gray-300/10 hover:bg-gray-300/20 backdrop-blur-md",
+          "rounded-xl border border-input bg-background text-foreground hover:bg-surface-hover",
         secondary:
-          "bg-secondary text-secondary-foreground hover:bg-secondary/80",
+          "bg-secondary text-secondary-foreground hover:bg-surface-strong",
         github:
-          "rounded-xl bg-gray-100 hover:bg-gray-200 border-gray-300 text-white hover:border-gray-400 hover:shadow-sm",
-        white: "rounded-xl bg-white-50 text-black hover:shadow-sm",
+          "rounded-xl border border-border bg-surface text-foreground hover:bg-surface-muted hover:shadow-sm",
+        white:
+          "rounded-xl border border-border bg-card text-foreground hover:bg-surface-hover hover:shadow-sm",
         authgroup:
-          "rounded-full text-gray-600 hover:text-gray-700 bg-gray-500/10 hover:bg-gray-500/20 hover:shadow-inset-gray-400-20",
-        icon: "rounded-full bg-secondary text-secondary-foreground hover:bg-secondary-300/10",
-        ghost:
-          "hover:bg-secondary-300/10 hover:text-accent-foreground rounded-lg",
-        link: "text-primary underline-offset-4 hover:underline",
+          "rounded-full bg-surface text-ink-secondary hover:bg-surface-hover hover:text-foreground",
+        icon: "rounded-full bg-secondary text-secondary-foreground hover:bg-surface-hover",
+        ghost: "rounded-lg text-foreground hover:bg-surface-hover",
+        link: "text-brand underline-offset-4 hover:text-brand-hover hover:underline",
       },
       size: {
         default: "h-10 px-4 py-2",

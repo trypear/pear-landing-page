@@ -19,7 +19,7 @@ const ChangeLog: React.FC = () => {
         please see the
         <a
           href="https://github.com/Frankenstein-Labs/cortex-code/commits"
-          className="text-black-100 font-bold hover:underline"
+          className="font-bold text-foreground hover:underline"
           target="_blank"
           rel="noopener noreferrer"
         >

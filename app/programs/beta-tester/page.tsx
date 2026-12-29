@@ -94,10 +94,10 @@ const BetaTester: React.FC = () => {
       <div className="w-full px-6">
         <section className="mx-auto mb-[68px] mt-[122px] flex max-w-[1049px] flex-col">
           <div className="mb-16 flex flex-col gap-5">
-            <h1 className="text-[44px] font-semibold text-black">
+            <h1 className="text-[44px] font-semibold text-foreground">
               Join the Cortex Beta Tester Program!
             </h1>
-            <p className="text-xl text-[#666666]">
+            <p className="text-xl text-ink-secondary">
               At Cortex, our mission is to allow anyone to turn their ideas into
               creation. We&apos;re constantly adding new features and updates to
               get closer to our goal. To make sure public releases are bug-free,
@@ -109,7 +109,7 @@ const BetaTester: React.FC = () => {
           <Accordion
             type="single"
             collapsible
-            className="mb-16 w-full rounded-xl border-[1.5px] border-[#e6e6e6] bg-[#F4F4F4]"
+            className="mb-16 w-full rounded-xl border-[1.5px] border-border bg-surface"
             value={openItem}
             onValueChange={setOpenItem}
           >
@@ -118,12 +118,12 @@ const BetaTester: React.FC = () => {
                 key={item.id}
                 value={item.id}
                 id={item.id}
-                className={`border-b-[#e6e6e6] p-7 ${index === faqData.length - 1 ? "border-none" : "border-b-[1.5px]"}`}
+                className={`border-b-border p-7 ${index === faqData.length - 1 ? "border-none" : "border-b-[1.5px]"}`}
               >
                 <AccordionTrigger className="p-0 text-left text-2xl font-medium hover:no-underline">
                   {item.question}
                 </AccordionTrigger>
-                <AccordionContent className="whitespace-pre-line p-0 pt-3 text-xl text-[#666666]">
+                <AccordionContent className="whitespace-pre-line p-0 pt-3 text-xl text-ink-secondary">
                   {item.answer}
                 </AccordionContent>
               </AccordionItem>

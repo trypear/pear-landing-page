@@ -22,11 +22,7 @@ export default function DownloadButton({ user }: { user: User | null }) {
   return (
     <>
       <Button
-        className={
-          user
-            ? "h-9 rounded-xl bg-black px-4 text-base font-normal hover:bg-black/80"
-            : "h-9 rounded-xl bg-black px-4 text-base font-normal hover:bg-black/80"
-        }
+        className="h-8 rounded-full bg-foreground px-4 text-sm font-normal text-background hover:bg-ink-soft"
         onClick={handleClick}
       >
         {user ? <ArrowDownToLine /> : "Download for free"}

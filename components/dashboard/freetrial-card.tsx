@@ -27,7 +27,7 @@ export default function FreeTrialCard({
   loading,
 }: FreeTrialCardProps) {
   return (
-    <Card className="overflow-auto bg-gray-100/10 text-card-foreground">
+    <Card className="overflow-auto bg-surface text-card-foreground">
       <div className="grid gap-4">
         <CardHeader className="flex-row justify-between pb-4">
           <CardTitle className="text-xl font-semibold">
@@ -77,9 +77,9 @@ export default function FreeTrialCard({
                     <TooltipProvider delayDuration={0}>
                       <Tooltip>
                         <TooltipTrigger asChild>
-                          <InfoIcon className="ml-1 h-3 w-3 text-gray-700 dark:text-gray-600" />
+                          <InfoIcon className="ml-1 h-3 w-3 text-ink-secondary dark:text-muted-foreground" />
                         </TooltipTrigger>
-                        <TooltipContent className="-ml-9 max-w-[200px] border-gray-300 bg-white-50 text-center text-xs text-gray-700 dark:border-gray-200 dark:bg-secondary-main dark:text-gray-800">
+                        <TooltipContent className="-ml-9 max-w-[200px] border-border bg-background text-center text-xs text-ink-secondary dark:border-border dark:bg-secondary-main dark:text-ink-soft">
                           <p>
                             Top-up credit does not expire and is utilized only
                             after the monthly quota is reached.

@@ -103,7 +103,7 @@ export default function SignIn() {
                 variant="authgroup"
                 className="relative flex w-full items-center rounded-md px-0"
               >
-                <GoogleLogoColored className="text-white mx-1 h-4 w-4 shrink-0" />
+                <GoogleLogoColored className="mx-1 h-4 w-4 shrink-0 text-primary-foreground" />
                 <span className="">Sign in with Google</span>
               </Button>
             </form>
@@ -121,7 +121,7 @@ export default function SignIn() {
                     variant="authgroup"
                     className="relative flex w-full items-center rounded-md px-0"
                   >
-                    <GitHubLogo className="mx-1 h-4 w-4 shrink-0 text-gray-700" />
+                    <GitHubLogo className="mx-1 h-4 w-4 shrink-0 text-ink-secondary" />
                     <span className="">Sign in with GitHub</span>
                   </Button>
                 </div>
@@ -129,12 +129,14 @@ export default function SignIn() {
             </form>
             <div className="my-6 flex items-center">
               <div
-                className="mr-3 grow border-t border-dotted border-gray-400"
+                className="mr-3 grow border-t border-dotted border-border"
                 aria-hidden="true"
               />
-              <div className="text-gray-400">Or, sign in with your email</div>
+              <div className="text-ink-tertiary">
+                Or, sign in with your email
+              </div>
               <div
-                className="ml-3 grow border-t border-dotted border-gray-400"
+                className="ml-3 grow border-t border-dotted border-border"
                 aria-hidden="true"
               />
             </div>
@@ -187,20 +189,20 @@ export default function SignIn() {
                     checked={isPasswordVisible}
                     onCheckedChange={togglePasswordVisibility}
                   />
-                  <span className="ml-2 cursor-pointer text-gray-600">
+                  <span className="ml-2 cursor-pointer text-muted-foreground">
                     Show Password
                   </span>
                 </Label>
                 <div className="flex justify-between">
                   <Label className="flex items-center">
                     <Checkbox className="rounded" />
-                    <span className="ml-2 cursor-pointer text-gray-600">
+                    <span className="ml-2 cursor-pointer text-muted-foreground">
                       Keep me signed in
                     </span>
                   </Label>
                   <Link
                     href="/reset-password"
-                    className="text-gray-600 transition duration-150 ease-in-out"
+                    className="text-muted-foreground transition duration-150 ease-in-out"
                   >
                     Forgot Password?
                   </Link>
@@ -227,16 +229,16 @@ export default function SignIn() {
                 </Button>
 
                 {errorMessage && (
-                  <p className="text-center text-red-500">{errorMessage}</p>
+                  <p className="text-center text-destructive">{errorMessage}</p>
                 )}
               </form>
             </Form>
 
-            <div className="mt-6 text-center text-gray-600">
+            <div className="mt-6 text-center text-muted-foreground">
               Don&apos;t have an account?{" "}
               <Link
                 href="/signup"
-                className="text-gray-800 transition duration-150 ease-in-out hover:text-primary-800"
+                className="text-ink-soft transition duration-150 ease-in-out hover:text-primary-800"
               >
                 Sign up
               </Link>

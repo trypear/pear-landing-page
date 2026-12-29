@@ -27,7 +27,7 @@ export default function Disclaimer() {
           Cortex Chat is currently built upon the foundation of{" "}
           <a
             href="https://www.continue.dev/"
-            className="text-gray-700 underline"
+            className="text-ink-secondary underline"
           >
             Continue
           </a>
@@ -47,7 +47,10 @@ export default function Disclaimer() {
           Cortex Creator is currently powered by aider, an AI pair programming
           tool. We have integrated aider&apos;s functionality into our UI/UX
           with We have integrated{" "}
-          <a href="https://aider.chat/" className="text-gray-700 underline">
+          <a
+            href="https://aider.chat/"
+            className="text-ink-secondary underline"
+          >
             aider&apos;s
           </a>{" "}
           functionality into our UI/UX with permission from the aider team. We
@@ -72,21 +75,24 @@ export default function Disclaimer() {
         <h1 className="mb-16 text-4xl font-bold">Disclaimers</h1>
         <section className="space-y-4">
           {sections.map((section, index) => (
-            <div key={index} className="rounded-xl bg-secondary-300/10 p-6">
+            <div
+              key={index}
+              className="rounded-xl border border-border bg-surface p-6"
+            >
               <h2 className="mb-6 text-xl font-bold text-card-foreground">
                 {section.title}
               </h2>
-              <p className="text-base text-black/60 dark:text-gray-500">
+              <p className="text-base text-muted-foreground">
                 {section.content}
               </p>
             </div>
           ))}
-          <p className="mx-2 text-center text-sm text-gray-500">
+          <p className="mx-2 text-center text-sm text-muted-foreground">
             If you have any questions, or would like to contact us regarding how
             your logo or branding is used, please email us at{" "}
             <a
               href="mailto:Coumbassaabdoulaye98@gmail.com"
-              className="text-primary-700 underline hover:text-primary-700/90"
+              className="text-brand underline decoration-brand-border underline-offset-4 hover:text-brand-hover"
             >
               Coumbassaabdoulaye98@gmail.com
             </a>

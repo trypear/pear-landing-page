@@ -1,9 +1,9 @@
 <svg width="332" height="183" viewBox="0 0 332 183" fill="none" xmlns="http://www.w3.org/2000/svg">
-<g opacity="0.6" filter="url(#filter0_f_549_6203)">
-<ellipse cx="166" cy="209" rx="209" ry="109" fill="#61CDFF"/>
+<g opacity="0.35" filter="url(#filter0_f_549_6203)">
+<ellipse cx="166" cy="209" rx="209" ry="109" fill="#21c35d"/>
 </g>
-<g opacity="0.6" filter="url(#filter1_f_549_6203)">
-<ellipse cx="166" cy="219.5" rx="117" ry="87.5" fill="#F2FF61"/>
+<g opacity="0.28" filter="url(#filter1_f_549_6203)">
+<ellipse cx="166" cy="219.5" rx="117" ry="87.5" fill="#61e08f"/>
 </g>
 <defs>
 <filter id="filter0_f_549_6203" x="-143" y="0" width="618" height="418" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">

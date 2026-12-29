@@ -9,6 +9,7 @@ module.exports = {
     "./pages/**/*.{ts,tsx}",
     "./components/**/*.{ts,tsx}",
     "./app/**/*.{ts,tsx}",
+    "./lib/**/*.{ts,tsx}",
     "./src/**/*.{ts,tsx}",
   ],
   prefix: "",
@@ -26,6 +27,36 @@ module.exports = {
         mono: ["var(--font-geist-mono)"],
       },
       colors: {
+        brand: {
+          DEFAULT: "var(--cx-accent)",
+          hover: "var(--cx-accent-hover)",
+          soft: "var(--cx-accent-soft)",
+          border: "var(--cx-accent-border)",
+          fg: "var(--cx-accent-fg)",
+          solid: "var(--cx-brand-solid)",
+          "solid-hover": "var(--cx-brand-solid-hover)",
+        },
+        surface: {
+          DEFAULT: "var(--cx-surface)",
+          base: "var(--cx-bg)",
+          subtle: "var(--cx-surface-01)",
+          hover: "var(--cx-surface-02)",
+          muted: "var(--cx-surface-03)",
+          strong: "var(--cx-surface-04)",
+          elevated: "var(--cx-elevated)",
+        },
+        ink: {
+          DEFAULT: "var(--cx-fg)",
+          soft: "var(--cx-fg-02)",
+          secondary: "var(--cx-text-sec)",
+          muted: "var(--cx-text-mid)",
+          tertiary: "var(--cx-text-tertiary)",
+        },
+        code: {
+          bg: "var(--cx-code-bg)",
+          border: "var(--cx-code-border)",
+          fg: "var(--cx-code-fg)",
+        },
         gray: {
           DEFAULT: "hsla(var(--gray), <alpha-value>)",
           foreground: "hsla(var(--gray-foreground), <alpha-value>)",
@@ -40,16 +71,17 @@ module.exports = {
           800: "hsla(var(--gray-800), <alpha-value>)",
           900: "hsla(var(--gray-900), <alpha-value>)",
         },
+        /* Legacy alias mapped to unified brand emerald scale */
         purple: {
-          100: "#F4F4FF",
-          200: "#E2E1FF",
-          300: "#CBCCFF",
-          400: "#ABABFF",
-          500: "#8D8DFF",
-          600: "#5D5DFF",
-          700: "#4B4ACF",
-          800: "#38379C",
-          900: "#262668",
+          100: "var(--cx-brand-50)",
+          200: "var(--cx-brand-100)",
+          300: "var(--cx-brand-200)",
+          400: "var(--cx-brand-300)",
+          500: "var(--cx-brand-400)",
+          600: "var(--cx-brand-600)",
+          700: "var(--cx-brand-700)",
+          800: "var(--cx-brand-800)",
+          900: "var(--cx-brand-900)",
         },
         primary: {
           DEFAULT: "hsla(var(--primary), <alpha-value>)",
@@ -67,44 +99,44 @@ module.exports = {
           1000: "hsla(var(--primary-1000), <alpha-value>)",
         },
         secondary: {
-          300: "#878787",
-          400: "#616161",
-          500: "#383838",
-          600: "#363636",
-          700: "#2E2E2E",
-          750: "#292929",
-          800: "#000000",
-          main: "#000000",
+          300: "var(--cx-text-mid)",
+          400: "var(--cx-text-sec)",
+          500: "var(--cx-fg-02)",
+          600: "var(--cx-fg-02)",
+          700: "var(--cx-fg)",
+          750: "var(--cx-fg)",
+          800: "var(--cx-fg)",
+          main: "var(--cx-fg)",
         },
         tertiary: {
-          50: "#F2F2F2",
-          100: "#E8E8E8",
-          200: "#CCCCCC",
-          300: "#ABABAB",
+          50: "var(--cx-surface)",
+          100: "var(--cx-surface-02)",
+          200: "var(--cx-surface-04)",
+          300: "var(--cx-text-tertiary)",
         },
         blue: {
-          50: "#F6FCFD",
-          100: "#F2FAFD",
-          200: "#E5F5FA",
-          300: "#D4EEF7",
-          400: "#C7E8F4",
+          50: "var(--cx-surface)",
+          100: "var(--cx-accent-soft)",
+          200: "var(--cx-brand-100)",
+          300: "var(--cx-brand-200)",
+          400: "var(--cx-accent)",
         },
         beige: {
-          100: "#FFFDFA",
-          200: "#FEFCFS", // This is the main color according to the image
-          300: "#FEFDEC",
-          400: "#FDF7E7",
-          500: "#FDF6E3",
-          600: "#FADE96",
+          100: "var(--cx-bg)",
+          200: "var(--cx-bg)",
+          300: "var(--cx-surface)",
+          400: "var(--cx-surface-01)",
+          500: "var(--cx-surface-02)",
+          600: "var(--cx-warning-soft)",
         },
         white: {
-          50: "#FCFDFD",
-          100: "#F9FBFB",
-          200: "#FOF4F5",
-          300: "#F3FBFB",
-          400: "#EDEGER",
-          500: "#F8DE96",
-          main: "#FFFFFF",
+          50: "var(--cx-bg)",
+          100: "var(--cx-surface)",
+          200: "var(--cx-surface-02)",
+          300: "var(--cx-surface-03)",
+          400: "var(--cx-surface-04)",
+          500: "var(--cx-elevated)",
+          main: "var(--cx-elevated)",
         },
         spacing: {
           "9/16": "56.25%",
@@ -199,14 +231,14 @@ module.exports = {
     function ({ matchUtilities, theme }) {
       matchUtilities(
         {
-          "bg-dot-light": (value) => ({
+          "bg-dot-light": () => ({
             backgroundImage: `url("${svgToDataUri(
-              `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="25" height="25" fill="none"><circle fill="rgb(0 0 0 / 0.1)" id="pattern-circle" cx="10" cy="10" r="1.6257413380501518"></circle></svg>`,
+              `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="25" height="25" fill="none"><circle fill="rgb(38 37 30 / 0.1)" id="pattern-circle" cx="10" cy="10" r="1.6257413380501518"></circle></svg>`,
             )}")`,
           }),
-          "bg-dot-dark": (value) => ({
+          "bg-dot-dark": () => ({
             backgroundImage: `url("${svgToDataUri(
-              `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="25" height="25" fill="none"><circle fill="rgb(255 255 255 / 0.2)" id="pattern-circle" cx="10" cy="10" r="1.6257413380501518"></circle></svg>`,
+              `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="25" height="25" fill="none"><circle fill="rgb(237 236 236 / 0.18)" id="pattern-circle" cx="10" cy="10" r="1.6257413380501518"></circle></svg>`,
             )}")`,
           }),
         },
@@ -218,7 +250,7 @@ module.exports = {
     },
   ],
 };
-// Function to add CSS variables for colors
+
 function addVariablesForColors({ addBase, theme }) {
   let allColors = flattenColorPalette(theme("colors"));
   let newVars = Object.fromEntries(

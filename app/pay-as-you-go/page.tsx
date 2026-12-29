@@ -40,19 +40,21 @@ export default function PayAsYouGoPage() {
               <div className="relative">
                 <div className="mb-4 h-6 w-full overflow-hidden rounded-full">
                   <div className="flex h-full w-full">
-                    <div className="h-full w-[70%] bg-primary-600"></div>
+                    <div className="h-full w-[70%] bg-brand-solid text-brand-fg"></div>
                     <div className="h-full flex-1 bg-primary-300"></div>
                   </div>
                 </div>
                 <div className="absolute left-0 top-8 w-[70%]">
                   <h2 className="mb-2 text-xl font-semibold">Monthly credit</h2>
-                  <p className="text-gray-600">included with your plan</p>
+                  <p className="text-muted-foreground">
+                    included with your plan
+                  </p>
                 </div>
                 <div className="absolute right-0 top-8 w-[30%]">
                   <h2 className="mb-2 text-xl font-semibold">
                     Additional usage
                   </h2>
-                  <p className="text-gray-600">pay-as-you-go</p>
+                  <p className="text-muted-foreground">pay-as-you-go</p>
                 </div>
               </div>
               <div className="h-24"></div>

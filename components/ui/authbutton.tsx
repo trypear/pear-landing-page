@@ -21,7 +21,7 @@ export default function AuthButton({
   return (
     <div className="flex items-center space-x-4">
       {!user ? (
-        <div className="m-0 inline-flex rounded-xl border border-[#e6e6e6] p-0">
+        <div className="m-0 inline-flex rounded-xl border border-border p-0">
           <Link href="/signin">
             <Button
               variant="ghost"
@@ -30,7 +30,7 @@ export default function AuthButton({
               Sign in
             </Button>
           </Link>
-          <div className="w-[1px] self-stretch bg-[#e6e6e6]" />
+          <div className="w-[1px] self-stretch bg-surface-muted" />
           <Link href="/signup">
             <Button
               variant="ghost"
@@ -47,7 +47,7 @@ export default function AuthButton({
           </Link>
           <DropdownMenu modal={false}>
             <DropdownMenuTrigger asChild>
-              <Avatar className="h-8 w-8 cursor-pointer border border-gray-600/50">
+              <Avatar className="h-8 w-8 cursor-pointer border border-border">
                 <AvatarImage
                   src={user?.user_metadata.avatar_url}
                   alt={user?.user_metadata.full_name || "User avatar"}
@@ -65,7 +65,7 @@ export default function AuthButton({
             >
               <DropdownMenuItem
                 asChild
-                className="flex cursor-pointer items-center focus:bg-secondary-300/10"
+                className="flex cursor-pointer items-center focus:bg-surface"
               >
                 <Button
                   onClick={() => handleSignOut()}

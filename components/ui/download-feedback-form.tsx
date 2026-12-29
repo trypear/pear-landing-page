@@ -65,7 +65,7 @@ export default function DownloadFeedbackForm({
             <select
               value={role}
               onChange={(e) => setRole(e.target.value)}
-              className="w-full rounded-md border border-gray-300 bg-transparent px-3 py-2 text-sm"
+              className="w-full rounded-md border border-border bg-transparent px-3 py-2 text-sm"
             >
               <option value="" disabled>
                 Select a role...
@@ -85,7 +85,7 @@ export default function DownloadFeedbackForm({
             <select
               value={experienceLevel}
               onChange={(e) => setExperienceLevel(e.target.value)}
-              className="w-full rounded-md border border-gray-300 bg-transparent px-3 py-2 text-sm"
+              className="w-full rounded-md border border-border bg-transparent px-3 py-2 text-sm"
             >
               <option value="" disabled>
                 Select experience level...
@@ -109,7 +109,7 @@ export default function DownloadFeedbackForm({
             <select
               value={primaryUse}
               onChange={(e) => setPrimaryUse(e.target.value)}
-              className="w-full rounded-md border border-gray-300 bg-transparent px-3 py-2 text-sm"
+              className="w-full rounded-md border border-border bg-transparent px-3 py-2 text-sm"
             >
               <option value="" disabled>
                 Select primary use...
@@ -130,7 +130,7 @@ export default function DownloadFeedbackForm({
             <textarea
               value={projectDescription}
               onChange={(e) => setProjectDescription(e.target.value)}
-              className="h-20 w-full rounded-md border border-gray-300 bg-transparent px-3 py-2 text-sm"
+              className="h-20 w-full rounded-md border border-border bg-transparent px-3 py-2 text-sm"
               placeholder="Tell us about the projects you're working on!"
             />
           </div>

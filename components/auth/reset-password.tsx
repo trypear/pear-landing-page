@@ -82,7 +82,7 @@ export default function ResetPassword() {
           {/* Page header */}
           <div className="mx-auto max-w-3xl pb-12 text-center md:pb-20">
             <h1 className="h1 mb-4">Forgot your password?</h1>
-            <p className="text-xl text-gray-500">
+            <p className="text-xl text-muted-foreground">
               We&apos;ll email you instructions on how to reset it.
             </p>
           </div>
@@ -93,7 +93,7 @@ export default function ResetPassword() {
               <div className="text-center">
                 <div className="mb-6">
                   <svg
-                    className="mx-auto h-12 w-12 text-green-500"
+                    className="mx-auto h-12 w-12 text-brand"
                     fill="none"
                     stroke="currentColor"
                     viewBox="0 0 24 24"
@@ -106,10 +106,10 @@ export default function ResetPassword() {
                     />
                   </svg>
                 </div>
-                <p className="mb-6 text-lg text-green-500">{successMessage}</p>
+                <p className="mb-6 text-lg text-brand">{successMessage}</p>
                 <Link
                   href="/"
-                  className="text-gray-700 transition duration-150 ease-in-out hover:text-primary-800"
+                  className="text-ink-secondary transition duration-150 ease-in-out hover:text-primary-800"
                   onClick={() => {
                     if (typeof window !== "undefined") {
                       localStorage.removeItem("resetPasswordSuccess");
@@ -166,15 +166,17 @@ export default function ResetPassword() {
                     </Button>
 
                     {errorMessage && (
-                      <p className="text-center text-red-500">{errorMessage}</p>
+                      <p className="text-center text-destructive">
+                        {errorMessage}
+                      </p>
                     )}
                   </form>
                 </Form>
 
-                <div className="mt-6 text-center text-gray-400">
+                <div className="mt-6 text-center text-ink-tertiary">
                   <Link
                     href="/"
-                    className="text-gray-700 transition duration-150 ease-in-out hover:text-primary-800"
+                    className="text-ink-secondary transition duration-150 ease-in-out hover:text-primary-800"
                   >
                     Cancel
                   </Link>

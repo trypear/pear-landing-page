@@ -11,7 +11,7 @@ const TroubleshootingPage: React.FC = () => {
           Troubleshooting
         </h1>
         <p
-          className="whitespace-pre-line text-base text-gray-600"
+          className="whitespace-pre-line text-base text-muted-foreground"
           data-aos="fade-up"
         >
           If you are experiencing issues, write to us and include your operating
@@ -22,7 +22,7 @@ const TroubleshootingPage: React.FC = () => {
         <div className="mt-8">
           <a
             href="mailto:Coumbassaabdoulaye98@gmail.com"
-            className="text-white inline-block rounded bg-primary-600 px-6 py-3 font-normal shadow-md hover:bg-primary-700 focus:outline-none focus:ring-2 focus:ring-primary-600 focus:ring-opacity-50"
+            className="inline-block rounded bg-brand-solid px-6 py-3 font-normal text-brand-fg shadow-md hover:bg-brand-solid-hover focus:outline-none focus:ring-2 focus:ring-brand focus:ring-opacity-50"
           >
             Email Cortex support
           </a>

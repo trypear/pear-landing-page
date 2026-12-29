@@ -31,22 +31,22 @@ export default function PricingSuccess() {
             {/* Contact info */}
             <div className="flex items-center">
               <div
-                className="mr-3 grow border-t border-dotted border-gray-700"
+                className="mr-3 grow border-t border-dotted border-border"
                 aria-hidden="true"
               ></div>
-              <div className="text-center text-gray-700">
+              <div className="text-center text-ink-secondary">
                 We hope you enjoy using Cortex. Feel free to send any
                 suggestions our way at{" "}
                 <Link
                   href={`mailto:${CONTACT_EMAIL}`}
-                  className="font-medium text-gray-900 underline"
+                  className="font-medium text-foreground underline"
                 >
                   {CONTACT_EMAIL}
                 </Link>
                 .
               </div>
               <div
-                className="ml-3 grow border-t border-dotted border-gray-700"
+                className="ml-3 grow border-t border-dotted border-border"
                 aria-hidden="true"
               ></div>
             </div>

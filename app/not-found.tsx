@@ -17,16 +17,16 @@ export default function Custom404() {
           <h1 className="text-8xl font-bold text-primary-800 dark:text-primary-700 sm:text-9xl">
             404
           </h1>
-          <h2 className="mt-6 text-2xl font-semibold text-secondary-800 dark:text-white-50">
+          <h2 className="mt-6 text-2xl font-semibold text-secondary-800 dark:text-primary-foreground">
             Oops! Page Not Found
           </h2>
-          <p className="mt-4 text-gray-600 dark:text-gray-400">
+          <p className="mt-4 text-muted-foreground dark:text-ink-tertiary">
             The page you&apos;re looking for doesn&apos;t exist or has been
             moved.
           </p>
           <div className="mt-8">
             <Link href="/">
-              <Button className="bg-primary-800 hover:bg-primary-700 dark:bg-primary-700 dark:hover:bg-primary-600">
+              <Button className="bg-primary-800 text-brand-fg hover:bg-brand-solid-hover dark:bg-primary-700 dark:hover:bg-brand-solid">
                 Return Home
               </Button>
             </Link>

@@ -59,13 +59,13 @@ const ListItem = forwardRef<
         ref={ref}
         href={href}
         className={cn(
-          "block select-none space-y-1 rounded-md p-3 leading-none no-underline outline-none transition-colors hover:bg-secondary-300/10 hover:text-accent-foreground focus:bg-secondary-300/10 focus:text-accent-foreground",
+          "block select-none space-y-1 rounded-md p-3 leading-none no-underline outline-none transition-colors hover:bg-surface-hover hover:text-accent-foreground focus:bg-surface-hover focus:text-accent-foreground",
           className,
         )}
         {...props}
       >
         <div className="text-sm font-medium leading-none">{title}</div>
-        <p className="line-clamp-2 text-sm leading-snug text-gray-600/90 dark:text-gray-500">
+        <p className="line-clamp-2 text-sm leading-snug text-muted-foreground">
           {children}
         </p>
       </Link>
@@ -89,9 +89,9 @@ export default async function Header() {
   };
 
   return (
-    <header className="fixed left-0 right-0 top-0 z-50 border-b border-[#e6e6e6] bg-background bg-white-50 p-2 transition-all duration-300 ease-in-out">
+    <header className="fixed left-0 right-0 top-0 z-50 border-b border-border bg-background p-2 transition-all duration-300 ease-in-out">
       <nav
-        className="mx-auto flex max-w-[1070px] items-center justify-between px-2 transition-all duration-300 ease-in-out dark:border-gray-50"
+        className="mx-auto flex max-w-[1070px] items-center justify-between px-2 transition-all duration-300 ease-in-out dark:border-border"
         aria-label="Main navigation"
       >
         <div className="flex items-center">
@@ -105,7 +105,7 @@ export default async function Header() {
           </Link>
           <nav className="ml-4 hidden md:block" aria-label="Main menu">
             <NavigationMenu>
-              <NavigationMenuList className="text-[#666666] dark:text-gray-500">
+              <NavigationMenuList className="text-ink-secondary dark:text-muted-foreground">
                 <DropdownNavItem trigger="Resources">
                   <ul className="grid w-[400px] gap-3 bg-background p-4 md:w-[500px] md:grid-cols-2 lg:w-[600px]">
                     <ListItem href="/about" title="About">

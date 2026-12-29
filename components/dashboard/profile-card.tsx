@@ -38,7 +38,7 @@ export default function ProfileCard({ user /* apiKey */ }: ProfileCardProps) {
   */
 
   return (
-    <Card className="flex h-full flex-col overflow-auto bg-gray-100/10 text-card-foreground">
+    <Card className="flex h-full flex-col overflow-auto bg-surface text-card-foreground">
       <CardHeader className="pb-4">
         <CardTitle className="text-xl font-semibold">Profile</CardTitle>
       </CardHeader>
@@ -88,7 +88,7 @@ export default function ProfileCard({ user /* apiKey */ }: ProfileCardProps) {
                 className="h-8 px-2"
               >
                 {copying ? (
-                  <CheckIcon className="h-4 w-4 text-green-500" />
+                  <CheckIcon className="h-4 w-4 text-brand" />
                 ) : (
                   <CopyIcon className="h-4 w-4" />
                 )}

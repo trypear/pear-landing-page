@@ -1,49 +1,4 @@
-/* Cortex homepage — exact cursor.com warm editorial stone design system */
-
-:root {
-  --cx-bg: #f7f7f4;
-  --cx-card: #f2f1ed;
-  --cx-card-01: #f0efeb;
-  --cx-card-02: #ebeae5;
-  --cx-card-03: #e6e5e0;
-  --cx-card-04: #e1e0db;
-  --cx-fg: #26251e;
-  --cx-fg-02: #3b3a33;
-  --cx-text-sec: rgba(38, 37, 30, 0.6);
-  --cx-text-mid: rgba(38, 37, 30, 0.5);
-  --cx-text-tertiary: rgba(38, 37, 30, 0.4);
-  --cx-border: rgba(38, 37, 30, 0.05);
-  --cx-border-strong: rgba(38, 37, 30, 0.14);
-  --cx-border-ghost: rgba(38, 37, 30, 0.2);
-  --cx-accent: #f54e00;
-  --cx-accent-hover: #c93f00;
-  --cx-diff-add: #1f8a65;
-  --cx-diff-del: #cf2d56;
-  --cx-radius: 4px;
-  --cx-gap: 10px;
-}
-
-.dark,
-[data-theme="dark"] {
-  --cx-bg: #14120b;
-  --cx-card: #1b1913;
-  --cx-card-01: #1d1b15;
-  --cx-card-02: #201e18;
-  --cx-card-03: #26241e;
-  --cx-card-04: #2b2923;
-  --cx-fg: #edecec;
-  --cx-fg-02: #d7d6d5;
-  --cx-text-sec: rgba(237, 236, 236, 0.62);
-  --cx-text-mid: rgba(237, 236, 236, 0.5);
-  --cx-text-tertiary: rgba(237, 236, 236, 0.4);
-  --cx-border: rgba(237, 236, 236, 0.08);
-  --cx-border-strong: rgba(237, 236, 236, 0.16);
-  --cx-border-ghost: rgba(237, 236, 236, 0.24);
-  --cx-accent: #f54e00;
-  --cx-accent-hover: #ff6e2d;
-  --cx-diff-add: #2ea87e;
-  --cx-diff-del: #ef4c76;
-}
+/* Cortex homepage & shared footer — consumes centralized tokens from app/globals.css */
 
 /* Light/Dark image swap */
 .cx-img-dark {
@@ -60,7 +15,7 @@
   display: block !important;
 }
 
-/* Container matching cursor.com 1300px editorial grid */
+/* Container matching editorial 1300px grid */
 .cx-container {
   width: min(100% - 40px, 1300px);
   margin-inline: auto;
@@ -83,35 +38,39 @@
   box-sizing: border-box;
 }
 
-/* Harmonize global header & body on the homepage to match cursor.com's 52px solid bar */
-body:has(#cortex-home) {
+/* Harmonize global header across ALL pages (incl. docs, blog, pricing, auth) */
+body {
+  background: var(--cx-bg);
+  color: var(--cx-fg);
+}
+
+header {
+  height: 52px;
+  display: flex;
+  align-items: center;
+  padding: 0 20px !important;
+  border-bottom: 1px solid var(--cx-border) !important;
   background: var(--cx-bg) !important;
   color: var(--cx-fg) !important;
 }
 
 body:has(#cortex-home) header {
-  height: 52px;
-  display: flex;
-  align-items: center;
-  padding: 0 20px !important;
-  border-bottom: 1px solid transparent !important;
-  background: var(--cx-bg) !important;
-  color: var(--cx-fg) !important;
+  border-bottom-color: transparent !important;
 }
 
-body:has(#cortex-home) header nav {
+header nav {
   width: 100%;
   max-width: 1300px !important;
   padding-inline: 0 !important;
 }
 
-body:has(#cortex-home) header [aria-label="Cortex Home"] {
+header [aria-label="Cortex Home"] {
   color: var(--cx-fg) !important;
   font-size: 16px;
 }
 
-body:has(#cortex-home) header nav a,
-body:has(#cortex-home) header nav button:not(.bg-black) {
+header nav a,
+header nav button:not(.bg-foreground) {
   background-color: transparent !important;
   color: var(--cx-fg) !important;
   font-size: 14px !important;
@@ -123,18 +82,18 @@ body:has(#cortex-home) header nav button:not(.bg-black) {
     background-color 150ms ease;
 }
 
-body:has(#cortex-home) header nav a:hover,
-body:has(#cortex-home) header nav button:not(.bg-black):hover {
+header nav a:hover,
+header nav button:not(.bg-foreground):hover {
   color: var(--cx-text-sec) !important;
   background-color: transparent !important;
 }
 
-body:has(#cortex-home) header nav a.bg-background,
-body:has(#cortex-home) header nav button.bg-background {
+header nav a.bg-background,
+header nav button.bg-background {
   background-color: transparent !important;
 }
 
-body:has(#cortex-home) header button.bg-black {
+header button.bg-foreground {
   height: 30px !important;
   padding: 0 14px !important;
   border-radius: 9999px !important;
@@ -146,30 +105,22 @@ body:has(#cortex-home) header button.bg-black {
   transition: background 150ms ease;
 }
 
-body:has(#cortex-home) header button.bg-black:hover {
+header button.bg-foreground:hover {
   background: var(--cx-fg-02) !important;
 }
 
-body:has(#cortex-home) header [class*="border-[#e6e6e6]"] {
-  border-color: var(--cx-border-ghost) !important;
-}
-
-body:has(#cortex-home) header [class*="w-[1px]"] {
-  background: var(--cx-border-strong) !important;
-}
-
-body:has(#cortex-home) header ul.bg-background {
+header ul.bg-background {
   background: var(--cx-card) !important;
   border: 1px solid var(--cx-border-strong) !important;
   border-radius: var(--cx-radius) !important;
   color: var(--cx-fg) !important;
 }
 
-body:has(#cortex-home) header ul.bg-background p {
+header ul.bg-background p {
   color: var(--cx-text-sec) !important;
 }
 
-body:has(#cortex-home) header ul.bg-background a:hover {
+header ul.bg-background a:hover {
   background: var(--cx-card-02) !important;
 }
 
@@ -227,7 +178,7 @@ body:has(#cortex-home) header ul.bg-background a:hover {
   border-color: var(--cx-border-strong);
 }
 
-/* Vermilion inline arrow links (#f54e00) */
+/* Brand inline arrow links (--cx-accent) */
 .cx-accent-link {
   display: inline-flex;
   align-items: center;
@@ -257,7 +208,7 @@ body:has(#cortex-home) header ul.bg-background a:hover {
   margin-top: 20px;
 }
 
-/* Editorial Cards (4px radius, hairline border, warm #f2f1ed surface) */
+/* Editorial Cards (4px radius, hairline border, --cx-card surface) */
 .cx-card {
   border: 1px solid var(--cx-border);
   border-radius: var(--cx-radius);
@@ -341,7 +292,7 @@ body:has(#cortex-home) header ul.bg-background a:hover {
   position: relative;
   z-index: 1;
   overflow: hidden;
-  border: 1px solid rgba(38, 37, 30, 0.14);
+  border: 1px solid var(--cx-border-strong);
   border-radius: 6px;
   background: var(--cx-bg);
   box-shadow:
@@ -351,7 +302,7 @@ body:has(#cortex-home) header ul.bg-background a:hover {
 
 .dark .cx-window,
 [data-theme="dark"] .cx-window {
-  border-color: rgba(237, 236, 236, 0.14);
+  border-color: var(--cx-border-strong);
   box-shadow: 0 24px 64px -18px rgba(0, 0, 0, 0.72);
 }
 
@@ -377,7 +328,7 @@ body:has(#cortex-home) header ul.bg-background a:hover {
   z-index: 2;
   width: min(360px, 38%);
   overflow: hidden;
-  border: 1px solid rgba(38, 37, 30, 0.14);
+  border: 1px solid var(--cx-border-strong);
   border-radius: 6px;
   background: var(--cx-bg);
   box-shadow:
@@ -387,7 +338,7 @@ body:has(#cortex-home) header ul.bg-background a:hover {
 
 .dark .cx-float-card,
 [data-theme="dark"] .cx-float-card {
-  border-color: rgba(237, 236, 236, 0.14);
+  border-color: var(--cx-border-strong);
   box-shadow: 0 20px 54px -12px rgba(0, 0, 0, 0.75);
 }
 
@@ -410,12 +361,12 @@ body:has(#cortex-home) header ul.bg-background a:hover {
   width: 8px;
   height: 8px;
   border-radius: 9999px;
-  background: rgba(38, 37, 30, 0.18);
+  background: var(--cx-border-strong);
 }
 
 .dark .cx-float-card__dots i,
 [data-theme="dark"] .cx-float-card__dots i {
-  background: rgba(237, 236, 236, 0.2);
+  background: var(--cx-border-ghost);
 }
 
 .cx-float-card__title {
@@ -611,7 +562,7 @@ body:has(#cortex-home) header ul.bg-background a:hover {
   text-wrap: pretty;
 }
 
-/* Command Box (matches cursor.com #ebeae5 CLI copy widget) */
+/* Command Box (--cx-code-bg CLI copy widget) */
 .cx-cmd-box {
   display: flex;
   align-items: center;
@@ -1015,7 +966,7 @@ body:has(#cortex-home) header ul.bg-background a:hover {
 }
 
 .cx-mini-picker__list small.cx-diff-mod {
-  color: #b86b00;
+  color: var(--cx-warning);
 }
 
 .cx-mini-shot {
@@ -1097,7 +1048,7 @@ body:has(#cortex-home) header ul.bg-background a:hover {
   letter-spacing: -0.03em;
 }
 
-/* Footer (exact cursor.com full-bleed #f2f1ed 5-column footer) */
+/* Footer (full-bleed --cx-card 5-column footer) */
 .cx-footer {
   width: 100%;
   background: var(--cx-card);

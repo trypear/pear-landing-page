@@ -12,7 +12,7 @@ interface PostCardProps {
 }
 
 const PostCard = ({ title, date, excerpt, thumbnail, url }: PostCardProps) => (
-  <Card className="flex h-full flex-col overflow-hidden hover:bg-secondary-300/10">
+  <Card className="flex h-full flex-col overflow-hidden hover:bg-surface-hover">
     <Link href={url}>
       <div className="relative aspect-video w-full">
         <img
@@ -22,11 +22,14 @@ const PostCard = ({ title, date, excerpt, thumbnail, url }: PostCardProps) => (
         />
       </div>
       <CardContent className="flex-grow p-4">
-        <time dateTime={date} className="mb-2 block text-xs text-gray-500">
+        <time
+          dateTime={date}
+          className="mb-2 block text-xs text-muted-foreground"
+        >
           {format(parseISO(normalizeDate(date)), "LLLL d, yyyy")}
         </time>
         <h2 className="mb-2 text-xl font-semibold">{title}</h2>
-        <p className="line-clamp-3 text-sm text-gray-500">{excerpt}</p>
+        <p className="line-clamp-3 text-sm text-muted-foreground">{excerpt}</p>
       </CardContent>
     </Link>
   </Card>

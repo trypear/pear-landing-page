@@ -9,7 +9,7 @@ export const posts = [
     tags: ["creator", "beta", "launch", "webapp"],
     url: "/blog/introducing-pearai-creator",
     content: `<div
-  class="mx-auto max-w-4xl space-y-8 px-4 py-8 text-gray-800 dark:text-gray-200 sm:px-6 lg:px-8"
+  class="mx-auto max-w-4xl space-y-8 px-4 py-8 text-ink-soft  sm:px-6 lg:px-8"
 >
   <p class="text-base font-light leading-relaxed sm:text-lg md:text-xl mb-4">
     You can now turn your ideas into creation within Cortex V2! Cortex focuses on starting you out the right way, with templates made with strong foundations and best practices.
@@ -75,7 +75,7 @@ export const posts = [
       </ul>
       <p class="mt-4 text-sm italic">
         Note: As these features are still in beta, you may need to set up some configuration. Check out our
-        <a href="/blog/how-to-setup-pearai-database" class="text-blue-600 hover:underline dark:text-blue-400">
+        <a href="/blog/how-to-setup-pearai-database" class="text-brand underline decoration-brand-border underline-offset-4 hover:text-brand-hover">
           database setup guide
         </a>
         for more details.
@@ -109,7 +109,7 @@ export const posts = [
     Cortex Creator is now available in beta. Experience the future of web development where your ideas transform into production-ready applications with just a few clicks.
   </p>
 
-  <div class="my-6 rounded-r-lg border-l-4 border-blue-500 bg-blue-100 p-4 text-blue-800 dark:bg-blue-900 dark:text-blue-200 sm:my-8 sm:p-6">
+  <div class="my-6 rounded-r-lg border-l-4 border-brand bg-brand-soft p-4 text-foreground sm:my-8 sm:p-6">
     <p class="mb-2 text-base font-bold sm:text-lg">Beta Note:</p>
     <p class="text-sm sm:text-base">
       As Cortex Creator is in beta, we're continuously improving and adding new features. Your feedback helps us make it even better!
@@ -127,7 +127,7 @@ export const posts = [
     tags: ["database", "setup", "neon", "beta"],
     url: "/blog/how-to-setup-pearai-database",
     content: `<div
-  class="mx-auto max-w-4xl space-y-8 px-4 py-8 text-gray-800 dark:text-gray-200 sm:px-6 lg:px-8"
+  class="mx-auto max-w-4xl space-y-8 px-4 py-8 text-ink-soft  sm:px-6 lg:px-8"
 >
   <p class="text-base font-light leading-relaxed sm:text-lg md:text-xl mb-4">
     Welcome! You are likely using Cortex Creator to make a project, and are connecting the backend. To store data, all you need is to add your database URL and Cortex Database will take care of the rest! Currently, the process is a bit manual due to the nature of the Beta - we are working on making this process more seamless in the near future.
@@ -144,7 +144,7 @@ export const posts = [
       </h3>
       <p class="mt-2 mb-4">
         Create an account with Neon, a popular database provider by visiting
-        <a href="https://console.neon.tech" class="font-medium text-blue-600 hover:underline dark:text-blue-400">
+        <a href="https://console.neon.tech" class="font-medium text-brand underline decoration-brand-border underline-offset-4 hover:text-brand-hover">
           https://console.neon.tech
         </a>.
       </p>
@@ -215,7 +215,7 @@ export const posts = [
     </li>
   </ol>
 
-  <div class="my-6 rounded-r-lg border-l-4 border-blue-500 bg-blue-100 p-4 text-blue-800 dark:bg-blue-900 dark:text-blue-200 sm:my-8 sm:p-6">
+  <div class="my-6 rounded-r-lg border-l-4 border-brand bg-brand-soft p-4 text-foreground sm:my-8 sm:p-6">
     <p class="mb-2 text-base font-bold sm:text-lg">Note:</p>
     <p class="text-sm sm:text-base">
       You may need to reset this database or create new ones if you intend to make new projects.
@@ -233,7 +233,7 @@ export const posts = [
     tags: ["server", "server design", "pearai server"],
     url: "/blog/how-we-designed-our-servers-end-to-end-for-pearai",
     content: `<div
-  class="mx-auto max-w-4xl space-y-8 px-4 py-8 text-gray-800 dark:text-gray-200 sm:px-6 lg:px-8"
+  class="mx-auto max-w-4xl space-y-8 px-4 py-8 text-ink-soft  sm:px-6 lg:px-8"
 >
   <p class="text-base font-light leading-relaxed sm:text-lg md:text-xl mb-4">
     I spent the last 2 months working on Cortex, an Open Source AI-Powered Code
@@ -251,7 +251,7 @@ export const posts = [
       class="w-full rounded-xl shadow-lg"
     />
     <figcaption
-      class="mt-4 text-center text-sm italic text-gray-600 dark:text-gray-400"
+      class="mt-4 text-center text-sm italic text-muted-foreground dark:text-ink-tertiary"
     >
       Cortex: An AI-Powered Code Editor
     </figcaption>
@@ -271,7 +271,7 @@ export const posts = [
       class="w-full rounded-xl shadow-lg"
     />
     <figcaption
-      class="mt-4 text-center text-sm italic text-gray-600 dark:text-gray-400"
+      class="mt-4 text-center text-sm italic text-muted-foreground dark:text-ink-tertiary"
     >
       Cortex Server Architecture Options
     </figcaption>
@@ -329,13 +329,13 @@ export const posts = [
     made/used for this project here:
     <a
       href="https://github.com/nathan-149/flask-backend-api-template"
-      class="font-medium text-blue-600 hover:underline dark:text-blue-400"
+      class="font-medium text-brand underline decoration-brand-border underline-offset-4 hover:text-brand-hover"
       >Flask Backend API Template</a
     >
   </p>
 
   <div
-    class="my-6 rounded-r-lg border-l-4 border-yellow-500 bg-yellow-100 p-4 text-yellow-800 dark:bg-yellow-900 dark:text-yellow-200 sm:my-8 sm:p-6"
+    class="my-6 rounded-r-lg border-l-4 border-[var(--cx-warning)] bg-[var(--cx-warning-soft)] p-4 text-foreground sm:my-8 sm:p-6"
   >
     <p class="mb-2 text-base font-bold sm:text-lg">Edit:</p>
     <p class="text-sm sm:text-base">
@@ -362,14 +362,14 @@ export const posts = [
       class="w-full rounded-xl shadow-lg"
     />
     <figcaption
-      class="mt-4 text-center text-sm italic text-gray-600 dark:text-gray-400"
+      class="mt-4 text-center text-sm italic text-muted-foreground dark:text-ink-tertiary"
     >
       Cortex Authentication Flow
     </figcaption>
   </figure>
 
   <div
-    class="my-6 rounded-r-lg border-l-4 border-yellow-500 bg-yellow-100 p-4 text-yellow-800 dark:bg-yellow-900 dark:text-yellow-200 sm:my-8 sm:p-6"
+    class="my-6 rounded-r-lg border-l-4 border-[var(--cx-warning)] bg-[var(--cx-warning-soft)] p-4 text-foreground sm:my-8 sm:p-6"
   >
     <p class="mb-2 text-base font-bold sm:text-lg">Edit:</p>
     <p class="text-sm sm:text-base">DON'T USE SUPABASE, USE AUTH0</p>
@@ -387,7 +387,7 @@ export const posts = [
   </p>
 
   <ul
-    class="list-inside list-disc space-y-2 rounded-lg bg-gray-100 p-4 text-base text-foreground  sm:ml-6 sm:p-6 sm:text-lg"
+    class="list-inside list-disc space-y-2 rounded-lg bg-surface p-4 text-base text-foreground  sm:ml-6 sm:p-6 sm:text-lg"
   >
     <li class="pl-2 ml-2">
       Primary language: <span class="font-semibold">Python</span>
@@ -415,13 +415,13 @@ export const posts = [
     help us out by starring the repo here:
     <a
       href="https://github.com/Frankenstein-Labs/cortex-code"
-      class="font-medium text-blue-600 hover:underline dark:text-blue-400"
+      class="font-medium text-brand underline decoration-brand-border underline-offset-4 hover:text-brand-hover"
       >Cortex GitHub Repo</a
     >, and consider contributing! If you'd like to use the app, join the wait
     list here
     <a
       href="https://cortex.dev/"
-      class="font-medium text-blue-600 hover:underline dark:text-blue-400"
+      class="font-medium text-brand underline decoration-brand-border underline-offset-4 hover:text-brand-hover"
       >https://cortex.dev/</a
     >. We're launching next week to our first batch of users!
   </p>
@@ -431,12 +431,12 @@ export const posts = [
     the entire startup journey with my cofounder
     <a
       href="https://youtube.com/@FryingPan"
-      class="font-medium text-blue-600 hover:underline dark:text-blue-400"
+      class="font-medium text-brand underline decoration-brand-border underline-offset-4 hover:text-brand-hover"
       >FryingPan</a
     >.
     <a
       href="https://youtube.com/nang88"
-      class="font-medium text-blue-600 hover:underline dark:text-blue-400"
+      class="font-medium text-brand underline decoration-brand-border underline-offset-4 hover:text-brand-hover"
       >https://youtube.com/nang88</a
     >. Thanks!
   </p>
@@ -453,7 +453,7 @@ export const posts = [
     url: "/blog/setting-up-auto-complete-on-pearai",
     author: "Nang",
     content: `<div
-  class="mx-auto max-w-4xl space-y-8 px-4 py-8 text-gray-800 dark:text-gray-200 sm:px-6 lg:px-8"
+  class="mx-auto max-w-4xl space-y-8 px-4 py-8 text-ink-soft  sm:px-6 lg:px-8"
 >
   <p class="text-base font-light leading-relaxed sm:text-lg md:text-xl">
     Cortex supports tab autocomplete, and this is how to set this up. Tab
@@ -477,7 +477,7 @@ export const posts = [
         Codestral API key from
         <a
           href="https://console.mistral.ai/"
-          class="font-medium text-blue-600 hover:underline dark:text-blue-400"
+          class="font-medium text-brand underline decoration-brand-border underline-offset-4 hover:text-brand-hover"
           >Mistral API</a
         >.
       </p>
@@ -491,13 +491,13 @@ export const posts = [
       </h3>
       <p class="mb-4 mt-2">
         Fill in
-        <code class="rounded bg-gray-200 px-2 py-1 dark:bg-gray-700"
+        <code class="rounded bg-surface-muted px-2 py-1 "
           >YOUR_API_KEY</code
         >
         with your API key:
       </p>
 
-      <div class="overflow-x-auto rounded-lg text-foreground bg-gray-100 p-4 ">
+      <div class="overflow-x-auto rounded-lg text-foreground bg-surface p-4 ">
         <pre class="text-xs sm:text-sm "><code class="language-json">{ <
     "tabAutocompleteModel": {
       "title": "Codestral",
@@ -515,7 +515,7 @@ export const posts = [
           class="w-full rounded-xl shadow-lg"
         />
         <figcaption
-          class="mt-2 text-center text-xs italic text-gray-600 dark:text-gray-400 sm:mt-4 sm:text-sm"
+          class="mt-2 text-center text-xs italic text-muted-foreground dark:text-ink-tertiary sm:mt-4 sm:text-sm"
         >
           Command Palette in Cortex (Cmd/Ctrl+Shift+P)
         </figcaption>
@@ -537,7 +537,7 @@ export const posts = [
   </ol>
 
   <div
-    class="my-6 rounded-r-lg border-l-4 border-blue-500 bg-blue-100 p-4 text-blue-800 dark:bg-blue-900 dark:text-blue-200 sm:my-8 sm:p-6"
+    class="my-6 rounded-r-lg border-l-4 border-brand bg-brand-soft p-4 text-foreground sm:my-8 sm:p-6"
   >
     <p class="mb-2 text-base font-bold sm:text-lg">Pro Tip:</p>
     <p class="text-sm sm:text-base">
@@ -567,7 +567,7 @@ export const posts = [
     thumbnail: "/images/blog/claude.png",
     tags: ["AI", "Claude 3.5", "Cortex", "Code Editor"],
     content: `<article
-  class="mx-auto max-w-4xl space-y-6 px-4 py-8 text-gray-800 dark:text-gray-200 sm:px-6 lg:px-8"
+  class="mx-auto max-w-4xl space-y-6 px-4 py-8 text-ink-soft  sm:px-6 lg:px-8"
 >
   <p class="text-base font-semibold leading-relaxed sm:text-lg md:text-xl">
     At Cortex, we're constantly striving to improve our open source AI code
@@ -677,7 +677,7 @@ export const posts = [
   </section>
 
   <blockquote
-    class="border-l-4 border-primary-500 pl-4 text-sm italic text-gray-700 dark:text-gray-300 sm:text-base"
+    class="border-l-4 border-primary-500 pl-4 text-sm italic text-ink-secondary  sm:text-base"
   >
     "The integration of Claude 3.5 has significantly elevated Cortex's
     capabilities, allowing us to provide an even more powerful and intuitive
@@ -730,7 +730,7 @@ export const posts = [
     thumbnail: "/images/blog/linux.jpg",
     tags: ["Guide", "Cortex", "Linux"],
     content: `<article
-  class="mx-auto max-w-4xl space-y-8 px-4 py-8 text-gray-800 dark:text-gray-200 sm:px-6 lg:px-8"
+  class="mx-auto max-w-4xl space-y-8 px-4 py-8 text-ink-soft  sm:px-6 lg:px-8"
 >
       <section class="space-y-4">
     <h2
@@ -744,9 +744,9 @@ export const posts = [
             <p class="my-4">
             If you're unsure whether your CPU supports AVX or AVX2 FMA, run the following command in your terminal:
             </p>
-            <pre class="my-2 overflow-auto rounded bg-gray-100 text-foreground p-2 text-xs sm:text-sm md:text-base"><code class="language-bash">lscpu | grep -o -w 'avx\\|avx2\\|fma'</code></pre>
+            <pre class="my-2 overflow-auto rounded bg-surface text-foreground p-2 text-xs sm:text-sm md:text-base"><code class="language-bash">lscpu | grep -o -w 'avx\\|avx2\\|fma'</code></pre>
             <p class="my-4"> If your result is:</p>
-            <pre class="my-2 overflow-x-auto rounded bg-gray-100 p-2 text-xs text-foreground sm:text-sm md:text-base"><code>avx avx2 fma</code></pre>
+            <pre class="my-2 overflow-x-auto rounded bg-surface p-2 text-xs text-foreground sm:text-sm md:text-base"><code>avx avx2 fma</code></pre>
             <p class="my-4">
             or just <code>avx</code>, your CPU should be compatible with the Cortex app.
             </p>
@@ -763,44 +763,44 @@ export const posts = [
           <li>
             Extract the contents by running the following command:
         <pre
-          class="my-4 overflow-x-auto rounded bg-gray-100 p-2 text-xs text-foreground sm:text-sm md:text-base"
+          class="my-4 overflow-x-auto rounded bg-surface p-2 text-xs text-foreground sm:text-sm md:text-base"
         ><code>tar -xvf Cortex-linux.tar.gz</code></pre>
           </li>
           <li>
             Navigate to the extracted folder:
         <pre
-          class="my-4 overflow-x-auto rounded bg-gray-100 p-2 text-xs text-foreground sm:text-sm md:text-base"
+          class="my-4 overflow-x-auto rounded bg-surface p-2 text-xs text-foreground sm:text-sm md:text-base"
         ><code class="language-bash">cd Cortex/</code></pre>
           </li>
           <li>
             Run the installation script with superuser permissions:
         <pre
-          class="my-4 overflow-x-auto rounded bg-gray-100 p-2 text-xs text-foreground sm:text-sm md:text-base"
+          class="my-4 overflow-x-auto rounded bg-surface p-2 text-xs text-foreground sm:text-sm md:text-base"
         ><code class="language-bash">bash pearai_manager.sh</code></pre>
           </li>
           <li>
             Select your desired option:
             <pre
-          class="my-4 overflow-x-auto rounded bg-gray-100 p-2 text-xs text-foreground sm:text-sm md:text-base"
+          class="my-4 overflow-x-auto rounded bg-surface p-2 text-xs text-foreground sm:text-sm md:text-base"
         ><code class="language-bash">1. Install Cortex
 2. Uninstall Cortex
 3. Exit</code></pre>
           </li>
           <li>
         Add the following alias to your
-        <code class="rounded bg-gray-200 px-1 text-gray-800 dark:bg-gray-700 dark:text-gray-200">~/.bashrc</code>
+        <code class="rounded bg-surface-muted px-1 text-ink-soft  ">~/.bashrc</code>
         or
-        <code class="rounded bg-gray-200 px-1 text-gray-800 dark:bg-gray-700 dark:text-gray-200">~/.zshrc</code>
+        <code class="rounded bg-surface-muted px-1 text-ink-soft  ">~/.zshrc</code>
         to run Cortex from any directory:
         <pre
-          class="my-4 overflow-x-auto rounded bg-gray-100 p-2 text-xs text-foreground sm:text-sm md:text-base"
+          class="my-4 overflow-x-auto rounded bg-surface p-2 text-xs text-foreground sm:text-sm md:text-base"
         ><code class="language-bash">alias pearai='Cortex'</code></pre>
         After adding the alias, run
-        <code class="rounded bg-gray-200 px-1 text-gray-800 dark:bg-gray-700 dark:text-gray-200"
+        <code class="rounded bg-surface-muted px-1 text-ink-soft  "
           >source ~/.bashrc</code
         >
         or
-        <code class="rounded bg-gray-200 px-1 text-gray-800 dark:bg-gray-700 dark:text-gray-200"
+        <code class="rounded bg-surface-muted px-1 text-ink-soft  "
           >source ~/.zshrc</code
         >
         to apply the changes.
@@ -854,7 +854,7 @@ export const posts = [
     thumbnail: "/images/blog/o1-doc-thumbnail.webp",
     tags: ["Guide", "Cortex", "GPT", "OpenAI", "o1-mini", "o1-preview"],
     content: `<article
-  class="mx-auto max-w-4xl space-y-8 px-4 py-8 text-gray-800 dark:text-gray-200 sm:px-6 lg:px-8"
+  class="mx-auto max-w-4xl space-y-8 px-4 py-8 text-ink-soft  sm:px-6 lg:px-8"
 >
   <section class="space-y-6">
     <h2
@@ -865,11 +865,11 @@ export const posts = [
     <ol class="list-decimal space-y-4 pl-4 text-sm sm:pl-6 sm:text-base">
       <li>
         Open your
-        <code class="rounded bg-gray-200 px-1 dark:bg-gray-700"
+        <code class="rounded bg-surface-muted px-1 "
           >config.json</code
         >
         file in Cortex through the command palette (<kbd
-          class="rounded bg-gray-300 px-1 text-xs dark:bg-gray-600 sm:text-sm"
+          class="rounded bg-surface-muted px-1 text-xs  sm:text-sm"
           >Ctrl/Cmd+Shift+P</kbd
         >).
       </li>
@@ -877,7 +877,7 @@ export const posts = [
         Add the following entries to the "models" array of your config and save
         the file (see example picture below):
        <pre
-          class="my-4 overflow-x-auto rounded bg-gray-100 p-2 text-xs text-foreground sm:text-sm md:text-base"
+          class="my-4 overflow-x-auto rounded bg-surface p-2 text-xs text-foreground sm:text-sm md:text-base"
         ><code class="language-bash">{
     "model": "o1-mini",
     "title": "GPTo1 Mini (Cortex)",
@@ -900,7 +900,7 @@ export const posts = [
         class="w-full rounded-xl shadow-lg"
       />
       <figcaption
-        class="mt-2 text-center text-xs text-gray-600 dark:text-gray-400 sm:text-sm"
+        class="mt-2 text-center text-xs text-muted-foreground dark:text-ink-tertiary sm:text-sm"
       >
         Config.json example with o1 models added
       </figcaption>
@@ -949,7 +949,7 @@ export const posts = [
       "job hunting",
       "swe jobs",
     ],
-    content: `<article class="mx-auto max-w-4xl space-y-8 px-4 py-8 text-gray-800 dark:text-gray-200 sm:px-6 lg:px-8">
+    content: `<article class="mx-auto max-w-4xl space-y-8 px-4 py-8 text-ink-soft  sm:px-6 lg:px-8">
       <section class="space-y-6 mb-4">
         <h2 class="text-xl font-bold text-primary-600 dark:text-primary-400 sm:text-2xl">
           A Practical Tool for Interview Readiness
@@ -975,7 +975,7 @@ export const posts = [
             <strong>Cortex LeetCode Command</strong>:
             Type into the Cortex chatbox:
             <br /><br />
-            <code class="rounded bg-gray-200 px-1 dark:bg-gray-700">/leetcode [LINK_TO_LEETCODE_PROBLEM] @[YOUR_SOLUTION_FILE]</code>
+            <code class="rounded bg-surface-muted px-1 ">/leetcode [LINK_TO_LEETCODE_PROBLEM] @[YOUR_SOLUTION_FILE]</code>
             <br /><br />
             This command kicks off your practice / learning process!
           </li>
@@ -1030,7 +1030,7 @@ export const posts = [
     thumbnail: "/images/blog/wsl-blog.png",
     tags: ["Guide", "WSL", "Linux", "Ubuntu", "Windows Subsystem for Linux"],
     content: `<article
-  class="mx-auto max-w-4xl space-y-8 px-4 py-8 text-gray-800 dark:text-gray-200 sm:px-6 lg:px-8"
+  class="mx-auto max-w-4xl space-y-8 px-4 py-8 text-ink-soft  sm:px-6 lg:px-8"
 >
   <section class="space-y-6">
     <h2
@@ -1114,7 +1114,7 @@ export const posts = [
     thumbnail: "/images/blog/blog-default.png",
     tags: ["Open Source"],
     content: `<article
-    class="mx-auto max-w-4xl space-y-8 px-4 py-8 text-gray-800 dark:text-gray-200 sm:px-6 lg:px-8"
+    class="mx-auto max-w-4xl space-y-8 px-4 py-8 text-ink-soft  sm:px-6 lg:px-8"
   >
     <section class="space-y-6">
       <h2
@@ -1127,16 +1127,16 @@ export const posts = [
       </p>
       <ul class="list-disc pl-6">
         <li>User Interface and User Experience Extensibility
-          <p class="text-gray-600 text-base mb-4">Open source allows for community-driven UI/UX improvements; with an extremely tight user feedback loop, we know exactly what you want. Code editors are uniquely suited for open source development because the developers themselves are users of the product! <br/><br/> This almost means that for our Cortex Inventory, where we integrate the best AI tools on the market within Cortex, other contributors can suggest AI tools to integrate on their own.</p>
+          <p class="text-muted-foreground text-base mb-4">Open source allows for community-driven UI/UX improvements; with an extremely tight user feedback loop, we know exactly what you want. Code editors are uniquely suited for open source development because the developers themselves are users of the product! <br/><br/> This almost means that for our Cortex Inventory, where we integrate the best AI tools on the market within Cortex, other contributors can suggest AI tools to integrate on their own.</p>
         </li>
         <li>Trust and Transparency
-          <p class="text-gray-600 text-base mb-4">With open source, the codebase is visible to all, fostering trust through transparency and allowing for independent security audits.</p>
+          <p class="text-muted-foreground text-base mb-4">With open source, the codebase is visible to all, fostering trust through transparency and allowing for independent security audits.</p>
         </li>
         <li>Community Support
-          <p class="text-base text-gray-600 mt-1 mb-4">Open source projects benefit from a global community of developers, leading to faster bug fixes, feature requests, and overall product improvement. For example, during our launch, we had no Linux version, but many people who only use Linux wanted to use Cortex. Someone from our community (s/o to Max!) single-handedly developed a Linux distribution, which is now available today for everyone to use.</p>
+          <p class="text-base text-muted-foreground mt-1 mb-4">Open source projects benefit from a global community of developers, leading to faster bug fixes, feature requests, and overall product improvement. For example, during our launch, we had no Linux version, but many people who only use Linux wanted to use Cortex. Someone from our community (s/o to Max!) single-handedly developed a Linux distribution, which is now available today for everyone to use.</p>
         </li>
         <li>Distribution
-          <p class="text-base text-gray-600 mt-1 mb-4">Due to the underlying models being similar between products, the team with the coolest and strongest community will be the most popular.</p>
+          <p class="text-base text-muted-foreground mt-1 mb-4">Due to the underlying models being similar between products, the team with the coolest and strongest community will be the most popular.</p>
         </li>
       </ul>
       <p>
@@ -1205,7 +1205,7 @@ export const posts = [
       "community",
       "development",
     ],
-    content: `<article class="mx-auto max-w-4xl space-y-8 px-4 py-8 text-gray-800 dark:text-gray-200 sm:px-6 lg:px-8">
+    content: `<article class="mx-auto max-w-4xl space-y-8 px-4 py-8 text-ink-soft  sm:px-6 lg:px-8">
       <section class="space-y-6">
         <h2 class="text-xl font-bold text-primary-600 dark:text-primary-400 sm:text-2xl">
           Open Source Bounties At Cortex 🗣️
@@ -1255,7 +1255,7 @@ export const posts = [
     tags: ["open-source", "Continue.dev", "spreading love", "accountability"],
     url: "/blog/pearai-open-source-fixes",
     content: `<article
-      class="mx-auto max-w-4xl space-y-8 px-4 py-8 text-gray-800 dark:text-gray-200 sm:px-6 lg:px-8"
+      class="mx-auto max-w-4xl space-y-8 px-4 py-8 text-ink-soft  sm:px-6 lg:px-8"
     >
       <p class="text-base font-light leading-relaxed sm:text-lg md:text-xl">
         We have made a mistake, and for this we apologize to Continue and the Open Source community. We genuinely want to learn from our mistakes and grow.
@@ -1277,8 +1277,8 @@ export const posts = [
           alt="Cortex's temp-repo forked from continuedev/continue"
           class="w-full rounded-xl shadow-lg"
         />
-        <figcaption class="mt-4 text-center text-sm italic text-gray-600 mb-4">
-          Note: <code class="bg-gray-200 dark:bg-gray-700 px-1 rounded">temp-repo</code> will be renamed to <code class="bg-gray-200 dark:bg-gray-700 px-1 rounded">pearai-submodule</code>.
+        <figcaption class="mt-4 text-center text-sm italic text-muted-foreground mb-4">
+          Note: <code class="bg-code-bg border border-code-border px-1 rounded">temp-repo</code> will be renamed to <code class="bg-code-bg border border-code-border px-1 rounded">pearai-submodule</code>.
         </figcaption>
       </figure>
 
@@ -1295,7 +1295,7 @@ export const posts = [
       </h2>
 
       <p class="text-base sm:text-lg mb-4">
-        The fork of Continue is permanently licensed under Apache 2.0, and this will never change. View it here: <a href="https://github.com/trypear/temp-repo/blob/main/LICENSE" class="font-medium text-blue-600 hover:underline dark:text-blue-400">License</a>. While the VSCode fork retains its original MIT License, with details provided in the README. We've reapplied changes to ensure full compliance with the Apache 2.0 license, resolving previous code attribution issues.
+        The fork of Continue is permanently licensed under Apache 2.0, and this will never change. View it here: <a href="https://github.com/trypear/temp-repo/blob/main/LICENSE" class="font-medium text-brand underline decoration-brand-border underline-offset-4 hover:text-brand-hover">License</a>. While the VSCode fork retains its original MIT License, with details provided in the README. We've reapplied changes to ensure full compliance with the Apache 2.0 license, resolving previous code attribution issues.
       </p>
 
       <figure class="mb-4 sm:my-12">
@@ -1318,7 +1318,7 @@ export const posts = [
         Complete Transparency 🔎
       </h2>
       <p class="text-base sm:text-lg mb-4">
-        We aim for complete transparency, making sure that everyone understands that our pearai-submodule repository is a fork of Continue (<a href="https://github.com/continuedev/continue" class="font-medium text-blue-600 hover:underline dark:text-blue-400">Continue GitHub</a>), This is an important part of our current functionality. In the future, we plan to diverge and innovate further, working towards creating the best AI-powered code editor.
+        We aim for complete transparency, making sure that everyone understands that our pearai-submodule repository is a fork of Continue (<a href="https://github.com/continuedev/continue" class="font-medium text-brand underline decoration-brand-border underline-offset-4 hover:text-brand-hover">Continue GitHub</a>), This is an important part of our current functionality. In the future, we plan to diverge and innovate further, working towards creating the best AI-powered code editor.
       </p>
 
       <figure class="my-8 sm:my-12">
@@ -1338,7 +1338,7 @@ export const posts = [
       </figure>
 
       <p class="text-base sm:text-lg my-4">
-        Once again, we apologize to Continue and the open source community. We encourage everyone to explore the incredible work being done by the Continue team (<a href="https://github.com/continuedev/continue" class="font-medium text-blue-600 hover:underline dark:text-blue-400">Continue GitHub</a>). We hope to learn from our mistakes, and move forward responsibly. We will be continuing with our original plan of differentiating from Continue and other competitors, to simply provide the best AI-powered code editor and allow users to make what they want.
+        Once again, we apologize to Continue and the open source community. We encourage everyone to explore the incredible work being done by the Continue team (<a href="https://github.com/continuedev/continue" class="font-medium text-brand underline decoration-brand-border underline-offset-4 hover:text-brand-hover">Continue GitHub</a>). We hope to learn from our mistakes, and move forward responsibly. We will be continuing with our original plan of differentiating from Continue and other competitors, to simply provide the best AI-powered code editor and allow users to make what they want.
       </p>
     </article>`,
   },
@@ -1352,7 +1352,7 @@ export const posts = [
     readingTime: "2 min",
     thumbnail: "/images/blog/blog-default.png",
     tags: ["Cortex Creator", "aider", "feature announcement", "beta"],
-    content: `<article class="mx-auto max-w-4xl space-y-8 px-4 py-8 text-gray-800 dark:text-gray-200 sm:px-6 lg:px-8">
+    content: `<article class="mx-auto max-w-4xl space-y-8 px-4 py-8 text-ink-soft  sm:px-6 lg:px-8">
       <section class="space-y-6">
         <p class="text-base font-light leading-relaxed sm:text-lg md:text-xl">
           Cortex Creator can build apps, fix your bugs, and implement new features for you — all automatically.
@@ -1399,7 +1399,7 @@ export const posts = [
         <p class="text-base font-light leading-relaxed sm:text-lg md:text-xl">
           Cortex Creator will work out of the box using our servers, but as always, you can use your own API key from OpenAI or Anthropic . Simply add the following to the "models" section in your ~/.pearai/config.json file:
         </p>
-        <div class="overflow-x-auto rounded-lg bg-gray-100 p-4 my-4">
+        <div class="overflow-x-auto rounded-lg bg-surface p-4 my-4">
           <pre class="text-sm"><code>{
   "model": "claude-3-5-sonnet-20240620",
   "contextLength": 300000,
@@ -1420,7 +1420,7 @@ export const posts = [
           <p class="text-base font-light leading-relaxed sm:text-lg md:text-xl">Once you can type in 'aider' or 'python -m aider' into your terminal and aider runs well, then Cortex should work on its next run! If you have further issues, please reach out on Discord.</p>
         </div>
       </section>
-      <p class="text-sm text-gray-500 italic">*View Cortex Disclaimer page <a href="/disclaimer" class="text-primary-600 hover:underline">here</a>.</p>
+      <p class="text-sm text-muted-foreground italic">*View Cortex Disclaimer page <a href="/disclaimer" class="text-primary-600 hover:underline">here</a>.</p>
     </article>`,
   },
   {
@@ -1433,7 +1433,7 @@ export const posts = [
     readingTime: "2 min",
     thumbnail: "/images/blog/blog-default.png",
     tags: ["Cortex Memory", "mem0", "feature announcement", "beta"],
-    content: `<article class="mx-auto max-w-4xl space-y-8 px-4 py-8 text-gray-800 dark:text-gray-200 sm:px-6 lg:px-8">
+    content: `<article class="mx-auto max-w-4xl space-y-8 px-4 py-8 text-ink-soft  sm:px-6 lg:px-8">
       <section class="space-y-6">
         <p class="text-base font-light leading-relaxed sm:text-lg md:text-xl">
           Cortex Memory adds a memory layer to your conversation with Cortex Chat. It can intelligently remember facts about you based on your prompt and LLM response.
@@ -1473,7 +1473,7 @@ export const posts = [
         </ol>
       </section>
       &nbsp;
-      <p class="text-sm text-gray-500 italic">*View Cortex Disclaimer page <a href="/disclaimer" class="text-primary-600 hover:underline">here</a>.</p>
+      <p class="text-sm text-muted-foreground italic">*View Cortex Disclaimer page <a href="/disclaimer" class="text-primary-600 hover:underline">here</a>.</p>
     </article>`,
   },
   {
@@ -1486,7 +1486,7 @@ export const posts = [
     readingTime: "2 min",
     thumbnail: "/images/blog/pearai_v1.8.png",
     tags: ["Coding Agent", "Roo Code", "Cline", "feature announcement"],
-    content: `<article class="mx-auto max-w-4xl space-y-8 px-4 py-8 text-gray-800 dark:text-gray-200 sm:px-6 lg:px-8">
+    content: `<article class="mx-auto max-w-4xl space-y-8 px-4 py-8 text-ink-soft  sm:px-6 lg:px-8">
       <section class="space-y-6">
         <p class="text-base font-light leading-relaxed sm:text-lg md:text-xl">
           We're thrilled to announce Cortex v1.8, featuring our groundbreaking Cortex Coding Agent! This new feature represents a significant leap forward in AI-assisted development, powered by Roo Code / Cline technology.
@@ -1528,7 +1528,7 @@ export const posts = [
         </ol>
       </section>
       &nbsp;
-      <p class="text-sm text-gray-500 italic">*View Cortex Disclaimer page <a href="/disclaimer" class="text-primary-600 hover:underline">here</a>.</p>
+      <p class="text-sm text-muted-foreground italic">*View Cortex Disclaimer page <a href="/disclaimer" class="text-primary-600 hover:underline">here</a>.</p>
     </article>`,
   },
 ];

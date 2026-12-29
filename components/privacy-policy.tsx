@@ -8,15 +8,15 @@ export default function PrivacyPolicyComponent() {
         {/* Hero content */}
         <div className="relative pb-10 pt-32 md:pb-16 md:pt-40">
           {/* Section header */}
-          <div className="mx-auto max-w-3xl pb-12 text-left text-gray-800 md:pb-16">
+          <div className="mx-auto max-w-3xl pb-12 text-left text-ink-soft md:pb-16">
             <h1
-              className="mb-24 text-6xl font-medium text-gray-900"
+              className="mb-24 text-6xl font-medium text-foreground"
               data-aos="fade-up"
             >
               Privacy Policy
             </h1>
 
-            <h2 className="mb-7 mt-14 text-3xl font-medium text-gray-900">
+            <h2 className="mb-7 mt-14 text-3xl font-medium text-foreground">
               Introduction
             </h2>
             <div className="text-base font-normal">
@@ -37,7 +37,7 @@ export default function PrivacyPolicyComponent() {
               </p>
             </div>
 
-            <h2 className="mb-7 mt-14 text-3xl font-medium text-gray-900">
+            <h2 className="mb-7 mt-14 text-3xl font-medium text-foreground">
               Applicability of this Privacy Policy
             </h2>
             <div className="space-y-4 text-base font-normal">
@@ -64,7 +64,7 @@ export default function PrivacyPolicyComponent() {
               </p>
             </div>
 
-            <h2 className="mb-7 mt-14 text-3xl font-medium text-gray-900">
+            <h2 className="mb-7 mt-14 text-3xl font-medium text-foreground">
               Personal information we collect
             </h2>
             <div className="space-y-4 text-base font-normal">
@@ -112,7 +112,7 @@ export default function PrivacyPolicyComponent() {
               </p>
             </div>
 
-            <h2 className="mb-7 mt-14 text-3xl font-medium text-gray-900">
+            <h2 className="mb-7 mt-14 text-3xl font-medium text-foreground">
               Information Cortex does not collect
             </h2>
             <div className="space-y-4 text-base font-normal">
@@ -130,7 +130,7 @@ export default function PrivacyPolicyComponent() {
               </p>
             </div>
 
-            <h2 className="mb-7 mt-14 text-3xl font-medium text-gray-900">
+            <h2 className="mb-7 mt-14 text-3xl font-medium text-foreground">
               Lawful basis and purposes for processing your personal information
             </h2>
             <div className="thin-bullets space-y-4 text-base font-normal">
@@ -231,7 +231,7 @@ export default function PrivacyPolicyComponent() {
               </p>
             </div>
 
-            <h2 className="mb-7 mt-14 text-3xl font-medium text-gray-900">
+            <h2 className="mb-7 mt-14 text-3xl font-medium text-foreground">
               How Cortex uses and protects your personal information
             </h2>
             <div className="thin-bullets space-y-4 text-base font-normal">
@@ -310,7 +310,7 @@ export default function PrivacyPolicyComponent() {
               </p>
             </div>
 
-            <h2 className="mb-7 mt-14 text-3xl font-medium text-gray-900">
+            <h2 className="mb-7 mt-14 text-3xl font-medium text-foreground">
               Cross-border transfer of personal information
             </h2>
             <div className="space-y-4 text-base font-normal">
@@ -339,7 +339,7 @@ export default function PrivacyPolicyComponent() {
               </p>
             </div>
 
-            <h2 className="mb-7 mt-14 text-3xl font-medium text-gray-900">
+            <h2 className="mb-7 mt-14 text-3xl font-medium text-foreground">
               Cortex communications with you
             </h2>
             <div className="space-y-4 text-base font-normal">
@@ -363,7 +363,7 @@ export default function PrivacyPolicyComponent() {
               </p>
             </div>
 
-            <h2 className="mb-7 mt-14 text-3xl font-medium text-gray-900">
+            <h2 className="mb-7 mt-14 text-3xl font-medium text-foreground">
               Your choices
             </h2>
             <div className="thin-bullets space-y-4 text-base font-normal">
@@ -408,7 +408,7 @@ export default function PrivacyPolicyComponent() {
                   Use the following links to learn more about how to control
                   cookies and online tracking through your browser:
                 </p>
-                <ul className="list-disc space-y-2 pl-8 font-medium text-gray-900">
+                <ul className="list-disc space-y-2 pl-8 font-medium text-foreground">
                   <li>
                     <Link
                       href="https://support.mozilla.org/en-US/kb/enhanced-tracking-protection-firefox-desktop"
@@ -452,7 +452,7 @@ export default function PrivacyPolicyComponent() {
                   Services. For more information on Google Analytics, click{" "}
                   <Link
                     href="https://marketingplatform.google.com/about/analytics/"
-                    className="font-medium text-gray-900 underline"
+                    className="font-medium text-foreground underline"
                   >
                     here
                   </Link>
@@ -460,7 +460,7 @@ export default function PrivacyPolicyComponent() {
                   click{" "}
                   <Link
                     href="https://www.google.com/policies/privacy/partners/"
-                    className="font-medium text-gray-900 underline"
+                    className="font-medium text-foreground underline"
                   >
                     here
                   </Link>
@@ -468,7 +468,7 @@ export default function PrivacyPolicyComponent() {
                   installing the browser plug-in available at:
                   <Link
                     href="https://tools.google.com/dlpage/gaoptout"
-                    className="font-medium text-gray-900 underline"
+                    className="font-medium text-foreground underline"
                   >
                     https://tools.google.com/dlpage/gaoptout
                   </Link>
@@ -479,35 +479,35 @@ export default function PrivacyPolicyComponent() {
                   browser with privacy features, like{" "}
                   <Link
                     href="https://brave.com/"
-                    className="font-medium text-gray-900 underline"
+                    className="font-medium text-foreground underline"
                   >
                     Brave
                   </Link>
                   , or installing browser plugins like{" "}
                   <Link
                     href="https://www.eff.org/privacybadger"
-                    className="font-medium text-gray-900 underline"
+                    className="font-medium text-foreground underline"
                   >
                     Privacy Badger
                   </Link>
                   ,{" "}
                   <Link
                     href="https://duckduckgo.com/"
-                    className="font-medium text-gray-900 underline"
+                    className="font-medium text-foreground underline"
                   >
                     DuckDuckGo
                   </Link>
                   ,{" "}
                   <Link
                     href="https://ghostery.com/"
-                    className="font-medium text-gray-900 underline"
+                    className="font-medium text-foreground underline"
                   >
                     Ghostery
                   </Link>{" "}
                   or{" "}
                   <Link
                     href="https://ublock.org/"
-                    className="font-medium text-gray-900 underline"
+                    className="font-medium text-foreground underline"
                   >
                     uBlock Origin
                   </Link>
@@ -524,7 +524,7 @@ export default function PrivacyPolicyComponent() {
                   <li>
                     <Link
                       href="https://adssettings.google.com/"
-                      className="font-medium text-gray-900 underline"
+                      className="font-medium text-foreground underline"
                     >
                       Google
                     </Link>
@@ -532,7 +532,7 @@ export default function PrivacyPolicyComponent() {
                   <li>
                     <Link
                       href="https://www.facebook.com/about/ads/"
-                      className="font-medium text-gray-900 underline"
+                      className="font-medium text-foreground underline"
                     >
                       Facebook
                     </Link>
@@ -548,7 +548,7 @@ export default function PrivacyPolicyComponent() {
                   <li>
                     <Link
                       href="https://optout.aboutads.info/"
-                      className="font-medium text-gray-900 underline"
+                      className="font-medium text-foreground underline"
                     >
                       Digital Advertising Alliance
                     </Link>
@@ -556,7 +556,7 @@ export default function PrivacyPolicyComponent() {
                   <li>
                     <Link
                       href="https://optout.networkadvertising.org/?c=1"
-                      className="font-medium text-gray-900 underline"
+                      className="font-medium text-foreground underline"
                     >
                       Network Advertising Initiative
                     </Link>
@@ -573,7 +573,7 @@ export default function PrivacyPolicyComponent() {
               </p>
             </div>
 
-            <h2 className="mb-7 mt-14 text-3xl font-medium text-gray-900">
+            <h2 className="mb-7 mt-14 text-3xl font-medium text-foreground">
               Global privacy practices and your rights
             </h2>
             <div className="thin-bullets space-y-4 text-base font-normal">
@@ -660,7 +660,7 @@ export default function PrivacyPolicyComponent() {
               </p>
             </div>
 
-            <h2 className="mb-7 mt-14 text-3xl font-medium text-gray-900">
+            <h2 className="mb-7 mt-14 text-3xl font-medium text-foreground">
               Data retention and deletion
             </h2>
             <div className="space-y-4 text-base font-normal">
@@ -701,7 +701,7 @@ export default function PrivacyPolicyComponent() {
               </p>
             </div>
 
-            <h2 className="mb-7 mt-14 text-3xl font-medium text-gray-900">
+            <h2 className="mb-7 mt-14 text-3xl font-medium text-foreground">
               Contacting Cortex About Your Privacy
             </h2>
             <div className="space-y-4 text-base font-normal">
@@ -716,7 +716,7 @@ export default function PrivacyPolicyComponent() {
                 free to contact us at{" "}
                 <Link
                   href={`mailto:${CONTACT_EMAIL}`}
-                  className="font-medium text-gray-900 underline"
+                  className="font-medium text-foreground underline"
                 >
                   {CONTACT_EMAIL}
                 </Link>
@@ -729,7 +729,7 @@ export default function PrivacyPolicyComponent() {
                 &quot;Privacy Concern&quot; at{" "}
                 <Link
                   href={`mailto:${CONTACT_EMAIL}`}
-                  className="font-medium text-gray-900 underline"
+                  className="font-medium text-foreground underline"
                 >
                   {CONTACT_EMAIL}
                 </Link>
@@ -742,7 +742,7 @@ export default function PrivacyPolicyComponent() {
               </p>
             </div>
 
-            <h2 className="mb-7 mt-14 text-3xl font-medium text-gray-900">
+            <h2 className="mb-7 mt-14 text-3xl font-medium text-foreground">
               Privacy policy changes
             </h2>
             <div className="space-y-4 text-base font-normal">
